@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-11-28T10:38:36.845Z",
+  "completedAt": "2026-11-29T07:39:50.768Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -109,7 +109,7 @@
         "吉利银河"
       ],
       "status": "partial",
-      "label": "新闻接口可读，但返回条目没有可公开访问的详情链接"
+      "label": "官网新闻接口暂不可读"
     },
     {
       "id": "deepal-news",
@@ -155,8 +155,8 @@
       "brands": [
         "特斯拉"
       ],
-      "status": "partial",
-      "label": "官网博客暂不可读"
+      "status": "no-recent-updates",
+      "label": "列表可读 · 最近发布 2024-10-27"
     },
     {
       "id": "miit",
@@ -314,7 +314,7 @@
       "name": "汽车之家资讯",
       "brands": [],
       "status": "ok",
-      "label": "已读 0 条"
+      "label": "已读 45 条"
     },
     {
       "id": "autohome-industry",
@@ -328,7 +328,7 @@
       "name": "懂车帝资讯",
       "brands": [],
       "status": "partial",
-      "label": "已读 52 条 · 读取范围有限"
+      "label": "已读 34 条 · 读取范围有限"
     },
     {
       "id": "sina-auto",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 23 条待核验线索"
+      "label": "列表已读 12 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 24 条待核验线索"
+      "label": "列表已读 21 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 22 条待核验线索"
+      "label": "列表已读 16 条待核验线索"
     },
     {
       "id": "netease-auto",
