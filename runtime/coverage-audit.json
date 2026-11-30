@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T10:37:52.298Z",
+  "checkedAt": "2026-11-30T08:36:36.921Z",
   "passed": true,
   "summary": {
     "completeBrands": 8,
@@ -7,7 +7,7 @@
     "healthyMedia": 10,
     "totalMedia": 17,
     "policyHealthy": true,
-    "unresolvedCandidates": 1405
+    "unresolvedCandidates": 1406
   },
   "brands": [
     {
@@ -28,7 +28,7 @@
           "id": "hima-weibo",
           "sourceId": "hima-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:02.141Z",
+          "collectedAt": "2026-11-30T08:29:35.959Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3032210184",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -41,7 +41,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -54,9 +54,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -73,13 +73,13 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-11-29T10:34:29.179Z",
+          "checkedAt": "2026-11-30T08:29:16.976Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 172,
           "recentCount": 0,
           "latestPublishedAt": "2026-11-18",
-          "since": "2026-11-22",
+          "since": "2026-11-23",
           "pageCount": 4
         }
       ],
@@ -88,7 +88,7 @@
           "id": "byd-weibo",
           "sourceId": "byd-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.321Z",
+          "collectedAt": "2026-11-30T08:29:35.074Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/bydauto",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -101,7 +101,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -114,9 +114,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -133,7 +133,7 @@
           "id": "leapmotor-news",
           "sourceId": "leapmotor-news",
           "url": "https://leapmotor.cn/news/news.html",
-          "checkedAt": "2026-11-29T10:34:29.179Z",
+          "checkedAt": "2026-11-30T08:29:16.976Z",
           "status": "partial",
           "listRead": false,
           "candidateCount": 0,
@@ -146,7 +146,7 @@
           "id": "leapmotor-weibo",
           "sourceId": "leapmotor-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.323Z",
+          "collectedAt": "2026-11-30T08:29:35.074Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/u/5872290888",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -159,7 +159,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -172,9 +172,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -202,7 +202,7 @@
           "id": "nio-weibo",
           "sourceId": "nio-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.333Z",
+          "collectedAt": "2026-11-30T08:29:35.366Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/nextevofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -215,7 +215,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -228,9 +228,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -249,7 +249,7 @@
           "sourceId": "onvo-about",
           "status": "ok",
           "count": 4,
-          "latestPublishedAt": "2026-11-27",
+          "latestPublishedAt": "2026-11-30",
           "reason": null
         }
       ],
@@ -258,7 +258,7 @@
           "id": "onvo-weibo",
           "sourceId": "onvo-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.358Z",
+          "collectedAt": "2026-11-30T08:29:35.365Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7892483716",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -271,7 +271,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -284,9 +284,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -314,7 +314,7 @@
           "id": "li-auto-weibo",
           "sourceId": "li-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.080Z",
+          "collectedAt": "2026-11-30T08:29:35.082Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/lixiangzhizao",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -327,7 +327,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -340,9 +340,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -359,7 +359,7 @@
           "id": "zeekr-info",
           "sourceId": "zeekr-info",
           "url": "https://www.zeekrlife.com/information",
-          "checkedAt": "2026-11-29T10:34:29.179Z",
+          "checkedAt": "2026-11-30T08:29:16.976Z",
           "status": "failed",
           "listRead": false,
           "candidateCount": 0,
@@ -371,7 +371,7 @@
           "id": "zeekr-weibo",
           "sourceId": "zeekr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.873Z",
+          "collectedAt": "2026-11-30T08:29:35.951Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7576049404",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -384,7 +384,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -397,9 +397,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -422,7 +422,7 @@
           "id": "xiaomi-auto-weibo",
           "sourceId": "xiaomi-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.591Z",
+          "collectedAt": "2026-11-30T08:29:35.371Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7871239944",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -435,7 +435,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -448,9 +448,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -473,7 +473,7 @@
           "id": "xpeng-weibo",
           "sourceId": "xpeng-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.604Z",
+          "collectedAt": "2026-11-30T08:29:35.372Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/5710264970",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -486,7 +486,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -499,9 +499,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -524,7 +524,7 @@
           "id": "voyah-weibo",
           "sourceId": "voyah-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.604Z",
+          "collectedAt": "2026-11-30T08:29:35.657Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7351024207",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -537,7 +537,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -550,9 +550,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -584,7 +584,7 @@
           "id": "avatr-weibo",
           "sourceId": "avatr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.630Z",
+          "collectedAt": "2026-11-30T08:29:35.657Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/avatr",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -597,7 +597,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -610,9 +610,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -629,13 +629,13 @@
           "id": "deepal-news",
           "sourceId": "deepal-news",
           "url": "https://deepal.com.cn/news",
-          "checkedAt": "2026-11-29T10:34:29.179Z",
+          "checkedAt": "2026-11-30T08:29:16.976Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 46,
           "recentCount": 0,
           "latestPublishedAt": "2026-06-15",
-          "since": "2026-11-22",
+          "since": "2026-11-23",
           "pageCount": 1
         },
         {
@@ -648,7 +648,7 @@
           "id": "deepal-weibo",
           "sourceId": "deepal-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.848Z",
+          "collectedAt": "2026-11-30T08:29:35.673Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/7751244203",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -661,7 +661,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -674,9 +674,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -697,13 +697,13 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-11-29T10:34:29.179Z",
+          "checkedAt": "2026-11-30T08:29:16.976Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 172,
           "recentCount": 0,
           "latestPublishedAt": "2026-11-18",
-          "since": "2026-11-22",
+          "since": "2026-11-23",
           "pageCount": 4
         }
       ],
@@ -712,7 +712,7 @@
           "id": "denza-weibo",
           "sourceId": "denza-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.072Z",
+          "collectedAt": "2026-11-30T08:29:35.084Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/2664689831",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -725,7 +725,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -738,9 +738,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -757,12 +757,11 @@
           "id": "galaxy-official",
           "sourceId": "galaxy-official",
           "url": "https://galaxy.geely.com/news",
-          "checkedAt": "2026-11-29T10:34:40.484Z",
-          "listRead": false,
+          "checkedAt": "2026-11-30T08:29:30.393Z",
+          "listRead": true,
           "status": "partial",
           "candidateCount": 0,
-          "publicLabel": "官网新闻接口暂不可读",
-          "error": "fetch failed"
+          "publicLabel": "新闻接口可读，但返回条目没有可公开访问的详情链接"
         }
       ],
       "socialStatuses": [
@@ -770,7 +769,7 @@
           "id": "galaxy-weibo",
           "sourceId": "galaxy-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.903Z",
+          "collectedAt": "2026-11-30T08:29:35.959Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7794864065",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -783,7 +782,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -796,9 +795,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -815,7 +814,7 @@
           "id": "tesla-home",
           "sourceId": "tesla-home",
           "url": "https://www.tesla.cn/blog",
-          "checkedAt": "2026-11-29T10:34:40.478Z",
+          "checkedAt": "2026-11-30T08:29:30.388Z",
           "listRead": true,
           "status": "no-recent-updates",
           "candidateCount": 0,
@@ -828,7 +827,7 @@
           "id": "tesla-weibo",
           "sourceId": "tesla-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:01.872Z",
+          "collectedAt": "2026-11-30T08:29:35.663Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/teslaofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -841,7 +840,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -854,9 +853,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -883,7 +882,7 @@
           "id": "changan-qiyuan-weibo",
           "sourceId": "changan-qiyuan-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-29T10:35:02.104Z",
+          "collectedAt": "2026-11-30T08:29:35.959Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3194397971",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -896,7 +895,7 @@
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
           "status": "ok",
-          "count": 45
+          "count": 29
         },
         {
           "id": "autohome-industry",
@@ -909,9 +908,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-29T10:35:02.211Z",
+          "collectedAt": "2026-11-30T08:29:36.021Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 34,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -924,7 +923,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 45
+      "count": 29
     },
     {
       "id": "autohome-industry",
@@ -939,9 +938,9 @@
       "name": "懂车帝资讯",
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-11-29T10:35:02.211Z",
+      "collectedAt": "2026-11-30T08:29:36.021Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 34,
+      "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     },
     {
@@ -990,9 +989,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 18,
+      "candidateCount": 9,
       "status": "ok",
-      "publicLabel": "列表已读 18 条待核验线索"
+      "publicLabel": "列表已读 9 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
@@ -1000,9 +999,9 @@
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 21,
+      "candidateCount": 30,
       "status": "ok",
-      "publicLabel": "列表已读 21 条待核验线索"
+      "publicLabel": "列表已读 30 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -1060,9 +1059,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 16,
+      "candidateCount": 24,
       "status": "ok",
-      "publicLabel": "列表已读 16 条待核验线索"
+      "publicLabel": "列表已读 24 条待核验线索"
     },
     {
       "id": "netease-auto",
