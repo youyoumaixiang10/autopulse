@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-30T09:59:41.904Z",
+  "collectedAt": "2026-11-30T11:48:57.800Z",
   "targetDates": [
     "2026-11-29",
     "2026-11-30"
@@ -61949,7 +61949,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "7研发东移，德国制造还剩什么116.58w",
+      "title": "8研发东移，德国制造还剩什么109.4w",
       "url": "https://auto.news18a.com/news/storys_317208.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -63454,7 +63454,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "3小米营收站上千亿，利润为什么少了近一半？126.66w",
+      "title": "5小米营收站上千亿，利润为什么少了近一半？114.83w",
       "url": "https://auto.news18a.com/news/storys_318175.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -68488,7 +68488,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "奇瑞越南合资工厂投产 同步推进研发及半导体机器人项目",
+      "title": "奇瑞越南合资工厂投产 推进机器人项目",
       "url": "https://auto.gasgoo.com/news/202611/30I70479612C109.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-11-30",
@@ -69255,7 +69255,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "新加坡亚洲新闻台：泰国明年重税进口电动车，中国品牌在泰国的路要变了？",
+      "title": "泰国 2027 年进口电动车重税",
       "url": "https://auto.news18a.com/news/storys_319709.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -69697,6 +69697,200 @@
       "discoveryPublishedAt": "2026-11-30",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "固态电池，不必着急“上车”",
+      "url": "https://auto.gasgoo.com/news/202611/30I70479643C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-11-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "格陆博科技：面向高阶智能驾驶的电子机械制动系统关键技术",
+      "url": "https://auto.gasgoo.com/news/202611/30I70479623C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-11-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】比亚迪以8039.65亿元营收位列2026中国企业500强第24名",
+      "url": "https://auto.ifeng.com/c/8yTlUsjgfs3",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "10处外观升级，尚界Z7T星野套装有何不同？",
+      "url": "https://auto.ifeng.com/c/8yTlBW2k460",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "30 年卖出 300 万辆，长城皮卡到底有什么绝活？",
+      "url": "https://auto.ifeng.com/c/8yTlBW2k45z",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】一汽-大众ID.AURA T6上市两个多月累计订单突破5万单",
+      "url": "https://auto.ifeng.com/c/8yTll6wHZuE",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】极氪第100万辆量产车下线",
+      "url": "https://auto.ifeng.com/c/8yTllDjEhoO",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪以8039.65亿元营收位列2026中国企业500强第24名",
+      "url": "https://auto.news18a.com/news/storys_319787.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "一汽-大众ID.AURA T6上市两个多月累计订单突破5万单",
+      "url": "https://www.news18a.com/news/storys_319782.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "极氪第100万辆量产车下线",
+      "url": "https://www.news18a.com/news/storys_319781.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "享界全新大型豪华轿车路试谍照曝光，计划2027年上市",
+      "url": "https://www.news18a.com/news/storys_319778.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "博主“HouYin才会赢”向小鹏汽车发布致歉信 承认曾发布不实信息",
+      "url": "https://www.news18a.com/news/storys_319779.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "台积电3nm产能配额有限 特斯拉AI5芯片前期供给受限",
+      "url": "https://auto.news18a.com/news/storys_319776.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小艺新大脑正式登陆尊界V800、V680、S800及S800典藏大观",
+      "url": "https://www.news18a.com/news/storys_319773.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "保时捷公开方向盘动态调节及温控专利",
+      "url": "https://www.news18a.com/news/storys_319769.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2026年10月一线城市车型销量榜公布 吉利星越L售出4315辆排名第一",
+      "url": "https://auto.news18a.com/news/storys_319759.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪与英力士汽车就收购法国汉巴赫工厂展开独家谈判",
+      "url": "https://www.news18a.com/news/storys_319751.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Keychron G6 HE 鼠标首发上市：光磁微动，内置电池 499 元、换电 599 元",
+      "url": "https://www.ithome.com/1/034/654.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-11-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "极氪第 100 万辆量产车下线，用时 5 年多",
+      "url": "https://www.ithome.com/1/034/639.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-11-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -69720,9 +69914,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -69744,9 +69938,9 @@
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 29,
+      "candidateCount": 28,
       "status": "ok",
-      "publicLabel": "列表已读 29 条待核验线索"
+      "publicLabel": "列表已读 28 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -69792,17 +69986,18 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 18,
+      "candidateCount": 17,
       "status": "ok",
-      "publicLabel": "列表已读 18 条待核验线索"
+      "publicLabel": "列表已读 17 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     },
     {
       "sourceId": "news18a-auto",

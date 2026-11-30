@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-30T09:59:34.469Z",
+  "collectedAt": "2026-11-30T11:48:45.076Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9296,21 +9296,23 @@
     {
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
-      "status": "ok",
-      "count": 0
+      "status": "failed",
+      "count": 0,
+      "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
     },
     {
       "sourceId": "autohome-industry",
       "url": "https://www.autohome.com.cn/hangye/",
-      "status": "ok",
-      "count": 0
+      "status": "failed",
+      "count": 0,
+      "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
     },
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-11-30T09:58:58.201Z",
+      "collectedAt": "2026-11-30T11:47:28.578Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 40,
+      "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
