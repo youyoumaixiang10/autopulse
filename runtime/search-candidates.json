@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T17:33:19.019Z",
+  "collectedAt": "2026-12-01T19:30:02.337Z",
   "targetDates": [
     "2026-12-01",
     "2026-12-02"
@@ -70118,7 +70118,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "2027款岚图泰山将于12月8日上市 上市即交付",
+      "title": "2027款岚图泰山12月8日上市",
       "url": "https://www.sohu.com/a/1108898728_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70138,7 +70138,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "蔚来11月交付34323台 萤火虫单月交付破1万台",
+      "title": "蔚来11月交付34323台 萤火虫破万台",
       "url": "https://www.sohu.com/a/1108813103_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70148,7 +70148,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "理想11月交付45250台 2026款理想i6破20000辆",
+      "title": "理想11月交付45250台",
       "url": "https://www.sohu.com/a/1108805720_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70158,7 +70158,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "单月交付量首破6万台 小鹏11月交付60041台",
+      "title": "首破6万台 小鹏汽车11月交付60041台",
       "url": "https://www.sohu.com/a/1108823280_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70906,9 +70906,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 4,
+      "candidateCount": 18,
       "status": "ok",
-      "publicLabel": "列表已读 4 条待核验线索"
+      "publicLabel": "列表已读 18 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
@@ -70921,10 +70921,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

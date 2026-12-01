@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-01T17:35:35.327Z",
+  "completedAt": "2026-12-01T19:32:29.081Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 4 条待核验线索"
+      "label": "列表已读 18 条待核验线索"
     },
     {
       "id": "netease-auto",
@@ -425,8 +425,8 @@
       "id": "news18a-auto",
       "name": "网通社",
       "brands": [],
-      "status": "ok",
-      "label": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "label": "直连列表暂不可读，将回退公开检索"
     }
   ]
 }
