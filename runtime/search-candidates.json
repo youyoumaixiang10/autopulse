@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T16:12:47.251Z",
+  "collectedAt": "2026-12-01T17:33:19.019Z",
   "targetDates": [
     "2026-12-01",
     "2026-12-02"
@@ -70118,7 +70118,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "2027款岚图泰山12月8日上市",
+      "title": "2027款岚图泰山将于12月8日上市 上市即交付",
       "url": "https://www.sohu.com/a/1108898728_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70138,7 +70138,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "蔚来11月交付34323台 萤火虫破万台",
+      "title": "蔚来11月交付34323台 萤火虫单月交付破1万台",
       "url": "https://www.sohu.com/a/1108813103_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70148,7 +70148,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "理想11月交付45250台",
+      "title": "理想11月交付45250台 2026款理想i6破20000辆",
       "url": "https://www.sohu.com/a/1108805720_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70158,7 +70158,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "首破6万台 小鹏汽车11月交付60041台",
+      "title": "单月交付量首破6万台 小鹏11月交付60041台",
       "url": "https://www.sohu.com/a/1108823280_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70771,6 +70771,46 @@
       "discoveryPublishedAt": "2026-12-01",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "长安启源NEVO X概念车全球首发 对开门六座布局/翻折方向盘",
+      "url": "https://www.pcauto.com.cn/nation/5195/51958412.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "昊铂埃安BU 11月销量41116辆 连续2个月销量突破4万辆",
+      "url": "https://www.pcauto.com.cn/nation/5195/51958381.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "61.80万元上新！国产宝马X5臻藏版登场 专属内外饰+全套Pro智驾",
+      "url": "https://www.pcauto.com.cn/nation/5195/51957991.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "小马智行获颁长沙自动驾驶汽车测试号牌 加速新一线城市布局",
+      "url": "https://auto.ifeng.com/c/8yVnYlOdyeT",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
     }
   ],
   "sourceResults": [
@@ -70866,9 +70906,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 18,
+      "candidateCount": 4,
       "status": "ok",
-      "publicLabel": "列表已读 18 条待核验线索"
+      "publicLabel": "列表已读 4 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
