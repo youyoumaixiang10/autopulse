@@ -1,31 +1,7 @@
 {
-  "collectedAt": "2026-11-30T11:47:28.519Z",
-  "cutoffDate": "2026-10-16",
+  "collectedAt": "2026-12-01T16:12:28.669Z",
+  "cutoffDate": "2026-10-18",
   "candidates": [
-    {
-      "sourceId": "miit",
-      "sourceName": "工业和信息化部",
-      "sourceType": "government",
-      "title": "《道路机动车辆生产企业及产品》（第411批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十批）、《减免车辆购置税的新能源汽车车型目录》（第三十五批）",
-      "publishedAt": "2026-10-16",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_05ec097bce334f6ab44105b1fe3030ee.html"
-    },
-    {
-      "sourceId": "miit",
-      "sourceName": "工业和信息化部",
-      "sourceType": "government",
-      "title": "关于《道路机动车辆生产企业及产品公告》（第412批）和《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十一批）拟发布内容的公示",
-      "publishedAt": "2026-10-16",
-      "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_e0939930406e46e6a478bfbc25c80f38.html"
-    },
-    {
-      "sourceId": "byd-news",
-      "sourceName": "比亚迪新闻中心",
-      "sourceType": "official",
-      "title": "比亚迪成为2026年APEC会议官方合作伙伴",
-      "publishedAt": "2026-10-16",
-      "url": "https://prod.byd.com/cn/detail636"
-    },
     {
       "sourceId": "li-auto-news",
       "sourceName": "理想汽车媒体中心",
@@ -185,6 +161,30 @@
       "title": "乐道L60完成第120,000台新车交付，CBA首位00后总冠军徐杰成为新黑骑士版车主",
       "publishedAt": "2026-11-30",
       "url": "https://www.onvo.cn/news/20261130001"
+    },
+    {
+      "sourceId": "li-auto-news",
+      "sourceName": "理想汽车媒体中心",
+      "sourceType": "official",
+      "title": "理想汽车2026年11月交付45,250辆",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.lixiang.com/news/192.html"
+    },
+    {
+      "sourceId": "nio-official",
+      "sourceName": "蔚来新闻中心",
+      "sourceType": "official",
+      "title": "NIO Inc. Delivers 368,870 Vehicles in Jan–Nov 2026, with firefly’s November Deliveries Surpassing 10,000",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.nio.com/news/20261201001"
+    },
+    {
+      "sourceId": "byd-news",
+      "sourceName": "比亚迪新闻中心",
+      "sourceType": "official",
+      "title": "比亚迪11月销售突破50万辆，创年内新高！",
+      "publishedAt": "2026-12-01",
+      "url": "https://prod.byd.com/cn/detail641"
     }
   ],
   "failedSources": [],
@@ -194,7 +194,7 @@
       "sourceId": "li-auto-news",
       "status": "ok",
       "count": 21,
-      "latestPublishedAt": "2026-11-04",
+      "latestPublishedAt": "2026-12-01",
       "reason": null
     },
     {
@@ -226,37 +226,37 @@
       "sourceId": "nio-official",
       "status": "ok",
       "count": 11,
-      "latestPublishedAt": "2026-11-25",
+      "latestPublishedAt": "2026-12-01",
       "reason": null
     },
     {
       "sourceId": "byd-news",
       "url": "https://prod.byd.com/cn/news",
-      "checkedAt": "2026-11-30T11:47:01.340Z",
-      "status": "no-recent-updates",
+      "checkedAt": "2026-12-01T16:12:09.224Z",
+      "status": "collected",
       "listRead": true,
-      "itemCount": 172,
-      "recentCount": 0,
-      "latestPublishedAt": "2026-11-18",
-      "since": "2026-11-23",
+      "itemCount": 173,
+      "recentCount": 1,
+      "latestPublishedAt": "2026-12-01",
+      "since": "2026-11-25",
       "pageCount": 4
     },
     {
       "sourceId": "deepal-news",
       "url": "https://deepal.com.cn/news",
-      "checkedAt": "2026-11-30T11:47:01.340Z",
+      "checkedAt": "2026-12-01T16:12:09.224Z",
       "status": "no-recent-updates",
       "listRead": true,
       "itemCount": 46,
       "recentCount": 0,
       "latestPublishedAt": "2026-06-15",
-      "since": "2026-11-23",
+      "since": "2026-11-25",
       "pageCount": 1
     },
     {
       "sourceId": "zeekr-info",
       "url": "https://www.zeekrlife.com/information",
-      "checkedAt": "2026-11-30T11:47:01.340Z",
+      "checkedAt": "2026-12-01T16:12:09.224Z",
       "status": "failed",
       "listRead": false,
       "candidateCount": 0,
@@ -265,7 +265,7 @@
     {
       "sourceId": "leapmotor-news",
       "url": "https://leapmotor.cn/news/news.html",
-      "checkedAt": "2026-11-30T11:47:01.340Z",
+      "checkedAt": "2026-12-01T16:12:09.224Z",
       "status": "partial",
       "listRead": false,
       "candidateCount": 0,
@@ -275,7 +275,7 @@
     {
       "sourceId": "tesla-home",
       "url": "https://www.tesla.cn/blog",
-      "checkedAt": "2026-11-30T11:47:14.191Z",
+      "checkedAt": "2026-12-01T16:12:22.152Z",
       "listRead": true,
       "status": "no-recent-updates",
       "candidateCount": 0,
@@ -285,17 +285,16 @@
     {
       "sourceId": "galaxy-official",
       "url": "https://galaxy.geely.com/news",
-      "checkedAt": "2026-11-30T11:47:14.196Z",
-      "listRead": false,
+      "checkedAt": "2026-12-01T16:12:22.156Z",
+      "listRead": true,
       "status": "partial",
       "candidateCount": 0,
-      "publicLabel": "官网新闻接口暂不可读",
-      "error": "fetch failed"
+      "publicLabel": "新闻接口可读，但返回条目没有可公开访问的详情链接"
     },
     {
       "sourceId": "li-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.658Z",
+      "collectedAt": "2026-12-01T16:12:27.776Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/lixiangzhizao",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -304,7 +303,7 @@
     {
       "sourceId": "denza-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.614Z",
+      "collectedAt": "2026-12-01T16:12:27.779Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/2664689831",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -313,7 +312,7 @@
     {
       "sourceId": "byd-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.613Z",
+      "collectedAt": "2026-12-01T16:12:27.776Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/bydauto",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -322,7 +321,7 @@
     {
       "sourceId": "leapmotor-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.609Z",
+      "collectedAt": "2026-12-01T16:12:27.773Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/u/5872290888",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -331,7 +330,7 @@
     {
       "sourceId": "nio-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.899Z",
+      "collectedAt": "2026-12-01T16:12:28.063Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/nextevofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -340,7 +339,7 @@
     {
       "sourceId": "onvo-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.890Z",
+      "collectedAt": "2026-12-01T16:12:28.076Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7892483716",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -349,7 +348,7 @@
     {
       "sourceId": "xiaomi-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.912Z",
+      "collectedAt": "2026-12-01T16:12:28.075Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7871239944",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -358,7 +357,7 @@
     {
       "sourceId": "xpeng-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:27.938Z",
+      "collectedAt": "2026-12-01T16:12:28.067Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/5710264970",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -367,7 +366,7 @@
     {
       "sourceId": "voyah-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.176Z",
+      "collectedAt": "2026-12-01T16:12:28.354Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7351024207",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -376,7 +375,7 @@
     {
       "sourceId": "avatr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.179Z",
+      "collectedAt": "2026-12-01T16:12:28.362Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/avatr",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -385,7 +384,7 @@
     {
       "sourceId": "deepal-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.204Z",
+      "collectedAt": "2026-12-01T16:12:28.368Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/7751244203",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -394,7 +393,7 @@
     {
       "sourceId": "tesla-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.221Z",
+      "collectedAt": "2026-12-01T16:12:28.373Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/teslaofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -403,7 +402,7 @@
     {
       "sourceId": "zeekr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.473Z",
+      "collectedAt": "2026-12-01T16:12:28.647Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7576049404",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -412,7 +411,7 @@
     {
       "sourceId": "galaxy-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.471Z",
+      "collectedAt": "2026-12-01T16:12:28.649Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7794864065",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -421,7 +420,7 @@
     {
       "sourceId": "changan-qiyuan-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.482Z",
+      "collectedAt": "2026-12-01T16:12:28.652Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3194397971",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -430,7 +429,7 @@
     {
       "sourceId": "hima-weibo",
       "status": "degraded",
-      "collectedAt": "2026-11-30T11:47:28.516Z",
+      "collectedAt": "2026-12-01T16:12:28.666Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3032210184",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",

@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-11-30T11:51:17.152Z",
+  "checkedAt": "2026-12-01T16:19:37.297Z",
   "passed": true,
   "summary": {
-    "completeBrands": 8,
+    "completeBrands": 6,
     "totalBrands": 16,
-    "healthyMedia": 7,
+    "healthyMedia": 10,
     "totalMedia": 17,
     "policyHealthy": true,
-    "unresolvedCandidates": 1407
+    "unresolvedCandidates": 1419
   },
   "brands": [
     {
@@ -28,7 +28,7 @@
           "id": "hima-weibo",
           "sourceId": "hima-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.516Z",
+          "collectedAt": "2026-12-01T16:12:28.666Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3032210184",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -40,23 +40,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -69,19 +67,19 @@
         "status": "skipped",
         "sourceCount": 0
       },
-      "state": "complete",
+      "state": "partial",
       "officialStatuses": [
         {
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-11-30T11:47:01.340Z",
-          "status": "no-recent-updates",
+          "checkedAt": "2026-12-01T16:12:09.224Z",
+          "status": "collected",
           "listRead": true,
-          "itemCount": 172,
-          "recentCount": 0,
-          "latestPublishedAt": "2026-11-18",
-          "since": "2026-11-23",
+          "itemCount": 173,
+          "recentCount": 1,
+          "latestPublishedAt": "2026-12-01",
+          "since": "2026-11-25",
           "pageCount": 4
         }
       ],
@@ -90,7 +88,7 @@
           "id": "byd-weibo",
           "sourceId": "byd-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.613Z",
+          "collectedAt": "2026-12-01T16:12:27.776Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/bydauto",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -102,23 +100,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -137,7 +133,7 @@
           "id": "leapmotor-news",
           "sourceId": "leapmotor-news",
           "url": "https://leapmotor.cn/news/news.html",
-          "checkedAt": "2026-11-30T11:47:01.340Z",
+          "checkedAt": "2026-12-01T16:12:09.224Z",
           "status": "partial",
           "listRead": false,
           "candidateCount": 0,
@@ -150,7 +146,7 @@
           "id": "leapmotor-weibo",
           "sourceId": "leapmotor-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.609Z",
+          "collectedAt": "2026-12-01T16:12:27.773Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/u/5872290888",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -162,23 +158,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -199,7 +193,7 @@
           "sourceId": "nio-official",
           "status": "ok",
           "count": 11,
-          "latestPublishedAt": "2026-11-25",
+          "latestPublishedAt": "2026-12-01",
           "reason": null
         }
       ],
@@ -208,7 +202,7 @@
           "id": "nio-weibo",
           "sourceId": "nio-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.899Z",
+          "collectedAt": "2026-12-01T16:12:28.063Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/nextevofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -220,23 +214,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -266,7 +258,7 @@
           "id": "onvo-weibo",
           "sourceId": "onvo-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.890Z",
+          "collectedAt": "2026-12-01T16:12:28.076Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7892483716",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -278,23 +270,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -315,7 +305,7 @@
           "sourceId": "li-auto-news",
           "status": "ok",
           "count": 21,
-          "latestPublishedAt": "2026-11-04",
+          "latestPublishedAt": "2026-12-01",
           "reason": null
         }
       ],
@@ -324,7 +314,7 @@
           "id": "li-auto-weibo",
           "sourceId": "li-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.658Z",
+          "collectedAt": "2026-12-01T16:12:27.776Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/lixiangzhizao",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -336,23 +326,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -371,7 +359,7 @@
           "id": "zeekr-info",
           "sourceId": "zeekr-info",
           "url": "https://www.zeekrlife.com/information",
-          "checkedAt": "2026-11-30T11:47:01.340Z",
+          "checkedAt": "2026-12-01T16:12:09.224Z",
           "status": "failed",
           "listRead": false,
           "candidateCount": 0,
@@ -383,7 +371,7 @@
           "id": "zeekr-weibo",
           "sourceId": "zeekr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.473Z",
+          "collectedAt": "2026-12-01T16:12:28.647Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7576049404",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -395,23 +383,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -436,7 +422,7 @@
           "id": "xiaomi-auto-weibo",
           "sourceId": "xiaomi-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.912Z",
+          "collectedAt": "2026-12-01T16:12:28.075Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7871239944",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -448,23 +434,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -489,7 +473,7 @@
           "id": "xpeng-weibo",
           "sourceId": "xpeng-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.938Z",
+          "collectedAt": "2026-12-01T16:12:28.067Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/5710264970",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -501,23 +485,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -542,7 +524,7 @@
           "id": "voyah-weibo",
           "sourceId": "voyah-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.176Z",
+          "collectedAt": "2026-12-01T16:12:28.354Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7351024207",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -554,23 +536,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -604,7 +584,7 @@
           "id": "avatr-weibo",
           "sourceId": "avatr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.179Z",
+          "collectedAt": "2026-12-01T16:12:28.362Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/avatr",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -616,23 +596,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -651,13 +629,13 @@
           "id": "deepal-news",
           "sourceId": "deepal-news",
           "url": "https://deepal.com.cn/news",
-          "checkedAt": "2026-11-30T11:47:01.340Z",
+          "checkedAt": "2026-12-01T16:12:09.224Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 46,
           "recentCount": 0,
           "latestPublishedAt": "2026-06-15",
-          "since": "2026-11-23",
+          "since": "2026-11-25",
           "pageCount": 1
         },
         {
@@ -670,7 +648,7 @@
           "id": "deepal-weibo",
           "sourceId": "deepal-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.204Z",
+          "collectedAt": "2026-12-01T16:12:28.368Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/7751244203",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -682,23 +660,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -711,7 +687,7 @@
         "status": "skipped",
         "sourceCount": 0
       },
-      "state": "complete",
+      "state": "partial",
       "officialStatuses": [
         {
           "id": "denza-official",
@@ -721,13 +697,13 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-11-30T11:47:01.340Z",
-          "status": "no-recent-updates",
+          "checkedAt": "2026-12-01T16:12:09.224Z",
+          "status": "collected",
           "listRead": true,
-          "itemCount": 172,
-          "recentCount": 0,
-          "latestPublishedAt": "2026-11-18",
-          "since": "2026-11-23",
+          "itemCount": 173,
+          "recentCount": 1,
+          "latestPublishedAt": "2026-12-01",
+          "since": "2026-11-25",
           "pageCount": 4
         }
       ],
@@ -736,7 +712,7 @@
           "id": "denza-weibo",
           "sourceId": "denza-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:27.614Z",
+          "collectedAt": "2026-12-01T16:12:27.779Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/2664689831",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -748,23 +724,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -783,12 +757,11 @@
           "id": "galaxy-official",
           "sourceId": "galaxy-official",
           "url": "https://galaxy.geely.com/news",
-          "checkedAt": "2026-11-30T11:47:14.196Z",
-          "listRead": false,
+          "checkedAt": "2026-12-01T16:12:22.156Z",
+          "listRead": true,
           "status": "partial",
           "candidateCount": 0,
-          "publicLabel": "官网新闻接口暂不可读",
-          "error": "fetch failed"
+          "publicLabel": "新闻接口可读，但返回条目没有可公开访问的详情链接"
         }
       ],
       "socialStatuses": [
@@ -796,7 +769,7 @@
           "id": "galaxy-weibo",
           "sourceId": "galaxy-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.471Z",
+          "collectedAt": "2026-12-01T16:12:28.649Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7794864065",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -808,23 +781,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -843,7 +814,7 @@
           "id": "tesla-home",
           "sourceId": "tesla-home",
           "url": "https://www.tesla.cn/blog",
-          "checkedAt": "2026-11-30T11:47:14.191Z",
+          "checkedAt": "2026-12-01T16:12:22.152Z",
           "listRead": true,
           "status": "no-recent-updates",
           "candidateCount": 0,
@@ -856,7 +827,7 @@
           "id": "tesla-weibo",
           "sourceId": "tesla-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.221Z",
+          "collectedAt": "2026-12-01T16:12:28.373Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/teslaofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -868,23 +839,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -913,7 +882,7 @@
           "id": "changan-qiyuan-weibo",
           "sourceId": "changan-qiyuan-weibo",
           "status": "degraded",
-          "collectedAt": "2026-11-30T11:47:28.482Z",
+          "collectedAt": "2026-12-01T16:12:28.652Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3194397971",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -925,23 +894,21 @@
           "id": "autohome-news",
           "sourceId": "autohome-news",
           "url": "https://www.autohome.com.cn/news//",
-          "status": "failed",
-          "count": 0,
-          "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 30
         },
         {
           "id": "autohome-industry",
           "sourceId": "autohome-industry",
           "url": "https://www.autohome.com.cn/hangye/",
-          "status": "failed",
-          "count": 0,
-          "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+          "status": "ok",
+          "count": 0
         },
         {
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-11-30T11:47:28.578Z",
+          "collectedAt": "2026-12-01T16:12:28.732Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -955,25 +922,23 @@
       "name": "汽车之家资讯",
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
-      "status": "failed",
-      "count": 0,
-      "reason": "The operation was aborted due to timeout；直接请求也失败：连接超时"
+      "status": "ok",
+      "count": 30
     },
     {
       "id": "autohome-industry",
       "name": "汽车之家行业频道",
       "sourceId": "autohome-industry",
       "url": "https://www.autohome.com.cn/hangye/",
-      "status": "failed",
-      "count": 0,
-      "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation；直接请求也失败：连接超时"
+      "status": "ok",
+      "count": 0
     },
     {
       "id": "dongchedi-news",
       "name": "懂车帝资讯",
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-11-30T11:47:28.578Z",
+      "collectedAt": "2026-12-01T16:12:28.732Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -1024,9 +989,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 10,
+      "candidateCount": 18,
       "status": "ok",
-      "publicLabel": "列表已读 10 条待核验线索"
+      "publicLabel": "列表已读 18 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
@@ -1034,9 +999,9 @@
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 28,
-      "status": "ok",
-      "publicLabel": "列表已读 28 条待核验线索"
+      "candidateCount": 0,
+      "status": "no-recent-updates",
+      "publicLabel": "列表已读，窗口内未解析到新闻链接"
     },
     {
       "id": "chezhitong-auto",
@@ -1094,20 +1059,19 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 17,
+      "candidateCount": 18,
       "status": "ok",
-      "publicLabel": "列表已读 17 条待核验线索"
+      "publicLabel": "列表已读 18 条待核验线索"
     },
     {
       "id": "netease-auto",
       "name": "网易汽车",
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     },
     {
       "id": "news18a-auto",

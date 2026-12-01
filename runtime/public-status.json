@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-11-30T11:51:17.174Z",
+  "completedAt": "2026-12-01T16:19:37.323Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -18,8 +18,8 @@
         "比亚迪",
         "腾势"
       ],
-      "status": "no-recent-updates",
-      "label": "列表可读 · 最近发布 2026-11-18"
+      "status": "collected",
+      "label": "已读 173 条"
     },
     {
       "id": "li-auto-news",
@@ -109,7 +109,7 @@
         "吉利银河"
       ],
       "status": "partial",
-      "label": "官网新闻接口暂不可读"
+      "label": "新闻接口可读，但返回条目没有可公开访问的详情链接"
     },
     {
       "id": "deepal-news",
@@ -313,15 +313,15 @@
       "id": "autohome-news",
       "name": "汽车之家资讯",
       "brands": [],
-      "status": "failed",
-      "label": "读取异常"
+      "status": "ok",
+      "label": "已读 30 条"
     },
     {
       "id": "autohome-industry",
       "name": "汽车之家行业频道",
       "brands": [],
-      "status": "failed",
-      "label": "读取异常"
+      "status": "ok",
+      "label": "已读 0 条"
     },
     {
       "id": "dongchedi-news",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 10 条待核验线索"
+      "label": "列表已读 18 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
-      "status": "ok",
-      "label": "列表已读 28 条待核验线索"
+      "status": "no-recent-updates",
+      "label": "列表已读，窗口内未解析到新闻链接"
     },
     {
       "id": "chezhitong-auto",
@@ -412,14 +412,14 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 17 条待核验线索"
+      "label": "列表已读 18 条待核验线索"
     },
     {
       "id": "netease-auto",
       "name": "网易汽车",
       "brands": [],
-      "status": "partial",
-      "label": "直连列表暂不可读，将回退公开检索"
+      "status": "ok",
+      "label": "列表已读 30 条待核验线索"
     },
     {
       "id": "news18a-auto",
