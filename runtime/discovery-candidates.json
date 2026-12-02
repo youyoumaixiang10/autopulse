@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T19:29:48.041Z",
+  "collectedAt": "2026-12-02T21:39:56.041Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9307,7 +9307,7 @@
       "sourceId": "autohome-news",
       "sourceName": "汽车之家资讯",
       "sourceType": "vertical-media",
-      "title": "8家销量突破5万台 小米/小鹏等位列其中 11月中国品牌销量汇总",
+      "title": "12家销量突破5万台 小米/小鹏等位列其中 11月中国品牌销量汇总",
       "sourceMonth": "2026-12",
       "url": "https://www.autohome.com.cn/news/202612/1318821.html",
       "candidateBrands": [
@@ -9541,6 +9541,77 @@
         "吉利银河"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "方程豹鲨鱼国内上市：21.68万元，一款配置，玩法你定",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318842.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "售21.68万元 双电机插混动力 方程豹鲨鱼正式上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318841.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "将于2027年一季度上市/或售50万以上 阿维塔T09车色官图发布",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318839.html",
+      "candidateBrands": [
+        "阿维塔"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "长安汽车11月销量24.22万辆 海外销量9.34万辆 阿维塔交付7137台",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318828.html",
+      "candidateBrands": [
+        "阿维塔"
+      ],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "2028年电池包方案将升级 新蔚来ET5T/ES6及乐道战略性车型将推出",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318826.html",
+      "candidateBrands": [
+        "蔚来",
+        "乐道"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "长城汽车11月销量136084辆 同比增长2.15% 哈弗11月销量89567台",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318825.html",
+      "candidateBrands": [],
+      "industry": true
     }
   ],
   "sourceResults": [
@@ -9548,7 +9619,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 30
+      "count": 31
     },
     {
       "sourceId": "autohome-industry",
@@ -9559,7 +9630,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-01T19:29:36.283Z",
+      "collectedAt": "2026-12-02T21:39:44.035Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
