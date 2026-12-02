@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T21:40:02.685Z",
+  "collectedAt": "2026-12-02T22:51:17.660Z",
   "targetDates": [
     "2026-12-02",
     "2026-12-03"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-11-29 2026-11-30",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-02 2026-12-03",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-11-29 2026-11-30",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-02 2026-12-03",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-11-29 2026-11-30",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-02 2026-12-03",
       "verificationStatus": "media-discovery"
     },
     {
@@ -68775,7 +68775,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "全新蓝山正式亮相广州车展",
+      "title": "全新蓝山正式上市 售价26.98-30.98万元",
       "url": "https://www.sohu.com/a/1108284159_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -68805,7 +68805,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "广汽弹匣电池3.0亮相车展",
+      "title": "广汽发布弹匣电池3.0技术 推出“两硬三防”方案",
       "url": "https://www.sohu.com/a/1108186962_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "9欧盟打的一手好算盘，只要金属不要脏粉103.35w",
+      "title": "6欧盟打的一手好算盘，只要金属不要脏粉117.27w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71023,7 +71023,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "11.29万起 2027款凯翼昆仑上市",
+      "title": "11.29万元起售 2027款凯翼昆仑正式上市",
       "url": "https://www.sohu.com/a/1109324208_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼混动皮卡上市",
+      "title": "方程豹鲨鱼混动皮卡上市 综合续航超900km",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71540,9 +71540,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -71612,9 +71612,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 20,
+      "candidateCount": 15,
       "status": "ok",
-      "publicLabel": "列表已读 20 条待核验线索"
+      "publicLabel": "列表已读 15 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
