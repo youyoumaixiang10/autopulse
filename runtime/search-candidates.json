@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T22:51:17.660Z",
+  "collectedAt": "2026-12-03T00:39:00.749Z",
   "targetDates": [
     "2026-12-02",
     "2026-12-03"
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6欧盟打的一手好算盘，只要金属不要脏粉117.27w",
+      "title": "3欧盟打的一手好算盘，只要金属不要脏粉125.1w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼混动皮卡上市 综合续航超900km",
+      "title": "综合续航超900km 方程豹鲨鱼售价21.68万元",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71517,6 +71517,252 @@
       "discoveryPublishedAt": "2026-12-02",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "能完成销量目标的新势力车企 只剩极氪和零跑?",
+      "url": "https://www.sohu.com/a/1109569956_790382",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "德国人想把大众集团卖给中国比亚迪?",
+      "url": "https://www.sohu.com/a/1108865458_120735448",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "地平线蔚来接连发声 国产智驾芯片怎么了？",
+      "url": "https://www.sohu.com/a/1109478739_742622",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "11月车市回暖了? 多家车企销量出炉",
+      "url": "https://www.sohu.com/a/1109522747_151980",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "昨晚比亚迪又发新车，数据平平，甚至不够看，却捅了友商护城河",
+      "url": "https://auto.ifeng.com/c/8yY06XKmGMg",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】NHTSA推进无方向盘无踏板车辆联邦法规，已提出六项安全标准修订方案",
+      "url": "https://auto.ifeng.com/c/8yXxuU2p59o",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】保时捷公布纯电718 Boxster设计草图 计划2027年第一季度推出",
+      "url": "https://auto.ifeng.com/c/8yXy74DK6aP",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】宝马集团宣布BMW ALPINA B7和XB7将于2027年亮相",
+      "url": "https://auto.ifeng.com/c/8yXyszFsaTv",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "保时捷公布纯电718 Boxster设计草图 计划2027年第一季度推出",
+      "url": "https://auto.news18a.com/news/storys_320744.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "NHTSA推进无方向盘无踏板车辆联邦法规，已提出六项安全标准修订方案",
+      "url": "https://www.news18a.com/news/storys_320742.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马集团宣布BMW ALPINA B7和XB7将于2027年亮相",
+      "url": "https://www.news18a.com/news/storys_320739.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "右舵版理想MEGA将于12月9日在香港上市",
+      "url": "https://www.news18a.com/news/storys_320726.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行宣布全维服务能力升级并推出雪天服务保障活动",
+      "url": "https://auto.news18a.com/news/storys_320570.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽通用五菱第三届致敬奋斗者大会在广西柳州启幕",
+      "url": "https://www.news18a.com/news/storys_320562.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "方程豹鲨鱼皮卡2026年12月2日国内上市，官方指导价21.68万元起",
+      "url": "https://auto.news18a.com/news/storys_320558.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪仰望U9X将于12月10日入驻游戏Gran Turismo 7",
+      "url": "https://www.news18a.com/news/storys_320545.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "腾势汽车公布N8首批车主画像数据",
+      "url": "https://auto.news18a.com/news/storys_320542.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "智己汽车公布全新智己LS9配置信息，12月10日亮相",
+      "url": "https://www.news18a.com/news/storys_320532.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "美国无方向盘无踏板自动驾驶车辆联邦法规即将落地，特斯拉 Cybercab 合规路径将明确",
+      "url": "https://www.ithome.com/1/036/072.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-03",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "保时捷揭晓纯电 718 Boxster 设计图：依旧双座敞篷，明年一季度见",
+      "url": "https://www.ithome.com/1/036/071.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-03",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比 7 系和 X7 更豪华的宝马来了，BMW ALPINA B7/XB7 双车官宣明年亮相",
+      "url": "https://www.ithome.com/1/036/067.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-03",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1203：英伟达黄仁勋首次公开承认有多起婚外情；曝快手开启新一轮大裁员；21.68 万元比亚迪方程豹鲨鱼皮卡上市；中国首次迈入极高人类发展水平...",
+      "url": "https://www.ithome.com/1/036/066.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-03",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉 Robotaxi 车队行驶里程突破 1000 万英里，奥斯汀服务区扩大 56%",
+      "url": "https://www.ithome.com/1/036/064.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-03",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "金巴尔 · 马斯克称 AI 领域赢家寥寥：如果哥哥埃隆的 SpaceX 与特斯拉合并，就有机会跻身其中",
+      "url": "https://www.ithome.com/1/036/061.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-03",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -71540,9 +71786,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -71556,9 +71802,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -71612,9 +71858,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 15,
+      "candidateCount": 5,
       "status": "ok",
-      "publicLabel": "列表已读 15 条待核验线索"
+      "publicLabel": "列表已读 5 条待核验线索"
     },
     {
       "sourceId": "netease-auto",

@@ -1,115 +1,115 @@
 {
-  "completedAt": "2026-12-02T22:53:19.665Z",
-  "durationMs": 120857,
+  "completedAt": "2026-12-03T00:40:53.872Z",
+  "durationMs": 112421,
   "fetched": 124,
-  "skipped": 2813,
+  "skipped": 2837,
   "cached": 4735,
   "failures": [
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304071.html",
+      "url": "https://www.news18a.com/news/storys_304067.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304056.html",
+      "url": "https://www.news18a.com/news/storys_304068.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304051.html",
+      "url": "https://www.news18a.com/news/storys_304064.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304047.html",
+      "url": "https://www.news18a.com/news/storys_304058.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_303569.html",
+      "url": "https://www.news18a.com/news/storys_304055.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_301101.html",
+      "url": "https://www.news18a.com/news/storys_304054.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_300904.html",
+      "url": "https://www.news18a.com/news/storys_304053.html",
       "reason": "The operation was aborted due to timeout"
     },
     {
       "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_299736.html",
+      "url": "https://www.news18a.com/news/storys_304052.html",
       "reason": "The operation was aborted due to timeout"
     }
   ],
   "sourceBudgets": [
     {
       "sourceId": "dongchedi-news",
-      "failureMs": 184205,
-      "skipped": 164,
+      "failureMs": 154706,
+      "skipped": 163,
       "stopped": true
     },
     {
+      "sourceId": "gasgoo-auto",
+      "failureMs": 41446,
+      "skipped": 0,
+      "stopped": false
+    },
+    {
       "sourceId": "autohome-news",
-      "failureMs": 3565,
+      "failureMs": 4106,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "yiche-news",
-      "failureMs": 30217,
-      "skipped": 0,
-      "stopped": false
-    },
-    {
-      "sourceId": "gasgoo-auto",
-      "failureMs": 49006,
+      "failureMs": 36540,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sina-auto",
-      "failureMs": 112943,
-      "skipped": 91,
+      "failureMs": 93889,
+      "skipped": 90,
       "stopped": true
     },
     {
       "sourceId": "chezhitong-auto",
-      "failureMs": 6763,
-      "skipped": 0,
-      "stopped": false
-    },
-    {
-      "sourceId": "pcauto-news",
-      "failureMs": 15041,
+      "failureMs": 7720,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sohu-auto",
-      "failureMs": 100042,
-      "skipped": 542,
+      "failureMs": 96622,
+      "skipped": 545,
       "stopped": true
     },
     {
+      "sourceId": "pcauto-news",
+      "failureMs": 18950,
+      "skipped": 0,
+      "stopped": false
+    },
+    {
       "sourceId": "news18a-auto",
-      "failureMs": 210942,
-      "skipped": 2016,
+      "failureMs": 195456,
+      "skipped": 2039,
       "stopped": true
     },
     {
       "sourceId": "ithome-auto",
-      "failureMs": 751,
+      "failureMs": 933,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "ifeng-auto",
-      "failureMs": 3047,
+      "failureMs": 2398,
       "skipped": 0,
       "stopped": false
     }
