@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T01:09:21.877Z",
+  "collectedAt": "2026-12-04T02:05:46.564Z",
   "targetDates": [
     "2026-12-03",
     "2026-12-04"
@@ -70158,7 +70158,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "小鹏11月交付破6万台",
+      "title": "单月交付量首破6万台 小鹏汽车11月交付60041台",
       "url": "https://www.sohu.com/a/1108823280_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1欧盟打的一手好算盘，只要金属不要脏粉170.55w",
+      "title": "4欧盟打的一手好算盘，只要金属不要脏粉121.02w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼混动皮卡续航900km",
+      "title": "综合续航超900km 方程豹鲨鱼售价21.68万元",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利汽车设计论坛召开",
+      "title": "吉利汽车设计论坛举办 设计话语体系共识渐成",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72534,7 +72534,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "砍下代智驾芯片!特斯拉也被这个问题难住",
+      "title": "传马斯克砍掉下一代智驾芯片!特斯拉也被这个问题难住了",
       "url": "https://www.sohu.com/a/1109934251_742622",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72564,7 +72564,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼 其实是豹5装个后斗?",
+      "title": "21.68万的方程豹鲨鱼 其实是豹5装了个后斗?",
       "url": "https://www.sohu.com/a/1110018799_355019",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72584,7 +72584,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图梦想家9右舵版香港首秀",
+      "title": "岚图梦想家9右舵版中国香港首秀 12月15日上市",
       "url": "https://www.sohu.com/a/1109759720_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72661,6 +72661,188 @@
       "discoveryPublishedAt": "2026-12-04",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】宝马将推出限量3辆的M2 Edition #20，计划于2027年1月东京改装车展亮相",
+      "url": "https://auto.ifeng.com/c/8yZmjRe46EH",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】印度JSW集团发布首款插混SUV Combat 售价410万印度卢比",
+      "url": "https://auto.ifeng.com/c/8yZn48KoVYU",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉董事长称尚未与SpaceX就合并达成协议",
+      "url": "https://auto.ifeng.com/c/8yZnHgdR6Bc",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马将推出限量3辆的M2 Edition #20，计划于2027年1月东京改装车展亮相",
+      "url": "https://auto.news18a.com/news/storys_321124.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "印度JSW集团发布首款插混SUV Combat 售价410万印度卢比",
+      "url": "https://www.news18a.com/news/storys_321120.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉董事长称尚未与SpaceX就合并达成协议",
+      "url": "https://www.news18a.com/news/storys_321118.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏汇天与鹰航合作推动飞行汽车在印尼商业化落地",
+      "url": "https://www.news18a.com/news/storys_321114.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "日产汽车推进“Re:Nissan”复兴计划，预计2027年2月公布下一阶段增长战略",
+      "url": "https://www.news18a.com/news/storys_321111.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "现代汽车在韩国蔚山建成耗资20亿美元电动汽车工厂",
+      "url": "https://auto.news18a.com/news/storys_321112.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田计划未来一年在美国市场推出13款车型",
+      "url": "https://www.news18a.com/news/storys_321109.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宾利发布两款“巴塞罗那地中海系列”特别定制欧陆车型",
+      "url": "https://www.news18a.com/news/storys_321107.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克在特斯拉2026年年度股东大会上称Cybertruck生产线至少运行至2027年夏天",
+      "url": "https://www.news18a.com/news/storys_321103.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雪佛兰在巴西公布纯电两厢车Joy EV，预计2027年上市",
+      "url": "https://auto.news18a.com/news/storys_321097.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "华为智能汽车解决方案BU发布乾崑11月安全出行报告",
+      "url": "https://www.news18a.com/news/storys_321064.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "乘联分会发布11月乘用车市场初步统计数据",
+      "url": "https://auto.news18a.com/news/storys_320905.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小马智行获颁长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测",
+      "url": "https://www.news18a.com/news/storys_320892.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "全球限 3 辆：宝马下月将展示 M2 Edition #20，致敬 20 号勒芒赛车",
+      "url": "https://www.ithome.com/1/036/741.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉董事长罗宾 · 德诺姆：尚未就合并与 SpaceX 达成协议，无法保证一定能成功",
+      "url": "https://www.ithome.com/1/036/717.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -72684,9 +72866,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -72700,9 +72882,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 14,
+      "candidateCount": 12,
       "status": "ok",
-      "publicLabel": "列表已读 14 条待核验线索"
+      "publicLabel": "列表已读 12 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -72756,9 +72938,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 26,
+      "candidateCount": 16,
       "status": "ok",
-      "publicLabel": "列表已读 26 条待核验线索"
+      "publicLabel": "列表已读 16 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
@@ -72771,11 +72953,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
