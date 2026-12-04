@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T00:38:53.972Z",
+  "collectedAt": "2026-12-04T00:08:39.812Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9612,6 +9612,42 @@
       "url": "https://www.autohome.com.cn/news/202612/1318825.html",
       "candidateBrands": [],
       "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "何小鹏：小鹏人形机器人IRON定价超30万元 利润有望超过汽车业务",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318854.html",
+      "candidateBrands": [
+        "小鹏"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全新蔚来ET5T计划12月19日正式发布/2027年4月开始交付",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318849.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "首付7.99万/月供1333元起 小米澎程系列推出12月购车权益",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318848.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9619,7 +9655,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 31
+      "count": 26
     },
     {
       "sourceId": "autohome-industry",
@@ -9630,7 +9666,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-03T00:38:42.263Z",
+      "collectedAt": "2026-12-04T00:08:28.232Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
