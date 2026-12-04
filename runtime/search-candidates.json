@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T02:05:46.564Z",
+  "collectedAt": "2026-12-04T03:18:22.520Z",
   "targetDates": [
     "2026-12-03",
     "2026-12-04"
@@ -67361,7 +67361,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "广汽集团六品牌亮相广州车展",
+      "title": "广汽六品牌亮相广州车展",
       "url": "https://www.sohu.com/a/1107875211_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -67381,7 +67381,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "问界L3技术会 新M7首秀",
+      "title": "问界L3技术会新M7首秀",
       "url": "https://www.sohu.com/a/1107879327_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70158,7 +70158,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "单月交付量首破6万台 小鹏汽车11月交付60041台",
+      "title": "小鹏11月交付破6万台",
       "url": "https://www.sohu.com/a/1108823280_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "4欧盟打的一手好算盘，只要金属不要脏粉121.02w",
+      "title": "1欧盟打的一手好算盘，只要金属不要脏粉177.96w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71023,7 +71023,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "11.29万元起售 2027款凯翼昆仑正式上市",
+      "title": "凯翼昆仑2027款上市",
       "url": "https://www.sohu.com/a/1109324208_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "综合续航超900km 方程豹鲨鱼售价21.68万元",
+      "title": "方程豹鲨鱼混动皮卡发布",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利汽车设计论坛举办 设计话语体系共识渐成",
+      "title": "2026吉利汽车设计论坛举办",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72534,7 +72534,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "传马斯克砍掉下一代智驾芯片!特斯拉也被这个问题难住了",
+      "title": "砍下代智驾芯片!特斯拉也被这个问题难住",
       "url": "https://www.sohu.com/a/1109934251_742622",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72564,7 +72564,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "21.68万的方程豹鲨鱼 其实是豹5装了个后斗?",
+      "title": "方程豹鲨鱼 其实是豹5装个后斗?",
       "url": "https://www.sohu.com/a/1110018799_355019",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72843,6 +72843,211 @@
       "discoveryPublishedAt": "2026-12-04",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】上汽通用五菱宣布缤果Pro累计销量突破10万台",
+      "url": "https://auto.ifeng.com/c/8yZs0quSBwK",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉虚拟排队系统推广至美国300多个充电站，多名车主反映车位被占用",
+      "url": "https://auto.ifeng.com/c/8yZr7XG55KJ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】外交部回应美国会众议院将就永久禁止中国汽车进入美国市场进行投票",
+      "url": "https://auto.ifeng.com/c/8yZqlPLtSIW",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】马斯克在2026年年度股东大会上称特斯拉FSD付费用户超170万",
+      "url": "https://auto.ifeng.com/c/8yZrR80AdF1",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】马斯克称预计特斯拉FSD本月将在欧盟和中国获批",
+      "url": "https://auto.ifeng.com/c/8yZr7XG55KK",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽通用五菱宣布缤果Pro累计销量突破10万台",
+      "url": "https://auto.news18a.com/news/storys_321150.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉虚拟排队系统推广至美国300多个充电站，多名车主反映车位被占用",
+      "url": "https://www.news18a.com/news/storys_321148.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "外交部回应美国会众议院将就永久禁止中国汽车进入美国市场进行投票",
+      "url": "https://www.news18a.com/news/storys_321145.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克在2026年年度股东大会上称特斯拉FSD付费用户超170万",
+      "url": "https://www.news18a.com/news/storys_321143.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克称预计特斯拉FSD本月将在欧盟和中国获批",
+      "url": "https://www.news18a.com/news/storys_321131.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宁德时代巧克力换电合作阵营扩至11家车企",
+      "url": "https://auto.news18a.com/news/storys_321127.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克在特斯拉2026年年度股东大会上介绍Cybercab运营情况及后续计划",
+      "url": "https://www.news18a.com/news/storys_321128.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马将推出限量3辆的M2 Edition #20，计划于2027年1月东京改装车展亮相",
+      "url": "https://www.news18a.com/news/storys_321124.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏汇天与鹰航合作推动飞行汽车在印尼商业化落地",
+      "url": "https://auto.news18a.com/news/storys_321114.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "现代汽车在韩国蔚山建成耗资20亿美元电动汽车工厂",
+      "url": "https://www.news18a.com/news/storys_321112.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉汽车充电站虚拟排队系统在美国实际投用遇阻，部分车主素质不佳导致插队问题频发",
+      "url": "https://www.ithome.com/1/036/814.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
+      "url": "https://www.ithome.com/1/036/794.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克：特斯拉 FSD 全球付费用户达 170 万，已经接近实现“睡一觉就到目的地”",
+      "url": "https://www.ithome.com/1/036/758.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "国产 25 年累销超 370 万辆，“一代神车”一汽大众宝来被曝停产停售",
+      "url": "https://www.ithome.com/1/036/751.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克：特斯拉 FSD 有望本月在欧洲获得批准，希望中国也能在这个月获批",
+      "url": "https://www.ithome.com/1/036/749.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -72882,9 +73087,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 12,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 12 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -72938,17 +73143,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 16,
+      "candidateCount": 24,
       "status": "ok",
-      "publicLabel": "列表已读 16 条待核验线索"
+      "publicLabel": "列表已读 24 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 26,
+      "candidateCount": 24,
       "status": "ok",
-      "publicLabel": "列表已读 26 条待核验线索"
+      "publicLabel": "列表已读 24 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
