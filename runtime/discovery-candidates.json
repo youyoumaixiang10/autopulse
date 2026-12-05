@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T07:52:18.945Z",
+  "collectedAt": "2026-12-05T09:15:52.072Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9810,6 +9810,35 @@
         "腾势"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "提供纯电/插混双动力 延续梦想家9双联屏 岚图梦想家8内饰谍照",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318885.html",
+      "candidateBrands": [
+        "岚图"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "蔚来ES8玄金揽月特别版发布",
+      "url": "https://www.dongchedi.com/article/7540563479770530323",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "article",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9828,9 +9857,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-05T07:52:07.327Z",
+      "collectedAt": "2026-12-05T09:15:39.946Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 42,
+      "candidateCount": 45,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
