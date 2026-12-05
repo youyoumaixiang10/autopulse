@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T09:15:52.072Z",
+  "collectedAt": "2026-12-05T10:52:39.628Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9839,6 +9839,18 @@
         "蔚来"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "地表最快量产车！仰望U9X将于12月10日入驻Gran Turismo 7",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318886.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9857,9 +9869,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-05T09:15:39.946Z",
+      "collectedAt": "2026-12-05T10:52:27.874Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 45,
+      "candidateCount": 42,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],

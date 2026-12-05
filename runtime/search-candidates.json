@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T09:15:58.878Z",
+  "collectedAt": "2026-12-05T10:52:46.420Z",
   "targetDates": [
     "2026-12-04",
     "2026-12-05"
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "9欧盟打的一手好算盘，只要金属不要脏粉105.81w",
+      "title": "1欧盟打的一手好算盘，只要金属不要脏粉140.23w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71023,7 +71023,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "11.29万元起售 2027款凯翼昆仑正式上市",
+      "title": "2027款凯翼昆仑上市",
       "url": "https://www.sohu.com/a/1109324208_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "综合续航超900km 方程豹鲨鱼售价21.68万元",
+      "title": "方程豹鲨鱼混动皮卡亮相",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利汽车设计论坛举办 设计话语体系共识渐成",
+      "title": "吉利汽车设计论坛举办",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72584,7 +72584,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图梦想家9右舵版中国香港首秀 12月15日上市",
+      "title": "岚图梦想家9右舵版香港首秀",
       "url": "https://www.sohu.com/a/1109759720_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -73144,7 +73144,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "36.99万起/CLTC纯电续航402km 全新别克至境世家正式上市",
+      "title": "全新别克至境世家正式上市",
       "url": "https://www.sohu.com/a/1110391157_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -73989,6 +73989,129 @@
       "publishedAt": null,
       "verificationStatus": "media-discovery",
       "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】截至2026年11月我国氢燃料电池汽车累计纯氢运行里程达8.9亿公里",
+      "url": "https://auto.ifeng.com/c/8ybzlAuRdEx",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "浙江省印发新能源汽车产业集群发展三年行动计划，提出到2028年新能源汽车年产量突破200万辆",
+      "url": "https://auto.news18a.com/news/storys_321463.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "截至2026年11月我国氢燃料电池汽车累计纯氢运行里程达8.9亿公里",
+      "url": "https://www.news18a.com/news/storys_321461.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏汇天载人救援型“陆地航母”飞行汽车在“应急使命·2026”演习中亮相",
+      "url": "https://www.news18a.com/news/storys_321459.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "一汽丰田2027款RAV4荣放上市，官方指导价16.98万-22.88万元",
+      "url": "https://auto.news18a.com/news/storys_321451.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "纽约市议会通过法规，2029年12月1日起禁止三级电动自行车上路",
+      "url": "https://www.news18a.com/news/storys_321449.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "浙江省印发新能源汽车产业集群发展三年行动计划（2026—2028年）",
+      "url": "https://auto.news18a.com/news/storys_321443.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克在2026年特斯拉年度股东大会上确认将引入车载投屏功能，暂不推出汽车App应用商店",
+      "url": "https://www.news18a.com/news/storys_321439.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奔驰辟谣召回短信，广汽集团11月汽车销量同比下降30.11%",
+      "url": "https://auto.news18a.com/news/storys_321435.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "浙江：到 2028 年，全省新能源汽车年产量突破 200 万辆，保持全国前三",
+      "url": "https://www.ithome.com/1/037/514.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-05",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑",
+      "url": "https://www.ithome.com/1/037/499.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-05",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%",
+      "url": "https://www.ithome.com/1/037/497.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-05",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -74028,9 +74151,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 6,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 6 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -74084,9 +74207,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 13,
+      "candidateCount": 22,
       "status": "ok",
-      "publicLabel": "列表已读 13 条待核验线索"
+      "publicLabel": "列表已读 22 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
