@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-04T03:18:22.520Z",
+  "collectedAt": "2026-12-05T00:10:09.133Z",
   "targetDates": [
-    "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "candidates": [
     {
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1欧盟打的一手好算盘，只要金属不要脏粉177.96w",
+      "title": "3欧盟打的一手好算盘，只要金属不要脏粉123.22w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71023,7 +71023,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "凯翼昆仑2027款上市",
+      "title": "11.29万元起售 2027款凯翼昆仑正式上市",
       "url": "https://www.sohu.com/a/1109324208_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼混动皮卡发布",
+      "title": "综合续航超900km 方程豹鲨鱼售价21.68万元",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "2026吉利汽车设计论坛举办",
+      "title": "吉利汽车设计论坛举办 设计话语体系共识渐成",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -73048,6 +73048,579 @@
       "discoveryPublishedAt": "2026-12-04",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "赵长江任奇瑞集团营销岗 兼iCAR汽车的执行副总",
+      "url": "https://auto.sina.com.cn/news/2026-12-04/detail-inkaxtcv2635740.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "外媒评宝马i3为2026年最佳电动汽车！国内售24.99万起",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961111.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "吉利银河M8将于12月9日上市 纯电最高360km/预售价19.98万元起",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961099.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "36.99万元起 首搭真龙插混MAX 别克全新至境世家正式上市",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961096.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售42.98万起 享界G9第10000台整车下线 11月交付超6000台",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961088.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "限时20.98万元起 MINI COOPER开场白限定配色上市 专属车漆",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961086.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "单月突破8.2万！吉利星愿再创新高",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961054.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "预售30.98万起 领克900L将12月12日上市 全系2.0T插混/七座布局",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961043.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "贯穿屏内饰亮相+三激光雷达 新款智己LS9官图 将于12月10日预售",
+      "url": "https://www.pcauto.com.cn/nation/5196/51961030.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "36.99万起/CLTC纯电续航402km 全新别克至境世家正式上市",
+      "url": "https://www.sohu.com/a/1110391157_430526",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "无人配送 + 换电生态 上汽通用五菱车规级智慧运力装备",
+      "url": "https://www.163.com/auto/article/LDANL2EF0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "GL8托起了至境世家 是别克坚守高端MPV的底气",
+      "url": "https://www.163.com/auto/article/LDAUVQE10008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "“真与实” 如何撑起一汽-大众新能源的翻身仗",
+      "url": "https://www.163.com/auto/article/LDAUFB5V0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "白车身摆上台面 奔驰用全新VLE又讲了一遍“豪华的底线”",
+      "url": "https://auto.ifeng.com/c/8ya7toSJOQ5",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "林长波履新东风商用车：“技术老将”如何打响新一轮攻坚战",
+      "url": "https://auto.ifeng.com/c/8yaCe1KCx7n",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "18.79万起，第三代唐上市6天销量破万！",
+      "url": "https://auto.ifeng.com/c/8ya32eXxbVg",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】宝马计划于2028年8月投产手动挡M2 CS Handschalter车型",
+      "url": "https://auto.ifeng.com/c/8ybI5uc5ZMl",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "吉利智充单日上线 139 站",
+      "url": "https://auto.ifeng.com/c/8yafatk0u99",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】小米汽车披露2200MPa超强钢已在全系车型量产应用，2400MPa超强钢正在推进",
+      "url": "https://auto.ifeng.com/c/8yadfWzzIDG",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "法拉利全新Hypercar正式命名499 P2 将于2027年2月8日亮相",
+      "url": "https://auto.ifeng.com/c/8yam2EpchM6",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】广汽集团公布11月充电网络数据：自营充电桩累计达33049根",
+      "url": "https://auto.ifeng.com/c/8yabxnPT3vk",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马计划于2028年8月投产手动挡M2 CS Handschalter车型",
+      "url": "https://auto.news18a.com/news/storys_321432.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "东风本田公布2027款英仕派内饰官图，12月6日上市",
+      "url": "https://www.news18a.com/news/storys_321426.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米汽车披露2200MPa超强钢已在全系车型量产应用，2400MPa超强钢正在推进",
+      "url": "https://www.news18a.com/news/storys_321272.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "广汽集团公布11月充电网络数据：自营充电桩累计达33049根",
+      "url": "https://www.news18a.com/news/storys_321268.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奥迪中国年内持续进行人员调整，长春电动车工厂低负荷运行",
+      "url": "https://www.news18a.com/news/storys_321270.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "Waymo洽谈员工售股融资，对应估值约1400亿美元",
+      "url": "https://auto.news18a.com/news/storys_321258.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北京市经信局印发2026至2028年高精尖产业数据提质三年专项行动方案",
+      "url": "https://www.news18a.com/news/storys_321259.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "欣旺达在2026全球智能制造与电子博览会上发布电池护照平台2.0",
+      "url": "https://www.news18a.com/news/storys_321260.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "辰致轻量化联合多单位完成半固态镁合金电驱首轮试制",
+      "url": "https://www.news18a.com/news/storys_321262.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "江苏首个算电协同固态变压器示范项目投运",
+      "url": "https://www.news18a.com/news/storys_321251.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "零跑B03在意大利市场启动预订",
+      "url": "https://auto.news18a.com/news/storys_321252.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "星恒北京动力电池Pack智能生产基地投入运营",
+      "url": "https://www.news18a.com/news/storys_321253.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "华视智能在上海发布涂布检测一体化全系列技术成果",
+      "url": "https://www.news18a.com/news/storys_321255.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "全新梅赛德斯-奔驰长轴距GLE SUV正式上市",
+      "url": "https://www.news18a.com/news/storys_321256.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "捷豹纯电车型Type 01量产版亮相 起售价约70万元",
+      "url": "https://www.news18a.com/news/storys_321247.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北京越野星钽5X上市 官方限时焕新价12.69万至17.19万元",
+      "url": "https://auto.news18a.com/news/storys_321249.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马、奔驰、奥迪新车实行全国统一售价",
+      "url": "https://www.news18a.com/news/storys_321242.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "广汽集团发布2026年11月产销快报",
+      "url": "https://www.news18a.com/news/storys_321239.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪巴西工厂员工规模突破1万人，累计下线新能源汽车16万辆",
+      "url": "https://www.news18a.com/news/storys_321237.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "广汽集团拟21.93亿元转让广汽商贸物流51%股权",
+      "url": "https://www.news18a.com/news/storys_321235.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "阿根廷《民族报》：中国车在阿根廷卖火了，售后跟得上吗？",
+      "url": "https://auto.news18a.com/news/storys_321172.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "月月销10万+，零跑怎么做到的？",
+      "url": "https://auto.news18a.com/news/storys_321202.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "一年一万台，上汽大通把无人物流从试点跑到了规模",
+      "url": "https://auto.news18a.com/news/storys_321197.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+      "url": "https://www.ithome.com/1/037/335.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-05",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
+      "url": "https://www.ithome.com/1/037/333.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-05",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
+      "url": "https://www.ithome.com/1/037/330.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-05",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+      "url": "https://www.ithome.com/1/037/310.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国",
+      "url": "https://www.ithome.com/1/037/291.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看",
+      "url": "https://www.ithome.com/1/037/289.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
+      "url": "https://www.ithome.com/1/037/285.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米汽车：2200MPa 小米超强钢已在全系车型量产应用，2400MPa 在路上",
+      "url": "https://www.ithome.com/1/037/282.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一",
+      "url": "https://www.ithome.com/1/037/276.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "深蓝航天雷霆 RS 发动机单机累计热试车突破 1300 秒，达真实飞行时长 7 倍",
+      "url": "https://www.ithome.com/1/037/264.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制",
+      "url": "https://www.ithome.com/1/037/263.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "“特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即",
+      "url": "https://www.ithome.com/1/037/241.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-04",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -73087,9 +73660,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 11,
+      "candidateCount": 12,
       "status": "ok",
-      "publicLabel": "列表已读 11 条待核验线索"
+      "publicLabel": "列表已读 12 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -73143,17 +73716,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 24,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 24 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 24,
+      "candidateCount": 23,
       "status": "ok",
-      "publicLabel": "列表已读 24 条待核验线索"
+      "publicLabel": "列表已读 23 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",

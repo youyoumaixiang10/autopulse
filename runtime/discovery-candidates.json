@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T03:18:16.085Z",
+  "collectedAt": "2026-12-05T00:10:02.848Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9648,6 +9648,54 @@
         "小米"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "2023年前车型暂无缘 可开通特斯拉辅助驾驶套件功能的车型公布",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318878.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "特斯拉辅助驾驶功能迎更新，V14来了！门店开启新版本试驾预约",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318877.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "马斯克：希望特斯拉FSD于12月在中国市场获批",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318870.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "选装费用8000元 特斯拉Model Y L新增选装20英寸轮圈",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318867.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9666,9 +9714,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-04T03:18:04.062Z",
+      "collectedAt": "2026-12-05T00:09:50.716Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 38,
+      "candidateCount": 41,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
