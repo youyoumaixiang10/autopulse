@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-06T09:02:19.375Z",
+  "completedAt": "2026-12-06T10:34:22.397Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -349,7 +349,7 @@
       "name": "易车",
       "brands": [],
       "status": "partial",
-      "label": "公开检索发现 1 条待核验线索"
+      "label": "直连列表与公开检索均未匹配"
     },
     {
       "id": "cailianpress-auto",
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 15 条待核验线索"
+      "label": "列表已读 23 条待核验线索"
     },
     {
       "id": "netease-auto",

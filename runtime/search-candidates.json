@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T08:59:51.554Z",
+  "collectedAt": "2026-12-06T10:32:21.445Z",
   "targetDates": [
     "2026-12-05",
     "2026-12-06"
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6欧盟打的一手好算盘，只要金属不要脏粉113.16w",
+      "title": "4欧盟打的一手好算盘，只要金属不要脏粉133.12w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利汽车设计论坛举办 设计话语体系共识渐成",
+      "title": "吉利汽车设计论坛举办",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72584,7 +72584,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图梦想家9右舵版中国香港首秀 12月15日上市",
+      "title": "岚图梦想家9右舵版香港首秀",
       "url": "https://www.sohu.com/a/1109759720_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74448,7 +74448,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "车展大奖|赵扬:盈利/全球化等 正成竞争底气",
+      "title": "车展大奖|赵扬:盈利/全球化等 成竞争底气",
       "url": "https://www.sohu.com/a/1111049680_430289",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74458,7 +74458,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "广州车展大奖|张丽玥:13项重磅奖项揭晓 车展三大特点揭示明年风向",
+      "title": "张丽玥:车展三大特点揭明年中国车市风向",
       "url": "https://www.sohu.com/a/1111051150_430289",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74468,7 +74468,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "还是认为是驾驶员操作失误!美国驳回220万辆特斯拉召回申请",
+      "title": "美国驳回220万辆特斯拉召回申请",
       "url": "https://www.sohu.com/a/1110954513_258768",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74478,7 +74478,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图泰山EV版试驾体验",
+      "title": "岚图泰山EV版动态试驾",
       "url": "https://www.sohu.com/a/1110280674_309541",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74687,6 +74687,128 @@
       "discoveryPublishedAt": "2026-12-06",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】小鹏宣布Robotaxi“小鹏悠游”12月面向社会开放运营",
+      "url": "https://auto.ifeng.com/c/8ydeYprlPj6",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】滴滴自动驾驶宣布将获得MUTUA战略投资",
+      "url": "https://auto.ifeng.com/c/8ydbBxpm2Ja",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏宣布Robotaxi“小鹏悠游”12月面向社会开放运营",
+      "url": "https://auto.news18a.com/news/storys_321653.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "滴滴自动驾驶宣布将获得MUTUA战略投资",
+      "url": "https://www.news18a.com/news/storys_321651.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "加州公用事业委员会全票通过D.26-12-001决议，允许自动驾驶项目在机场提供接送服务",
+      "url": "https://auto.news18a.com/news/storys_321644.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "张雪机车发布ZX450RALLY竞技版与MX450竞技版摩托车",
+      "url": "https://www.news18a.com/news/storys_321642.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奥迪计划投资40亿美元在美国佐治亚州建设汽车工厂",
+      "url": "https://auto.news18a.com/news/storys_321633.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉在美国上调Model Y L售价及Cybertruck订购定金",
+      "url": "https://www.news18a.com/news/storys_321632.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众汽车首次向北美出口中国产乘用车 凌渡GTS在墨西哥上市",
+      "url": "https://auto.news18a.com/news/storys_321624.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽大通汽车销售服务有限公司诉程某服务合同纠纷案定于2027年1月7日开庭",
+      "url": "https://www.news18a.com/news/storys_321622.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "乘联分会崔东树：SUV 市场已全面转向中大型高利润混战，紧凑型红利已被吃尽",
+      "url": "https://www.ithome.com/1/037/722.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
+      "url": "https://www.ithome.com/1/037/713.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -74710,9 +74832,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -74782,9 +74904,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 15,
+      "candidateCount": 23,
       "status": "ok",
-      "publicLabel": "列表已读 15 条待核验线索"
+      "publicLabel": "列表已读 23 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
