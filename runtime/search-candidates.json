@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T00:15:36.521Z",
+  "collectedAt": "2026-12-06T01:04:09.391Z",
   "targetDates": [
     "2026-12-05",
     "2026-12-06"
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1欧盟打的一手好算盘，只要金属不要脏粉140.23w",
+      "title": "4欧盟打的一手好算盘，只要金属不要脏粉129.94w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74302,6 +74302,126 @@
       "discoveryPublishedAt": "2026-12-05",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "工信部414批新车 拥挤的名单,清晰的方向?",
+      "url": "https://www.sohu.com/a/1110710362_613425",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "6.4万元买个L2!特斯拉FSD实测撞上护栏 科目一也还没吃透",
+      "url": "https://www.sohu.com/a/1110836921_258768",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉在美国上调Model Y L售价及Cybertruck订购定金",
+      "url": "https://auto.news18a.com/news/storys_321632.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉计划将Robovan造型移动餐车投放至部分超级充电站",
+      "url": "https://www.news18a.com/news/storys_321630.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国国家公路交通安全管理局驳回召回约220万辆特斯拉汽车的请愿书",
+      "url": "https://www.news18a.com/news/storys_321628.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克在特斯拉2026年年度股东大会上称FSD软件效率较2025年年初提升约十倍",
+      "url": "https://www.news18a.com/news/storys_321626.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众汽车首次向北美出口中国产乘用车 凌渡GTS在墨西哥上市",
+      "url": "https://www.news18a.com/news/storys_321624.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽大通汽车销售服务有限公司诉程某服务合同纠纷案定于2027年1月7日开庭",
+      "url": "https://auto.news18a.com/news/storys_321622.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "SK on拟以3.36亿元出售常州合资厂49%股权",
+      "url": "https://www.news18a.com/news/storys_321471.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米YU7靛石绿配色首批交付",
+      "url": "https://www.news18a.com/news/storys_321469.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "广汽埃安宣布将使用辅助驾驶车型参与“智驾纽北2.0”路线测试",
+      "url": "https://www.news18a.com/news/storys_321467.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "法拉利宣布全新Hypercar赛车定名499 P2，计划2027年2月8日至9日亮相",
+      "url": "https://www.news18a.com/news/storys_321465.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
     }
   ],
   "sourceResults": [
@@ -74341,9 +74461,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 11,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 11 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -74412,11 +74532,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
