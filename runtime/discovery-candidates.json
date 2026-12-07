@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-07T01:04:05.777Z",
+  "collectedAt": "2026-12-07T08:19:36.079Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9943,6 +9943,54 @@
         "吉利银河"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "9系豪华新高度？阿维塔T09实车内饰亮相 内饰质感又没让人失望",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318910.html",
+      "candidateBrands": [
+        "阿维塔"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "特斯拉上海工厂第500万整车下线 贡献全球近半交付 购车万元优惠",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318909.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "马斯克剧透特斯拉下一款量产车型 需要一台比Model Y更宽敞的车型",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318908.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "或开启新篇章/达成20万台车下线里程碑 智界品牌之夜定档12月17日",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318904.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9950,7 +9998,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 17
+      "count": 18
     },
     {
       "sourceId": "autohome-industry",
@@ -9961,9 +10009,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-07T01:03:54.182Z",
+      "collectedAt": "2026-12-07T08:19:24.492Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 40,
+      "candidateCount": 39,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
