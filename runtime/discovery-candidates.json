@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T10:32:15.376Z",
+  "collectedAt": "2026-12-07T00:15:24.634Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9931,6 +9931,18 @@
         "特斯拉"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "领克900L/吉利银河M8等 2026年第50周(12.7-12.13)新车预告",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318890.html",
+      "candidateBrands": [
+        "吉利银河"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9949,9 +9961,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-06T10:32:03.531Z",
+      "collectedAt": "2026-12-07T00:15:13.436Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 55,
+      "candidateCount": 39,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],

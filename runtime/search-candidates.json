@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-06T10:32:21.445Z",
+  "collectedAt": "2026-12-07T00:15:30.539Z",
   "targetDates": [
-    "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "candidates": [
     {
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "4欧盟打的一手好算盘，只要金属不要脏粉133.12w",
+      "title": "3欧盟打的一手好算盘，只要金属不要脏粉127.22w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71083,7 +71083,7 @@
       "sourceId": "ifeng-auto",
       "sourceName": "凤凰网汽车",
       "sourceType": "vertical-media",
-      "title": "全场景生活皮卡迎来“海外验证者” 比亚迪方程豹鲨鱼上市售价21.68万元",
+      "title": "比亚迪方程豹鲨鱼上市售价21.68万元",
       "url": "https://auto.ifeng.com/c/8yXLA4dzzwG",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利汽车设计论坛举办",
+      "title": "吉利汽车设计论坛举办 设计话语体系共识渐成",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -72584,7 +72584,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图梦想家9右舵版香港首秀",
+      "title": "岚图梦想家9右舵版中国香港首秀 12月15日上市",
       "url": "https://www.sohu.com/a/1109759720_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74448,7 +74448,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "车展大奖|赵扬:盈利/全球化等 成竞争底气",
+      "title": "车展大奖|赵扬:盈利/全球化等 正成竞争底气",
       "url": "https://www.sohu.com/a/1111049680_430289",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74458,7 +74458,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "张丽玥:车展三大特点揭明年中国车市风向",
+      "title": "广州车展大奖|张丽玥:13项重磅奖项揭晓 车展三大特点揭示明年风向",
       "url": "https://www.sohu.com/a/1111051150_430289",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74468,7 +74468,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "美国驳回220万辆特斯拉召回申请",
+      "title": "还是认为是驾驶员操作失误!美国驳回220万辆特斯拉召回申请",
       "url": "https://www.sohu.com/a/1110954513_258768",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74809,6 +74809,385 @@
       "discoveryPublishedAt": "2026-12-06",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "2027款本田英仕派上市 售12.98万起/标配ANC主动降噪",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963295.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "限时14.77万元起 星越L PLUS上市 双腔空悬+8295芯片",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963294.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "第三代唐首月销量公布 6天销量突破一万台/售18.79万元起",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963291.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "特斯拉FSD开始国内推送",
+      "url": "https://www.sohu.com/a/1110468340_742622",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "销量越漂亮，资本越绝望",
+      "url": "https://www.sohu.com/a/1110412840_115871",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "汽车业从增量扩张驶向价值深耕",
+      "url": "https://www.sohu.com/a/1111222032_118392",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "866次新车上市：起售价上移，单款却更难卖",
+      "url": "https://www.sohu.com/a/1110264889_137555",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "还剩1个月，车企年度销量目标完成度如何？",
+      "url": "https://www.sohu.com/a/1110395549_115542",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "工信部发布汽车创新技术准入管理办法",
+      "url": "https://www.sohu.com/a/1110725941_114960",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "限时14.77万起/搭i-HEV智擎混动 吉利星越L PLUS正式上市",
+      "url": "https://www.sohu.com/a/1111134264_430526",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "星越L PLUS上市 限时先享价14.77万元起",
+      "url": "https://www.163.com/auto/article/LDGBMEG00008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "自带东方美学的方盒子北汽星钽5X飞翔定制版",
+      "url": "https://auto.ifeng.com/c/8ydspnBkqNF",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "啥！买了电车，长途爱跑国道了？不是因为高速充电难，而是高速费",
+      "url": "https://auto.ifeng.com/c/8yecDoEfB7V",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】欧盟纯电动汽车过去12个月销量首次超过汽油车",
+      "url": "https://auto.ifeng.com/c/8yedq5g6I4N",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "跟上蔚来，华为系做换电，这次好像选对了？",
+      "url": "https://auto.ifeng.com/c/8yed0MuFUse",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "吉利星越L PLUS限时先享价14.77万元起，百公里油耗低至4L级",
+      "url": "https://auto.ifeng.com/c/8ye0HdbNx5o",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】2027款岚图泰山将于12月8日上市，预售价43.99万元",
+      "url": "https://auto.ifeng.com/c/8ydvH2LtA70",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2027款岚图泰山将于12月8日上市，预售价43.99万元",
+      "url": "https://auto.news18a.com/news/storys_321667.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "杭州英华雷克萨斯4S店停止营业",
+      "url": "https://www.news18a.com/news/storys_321665.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利星越L PLUS正式上市",
+      "url": "https://www.news18a.com/news/storys_321663.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏集团举办12周年司庆活动，披露员工规模超3.5万人",
+      "url": "https://www.news18a.com/news/storys_321661.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪漠河闪充站投入运营",
+      "url": "https://www.news18a.com/news/storys_321659.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉FSD辅助驾驶功能上线两天出现多段实测事故视频",
+      "url": "https://auto.news18a.com/news/storys_321657.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "东风本田2027款英仕派上市，现时权益价12.98万元起",
+      "url": "https://www.news18a.com/news/storys_321655.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏宣布Robotaxi“小鹏悠游”12月面向社会开放运营",
+      "url": "https://www.news18a.com/news/storys_321653.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众汽车德国约12万名员工劳资谈判未达成协议 工会提议2027年1月7日举行第三轮谈判",
+      "url": "https://auto.news18a.com/news/storys_321648.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "凯迪拉克对冒用名义发送虚假召回短信行为完成取证并将追责",
+      "url": "https://auto.news18a.com/news/storys_321638.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利星越L PLUS限时先享价14.77万元起，百公里油耗低至4L级",
+      "url": "https://auto.news18a.com/news/storys_321669.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "里程碑：欧盟纯电动汽车全年销量首次超过汽油车",
+      "url": "https://www.ithome.com/1/037/811.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1207：台积电或在美生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；马航 MH370 航班搜寻 12 月 6 日重启...",
+      "url": "https://www.ithome.com/1/037/806.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
+      "url": "https://www.ithome.com/1/037/777.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "2027 款岚图泰山 12 月 8 日上市：华为乾崑智驾 + 鸿蒙座舱，预售 43.99 万元",
+      "url": "https://www.ithome.com/1/037/769.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "吉利星越 L PLUS 智混 SUV 上市：Flyme Auto2 智能座舱，先享价 14.77 万元起",
+      "url": "https://www.ithome.com/1/037/762.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕",
+      "url": "https://www.ithome.com/1/037/759.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏集团员工规模超过 3.5 万人，创历史新高",
+      "url": "https://www.ithome.com/1/037/758.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%",
+      "url": "https://www.ithome.com/1/037/757.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "东风本田 2027 款英仕派上市，现时权益价 12.98 万元起",
+      "url": "https://www.ithome.com/1/037/756.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-06",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -74848,9 +75227,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 4,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 4 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -74904,9 +75283,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 23,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 23 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "netease-auto",

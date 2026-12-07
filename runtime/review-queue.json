@@ -12677,6 +12677,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51951487.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13234,6 +13235,41 @@
     "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/037/572.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
+    ]
+  },
+  {
+    "title": "2027款本田英仕派上市 售12.98万起/标配ANC主动降噪",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5196/51963295.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "限时14.77万元起 星越L PLUS上市 双腔空悬+8295芯片",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5196/51963294.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "第三代唐首月销量公布 6天销量突破一万台/售18.79万元起",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5196/51963291.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1207：台积电或在美生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；马航 MH370 航班搜寻 12 月 6 日重启...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/037/806.htm",
     "reasons": [
       "频道问候或无具体车型事件的周期汇总"
     ]
@@ -13818,6 +13854,14 @@
     "title": "右舵版香港首秀 岚图梦想家9将于12月15日上市",
     "sourceName": "网易汽车",
     "url": "https://www.163.com/auto/article/LD7NDV5V0008856R.html",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/037/759.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
