@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-08T00:10:08.683Z",
+  "collectedAt": "2026-12-08T10:59:01.085Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -9991,6 +9991,66 @@
         "鸿蒙智行"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "极氪009光辉限定版12月上市 极氪汽车全球累计交付突破1000000辆",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318928.html",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "售42.98万元起 纯电/增程双动力 享界G9累计交付突破10000台",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318926.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "智界RX售25.98万起 智界汽车第20万台车辆完成交付",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318925.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "包括估值等问题 未能达成一致 特斯拉与SpaceX已终止合并谈判",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318919.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "售42.99万起/定位6座大型SUV 2027款岚图泰山上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318916.html",
+      "candidateBrands": [
+        "岚图"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -9998,7 +10058,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 17
+      "count": 19
     },
     {
       "sourceId": "autohome-industry",
@@ -10009,9 +10069,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-08T00:09:56.955Z",
+      "collectedAt": "2026-12-08T10:58:49.621Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 38,
+      "candidateCount": 39,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],

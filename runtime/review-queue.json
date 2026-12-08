@@ -10279,6 +10279,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51895096.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10528,7 +10529,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897420.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13329,6 +13329,14 @@
     ]
   },
   {
+    "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/038/774.htm",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
     "title": "四季度上市/第六代DM-i混动技术 方程豹钛9内饰谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202609/1317075.html",
@@ -13932,6 +13940,14 @@
     "title": "猛士登峰智野体验营落地北京五棵松 猛士X700复刻全地形挑战",
     "sourceName": "新浪汽车",
     "url": "https://auto.sina.com.cn/news/hy/2026-11-20/detail-inizixmr0464406.shtml",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "小牛 NX 风速 Plus 电动摩托车上市：85km/h 极速，5299 元",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/038/825.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
