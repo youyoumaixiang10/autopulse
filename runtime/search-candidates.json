@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-07T11:43:48.769Z",
+  "collectedAt": "2026-12-08T00:10:16.749Z",
   "targetDates": [
-    "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "candidates": [
     {
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6欧盟打的一手好算盘，只要金属不要脏粉116.6w",
+      "title": "7欧盟打的一手好算盘，只要金属不要脏粉115.6w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -75984,6 +75984,576 @@
       "discoveryPublishedAt": "2026-12-07",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售26.98万起 奥迪EX7获批L3级自动驾驶路试牌照 采用Momenta方案",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963399.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "当金葵花邂逅玉兰 国耀「玉兰华庭」专属定制版官图发布",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963377.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "阿维塔T09实车亮相 大型旗舰六座SUV/系统功率超千匹",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963367.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "特斯拉上海工厂第500万整车下线 贡献全球近半销量/国产率98%",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963359.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "20.18万起 长城H10 11月销量16820台 大型方盒子SUV/全系1.5T插混",
+      "url": "https://www.pcauto.com.cn/nation/5196/51963356.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "工信部：企业须持续监测附条件准入产品运行",
+      "url": "https://www.sohu.com/a/1110424552_115433",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "多地出台智能网联汽车产业新政",
+      "url": "https://www.sohu.com/a/1110983919_222256",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "比亚迪巴西工厂员工规模突破1万人",
+      "url": "https://www.sohu.com/a/1110448746_114760",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "欧盟过去12个月纯电车销量首次反超汽油车",
+      "url": "https://www.sohu.com/a/1109826110_258768",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "我国汽车“身份证”迎强制标准",
+      "url": "https://www.sohu.com/a/1111500500_114988",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "迟到的FSD，还能搅动中国汽车市场吗？",
+      "url": "https://www.sohu.com/a/1111289320_116132",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "中汽协：10月汽车零部件进口金额9.8亿美元",
+      "url": "https://www.sohu.com/a/1111508021_114984",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "奥迪2027年新车前瞻",
+      "url": "https://www.sohu.com/a/1111570477_134157",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "阿维塔全新旗舰SUV将上市",
+      "url": "https://www.sohu.com/a/1111597620_120061554",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "中国汽车国内外销量新比例",
+      "url": "https://www.sohu.com/a/1110862521_140060",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "特斯拉FSD终于来了 和没来一样?",
+      "url": "https://www.sohu.com/a/1111605080_355019",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "\"年降\"惯例遭挑战 汽车供应商叫板要涨价",
+      "url": "https://www.sohu.com/a/1111531144_430289",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "11月合资车企销量:燃油车缩水",
+      "url": "https://www.sohu.com/a/1111579591_379605",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "今年汽车圈最狠的真相:人走了椅子也没了",
+      "url": "https://www.sohu.com/a/1111544310_616701",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "车长5米/多种动力匹配 奇瑞艾瑞泽9官图发布",
+      "url": "https://www.163.com/auto/article/LDK2B7L40008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "这叫满血？特斯拉FSD国内上路，优势没盖住短板，跑错车道还撞了",
+      "url": "https://auto.ifeng.com/c/8ygITm1EUC8",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】德国专利局公开奔驰纯电车型模拟排气回火声及火焰效果专利申请",
+      "url": "https://auto.ifeng.com/c/8ygHCAkT4gp",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】丰田确认下一代卡罗拉将提供燃油版和混动版，暂无纯电计划",
+      "url": "https://auto.ifeng.com/c/8ygHk4FQzBd",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】福特汽车启动质量整改行动",
+      "url": "https://auto.ifeng.com/c/8yflcbCctPD",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】上汽通用五菱发布声明称有不法分子冒充公司名义发送虚假召回短信",
+      "url": "https://auto.ifeng.com/c/8yffG7Z1EQz",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "德国专利局公开奔驰纯电车型模拟排气回火声及火焰效果专利申请",
+      "url": "https://auto.news18a.com/news/storys_322116.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田确认下一代卡罗拉将提供燃油版和混动版，暂无纯电计划",
+      "url": "https://www.news18a.com/news/storys_322114.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "福特汽车启动质量整改行动",
+      "url": "https://www.news18a.com/news/storys_322109.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "德银天下发布临时股东大会代表委任表格",
+      "url": "https://www.news18a.com/news/storys_322106.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽通用五菱发布声明称有不法分子冒充公司名义发送虚假召回短信",
+      "url": "https://www.news18a.com/news/storys_321952.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "华为乾崑宣布HUAWEI XSCENE车载激光投影升级新增“椅背精灵”功能",
+      "url": "https://auto.news18a.com/news/storys_321945.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利银河TT上市88天交付突破3万台",
+      "url": "https://www.news18a.com/news/storys_321939.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "三星电子晶圆代工向现代汽车提议将ADAS芯片工艺从5nm升级至2nm",
+      "url": "https://www.news18a.com/news/storys_321938.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏汽车公布固态电池多场景量产规划，IRON人形机器人配套固态电池已小批量下线",
+      "url": "https://www.news18a.com/news/storys_321932.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "多省市近期出台智能网联汽车产业相关政策",
+      "url": "https://www.news18a.com/news/storys_321933.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "潍柴动力全固态电池试制项目拟审批环评公示",
+      "url": "https://auto.news18a.com/news/storys_321935.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "黑芝麻智能称华山A2000智驾芯片已获BIS分类裁定，出货及客户排期正常推进",
+      "url": "https://www.news18a.com/news/storys_321936.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "纳芯微电子发布车规级霍尔车身高度传感器NSM3219",
+      "url": "https://www.news18a.com/news/storys_321922.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小马智行全资设立东莞小马智行科技有限公司 注册资本2000万元",
+      "url": "https://www.news18a.com/news/storys_321924.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "国轩高科间接全资控股的安徽轩邑新能源科技有限公司完成工商注册",
+      "url": "https://www.news18a.com/news/storys_321925.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "东安动力与AVL联合启动海外混动项目开发",
+      "url": "https://auto.news18a.com/news/storys_321926.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奇瑞全新艾瑞泽7完成长测挑战 目前处于预售阶段",
+      "url": "https://www.news18a.com/news/storys_321928.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "创维汽车S710和S610于12月5日上市",
+      "url": "https://www.news18a.com/news/storys_321929.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪第三代唐上市 售价18.79万至21.99万元",
+      "url": "https://www.news18a.com/news/storys_321931.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "理想汽车宣布2026款理想i6首个完整交付月突破20000辆",
+      "url": "https://www.news18a.com/news/storys_321920.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2027 款锋坦 Pro PHEV 预售 21.49 万起",
+      "url": "https://auto.news18a.com/news/storys_320443.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1208：特斯拉与 SpaceX 终止谈判；小米 18 定档 12 月 10 日；乘联会崔东树建议推出老头乐 C7 驾照；曝日系车在中国产量降至峰值 4 成...",
+      "url": "https://www.ithome.com/1/038/319.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "丰田确认下一代卡罗拉保留燃油版：我们希望保持价格亲民",
+      "url": "https://www.ithome.com/1/038/317.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽通用五菱：不法分子假借名义发虚假短信，请车主提高警惕",
+      "url": "https://www.ithome.com/1/038/292.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "华为乾崑：HUAWEI XSCENE 车载激光投影未来将解锁歌词滚动、小艺互动等功能",
+      "url": "https://www.ithome.com/1/038/284.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
+      "url": "https://www.ithome.com/1/038/278.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "消息称三星电子晶圆代工向现代汽车提议升级 ADAS 芯片工艺至 2nm",
+      "url": "https://www.ithome.com/1/038/277.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "吉利银河 TT 上市 88 天交付突破 3 万台，限时先享价 12.99 万元起",
+      "url": "https://www.ithome.com/1/038/276.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "含产线操作工：比亚迪为现有百万员工全员缴纳五险一金，去年缴纳社保超 200 亿元",
+      "url": "https://www.ithome.com/1/038/271.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%",
+      "url": "https://www.ithome.com/1/038/259.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "24.98 万元，2026 款理想 i6 首个完整交付月突破 20000 辆",
+      "url": "https://www.ithome.com/1/038/257.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-07",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -76023,9 +76593,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -76079,17 +76649,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 21,
+      "candidateCount": 24,
       "status": "ok",
-      "publicLabel": "列表已读 21 条待核验线索"
+      "publicLabel": "列表已读 24 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 10,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 10 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
