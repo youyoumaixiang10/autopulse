@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T11:30:30.247Z",
+  "collectedAt": "2026-12-09T12:57:18.400Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10122,6 +10122,18 @@
         "小米"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "限时16.98万起 最高综合续航1560km 吉利银河M8上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318950.html",
+      "candidateBrands": [
+        "吉利银河"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10140,9 +10152,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-09T11:30:18.025Z",
+      "collectedAt": "2026-12-09T12:57:06.098Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 40,
+      "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],

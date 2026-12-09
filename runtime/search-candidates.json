@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T11:30:37.368Z",
+  "collectedAt": "2026-12-09T12:57:26.443Z",
   "targetDates": [
     "2026-12-08",
     "2026-12-09"
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "4欧盟打的一手好算盘，只要金属不要脏粉129.08w",
+      "title": "6欧盟打的一手好算盘，只要金属不要脏粉125.58w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71413,7 +71413,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "7方程豹鲨鱼售价21.68万元，基于DMO平台打造，综合续航900公里115.46w",
+      "title": "8方程豹鲨鱼售价21.68万元，基于DMO平台打造，综合续航900公里104.63w",
       "url": "https://auto.news18a.com/news/storys_320566.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "10听完魏建军的访谈，我重新思考了造车这件事28.35w",
+      "title": "10听完魏建军的访谈，我重新思考了造车这件事43.92w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78312,6 +78312,150 @@
       "discoveryPublishedAt": "2026-12-09",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "大空间长续航/激光雷达是标配 银河M8限时售16.98万起",
+      "url": "https://www.163.com/auto/article/LDO0VOIA000884ML.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "焕新极氪009光辉12月17日上市，专属标识首度曝光",
+      "url": "https://auto.ifeng.com/c/8yiiAQrUpoN",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】AI智能充电专委会在北京成立，首批成员单位45家",
+      "url": "https://auto.ifeng.com/c/8yimgd59ZAe",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】大众汽车集团12月9日宣布推出“冲刺奖金”员工离职激励计划",
+      "url": "https://auto.ifeng.com/c/8yimgd59ZAd",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】宝马董事会批准启动第四轮股票回购计划，规模最高达5亿欧元",
+      "url": "https://auto.ifeng.com/c/8yimZwaG5z5",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏集团副总裁回应BIS新规影响：图灵芯片生产与供应链正常",
+      "url": "https://auto.news18a.com/news/storys_322596.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪计划2027年底前在欧洲建设3000座闪充站",
+      "url": "https://www.news18a.com/news/storys_322592.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利银河M8上市 限时先享价16.98万-21.58万元",
+      "url": "https://www.news18a.com/news/storys_322594.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "AI智能充电专委会在北京成立，首批成员单位45家",
+      "url": "https://www.news18a.com/news/storys_322590.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众汽车集团12月9日宣布推出“冲刺奖金”员工离职激励计划",
+      "url": "https://www.news18a.com/news/storys_322588.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+      "url": "https://www.ithome.com/1/039/502.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "吉利银河 M8 正式上市：宁德时代电芯 + 激光雷达千里浩瀚 H5，限时价 16.98-21.58 万元",
+      "url": "https://www.ithome.com/1/039/498.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪：目标于 2027 年底前在欧洲 30 多个国家建设 3000 座闪充站",
+      "url": "https://www.ithome.com/1/039/496.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入",
+      "url": "https://www.ithome.com/1/039/488.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -78415,9 +78559,9 @@
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 13,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 13 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
