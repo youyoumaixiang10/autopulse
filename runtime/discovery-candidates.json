@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T12:57:18.400Z",
+  "collectedAt": "2026-12-09T15:00:23.958Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10134,6 +10134,23 @@
         "吉利银河"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "吉利银河M8开启预售",
+      "url": "https://www.dongchedi.com/article/7716534856574009918",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "article",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "吉利银河"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10152,7 +10169,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-09T12:57:06.098Z",
+      "collectedAt": "2026-12-09T15:00:11.748Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
