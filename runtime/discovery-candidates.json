@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T01:08:16.200Z",
+  "collectedAt": "2026-12-09T11:30:30.247Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10063,6 +10063,65 @@
         "鸿蒙智行"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行11月各车型销量出炉 问界仍是最大赢家 方盒子享界G9走红",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318945.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "工信部公开征求《电动汽车碰撞后安全要求》等四项国标意见",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318937.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "国内首个智驾险落地：首批覆盖小米、理想等八家车企（附名单）",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318935.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "新款极氪009光辉定于12月10日开启预售 12月17日正式上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318934.html",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "11月销量前十：没有一台燃油车 比亚迪三车上榜 小米澎程N90入围",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318932.html",
+      "candidateBrands": [
+        "比亚迪",
+        "小米"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10070,7 +10129,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 20
+      "count": 21
     },
     {
       "sourceId": "autohome-industry",
@@ -10081,9 +10140,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-09T01:08:04.239Z",
+      "collectedAt": "2026-12-09T11:30:18.025Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 39,
+      "candidateCount": 40,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
