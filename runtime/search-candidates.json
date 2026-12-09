@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-08T13:24:31.959Z",
+  "collectedAt": "2026-12-09T00:08:48.513Z",
   "targetDates": [
-    "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "candidates": [
     {
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "7欧盟打的一手好算盘，只要金属不要脏粉115.57w",
+      "title": "5欧盟打的一手好算盘，只要金属不要脏粉125.16w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71413,7 +71413,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼售21.68万元",
+      "title": "9方程豹鲨鱼售价21.68万元，基于DMO平台打造，综合续航900公里107w",
       "url": "https://auto.news18a.com/news/storys_320566.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -71949,7 +71949,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利汽车设计论坛举办",
+      "title": "吉利汽车设计论坛推动中国设计共识",
       "url": "https://www.sohu.com/a/1109926407_705938",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -76889,7 +76889,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "法国《另类经济》：中国车企能在欧洲取代雷诺和大众吗？",
+      "title": "法媒：中国车企难取代雷诺大众",
       "url": "https://auto.news18a.com/news/storys_322187.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -76899,7 +76899,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "东风标致4008燃动版上市 售价9.97万元",
+      "title": "东风标致4008燃动版上市",
       "url": "https://auto.news18a.com/news/storys_322143.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -77134,6 +77134,414 @@
       "discoveryPublishedAt": "2026-12-08",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "极氪全球累计交付突破100万辆 成交均价接近37万元",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965323.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "智界汽车累计交付突破 20 万台 三年完成多品类产品布局",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965321.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "宝马iX即将停产 新世代iX3与iX5接棒纯电SUV阵容",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965320.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "预售30.98万起 问界新M7将12月15日上市 全系标配800V+双腔空悬",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965319.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "一汽-大众ID. AURA L5将于12月17日上市 纯电续航580km",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965310.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售42.98万起 享界G9累计交付量突破10000台 成交均价超50万元",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965309.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "2027款宝马X7正式上市 售92.8万起／重点升级舒适配置",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965308.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "东风标致4008燃动版上市 售9.97万元/动力总成终身质保",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965295.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "静品阿维塔T09旗舰SUV",
+      "url": "https://www.sohu.com/a/1112100067_253002",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "单干吧！比亚迪旗下新势力均价22万，月销5万辆，订车还得等俩月",
+      "url": "https://auto.ifeng.com/c/8yhxkplynrV",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】奥迪计划在德国再裁员12500人并削减员工薪酬",
+      "url": "https://auto.ifeng.com/c/8yhutG0nToN",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "工信部征求电动车碰撞安全国标意见",
+      "url": "https://auto.ifeng.com/c/8yhvSLmQHIq",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉回应车主收到冒充官方召回短信：系不实信息",
+      "url": "https://auto.ifeng.com/c/8yhutG0nToM",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】AutoZone发布季度财报 净利润6.158亿美元同店销售额增长3.7%",
+      "url": "https://auto.ifeng.com/c/8yhU6rbdqJo",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奥迪计划在德国再裁员12500人并削减员工薪酬",
+      "url": "https://auto.news18a.com/news/storys_322452.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉回应车主收到冒充官方召回短信：系不实信息",
+      "url": "https://www.news18a.com/news/storys_322450.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "AutoZone发布季度财报 净利润6.158亿美元同店销售额增长3.7%",
+      "url": "https://www.news18a.com/news/storys_322437.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来宣布G317川藏北线加电风景线贯通",
+      "url": "https://www.news18a.com/news/storys_322412.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "理想汽车宣布在L2阶段不对高阶辅助驾驶软件额外收费",
+      "url": "https://www.news18a.com/news/storys_322284.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雷军发布视频介绍小米澎程N70后备厢空间及增程能耗数据",
+      "url": "https://auto.news18a.com/news/storys_322277.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "智界超级工厂出现右舵MPV，同日举行第20万台车辆交付仪式",
+      "url": "https://www.news18a.com/news/storys_322271.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "湖北省商务厅发布二手商品交易数据：2025年规模达134.9亿元",
+      "url": "https://www.news18a.com/news/storys_322273.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米汽车澎程系列11月交付30544辆",
+      "url": "https://www.news18a.com/news/storys_322270.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宇瞳光学8M ADAS镜头已向部分客户量产交付",
+      "url": "https://www.news18a.com/news/storys_322268.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准意见",
+      "url": "https://auto.news18a.com/news/storys_322264.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉撤销独立4680电池团队，相关人员划归其他部门管理",
+      "url": "https://www.news18a.com/news/storys_322258.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "乘联分会发布2026年11月乘用车零售销量前十榜单 吉利星愿以58527辆居首",
+      "url": "https://www.news18a.com/news/storys_322255.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "驾驶人开启辅助驾驶后睡着致车辆冲入施工区，被认定负事故全部责任",
+      "url": "https://www.news18a.com/news/storys_322250.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "智能网联新能源汽车专属商业保险在北京试点上线",
+      "url": "https://www.news18a.com/news/storys_322248.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国众议院拟投票表决禁止中国车在美销售至2042年",
+      "url": "https://auto.news18a.com/news/storys_322245.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部印发汽车新技术新工艺新材料准入管理试行规则 2027年1月1日实施",
+      "url": "https://www.news18a.com/news/storys_322238.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "听完魏建军的访谈，我重新思考了造车这件事",
+      "url": "https://auto.news18a.com/news/storys_322266.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "苹果自助维修商店更新：妙控配件、PROLED XDR MacBook Pro 等上线维修备件",
+      "url": "https://www.ithome.com/1/038/963.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1209：小米汽车 Ultra 年度之夜定档 12 月 26 日；国内首个智驾险在京试点落地；用户拒升 Win11 后 Win10 弹窗引导升级硬件...",
+      "url": "https://www.ithome.com/1/038/961.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆",
+      "url": "https://www.ithome.com/1/038/942.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "第 98 条蔚来加电风景线“G317 川藏北线”正式贯通：全长 2,422 公里，沿途布局 22 座充换电站",
+      "url": "https://www.ithome.com/1/038/938.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "理想汽车：在 L2 阶段，不对高阶辅助驾驶软件额外收费",
+      "url": "https://www.ithome.com/1/038/934.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "《赛博朋克 2077》游戏更新 2.51 版本，修复大量问题",
+      "url": "https://www.ithome.com/1/038/928.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪何志奇谈“去年为员工缴纳社保超 200 亿”：不仅自己带头做，也要求合作伙伴一起做",
+      "url": "https://www.ithome.com/1/038/917.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "右舵 MPV 现身智界超级工厂：或为 V9 海外版，此前被曝命名“LLounge”",
+      "url": "https://www.ithome.com/1/038/909.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-08",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -77141,9 +77549,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 30,
+      "candidateCount": 25,
       "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "publicLabel": "列表已读 25 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -77229,9 +77637,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 23,
+      "candidateCount": 22,
       "status": "ok",
-      "publicLabel": "列表已读 23 条待核验线索"
+      "publicLabel": "列表已读 22 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
@@ -77244,11 +77652,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

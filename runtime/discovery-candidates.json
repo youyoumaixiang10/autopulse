@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-08T13:24:18.456Z",
+  "collectedAt": "2026-12-09T00:08:42.409Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10051,6 +10051,18 @@
         "岚图"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "预售30.98万起/12月15日上市 一文看懂新款问界M7 能否重现巅峰",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318927.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10058,7 +10070,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 0
+      "count": 20
     },
     {
       "sourceId": "autohome-industry",
@@ -10069,7 +10081,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-08T13:23:36.945Z",
+      "collectedAt": "2026-12-09T00:08:30.970Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 39,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
