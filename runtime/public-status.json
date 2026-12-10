@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-09T15:02:41.167Z",
+  "completedAt": "2026-12-10T00:21:20.051Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -335,7 +335,7 @@
       "name": "新浪汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 25 条待核验线索"
+      "label": "列表已读 23 条待核验线索"
     },
     {
       "id": "ifeng-auto",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 8 条待核验线索"
+      "label": "列表已读 10 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
-      "status": "no-recent-updates",
-      "label": "列表已读，窗口内未解析到新闻链接"
+      "status": "ok",
+      "label": "列表已读 9 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 17 条待核验线索"
+      "label": "列表已读 8 条待核验线索"
     },
     {
       "id": "netease-auto",

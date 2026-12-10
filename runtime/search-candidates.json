@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-09T15:00:31.415Z",
+  "collectedAt": "2026-12-10T00:15:32.697Z",
   "targetDates": [
-    "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "candidates": [
     {
@@ -70548,7 +70548,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6欧盟打的一手好算盘，只要金属不要脏粉120.34w",
+      "title": "4欧盟打的一手好算盘，只要金属不要脏粉134.84w",
       "url": "https://auto.news18a.com/news/storys_320172.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -76569,7 +76569,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图泰山新款正式上市",
+      "title": "售42.99万元 2027款岚图泰山上市 上市即交付",
       "url": "https://www.sohu.com/a/1111769153_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "9听完魏建军的访谈，我重新思考了造车这件事56.35w",
+      "title": "9听完魏建军的访谈，我重新思考了造车这件事103.39w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -77587,7 +77587,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "问界新M7将于12月15日上市",
+      "title": "问界新M7将于12月15日上市 增程版56度电池",
       "url": "https://www.sohu.com/a/1112094128_190872",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78648,6 +78648,432 @@
       "discoveryPublishedAt": "2026-12-09",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "谋先飞联合国机数科、金杯股份，将物理AI仿真引入汽车产线",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480593C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "傲意科技推出力反馈两指夹爪，灵巧手技术向工业夹爪下沉",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480597C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "福田汽车印尼新能源重卡工厂投产，首辆纯电重卡下线",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480596C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "卫蓝新能源600Wh/kg固态电池完成飞测，无人机续航翻倍",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480592C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "文远知行发布新一代世界模型，Robotaxi新城市上线最快仅需3个月",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480598C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "九识获沙特首张无人驾驶车辆牌照，拟探索当地建厂",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480595C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "中国汽车前11月出口1092万辆，全年出口额有望突破2000亿美元",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480594C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "灵巧智能拟参股恒辉安防旗下企业，布局机器人柔性执行层",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480591C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "卖爆海外的中国车，治不好“设计失语症”？",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480577C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "限时16.98万起 吉利银河M8正式上市 5米2大五座SUV 搭载1.5T插混",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965526.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "“整容式”改款 新款现代胜达官图发布/2027年海外上市",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965411.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "AMG C53纯电版官图发布 双电机680马力/模拟换挡+六缸声浪",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965406.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来ES9连续六个月位居50万级纯电销量第一 电池租用价39万起",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965403.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "11月最畅销的10款车型！没有燃油车，小米和特斯拉都上榜了",
+      "url": "https://www.pcauto.com.cn/nation/5196/51965395.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】理想MEGA右舵版在中国香港上市 售价104.88万港元",
+      "url": "https://auto.ifeng.com/c/8yjbKgNs7Pz",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】现代汽车蔚山EV工厂竣工 捷尼赛思GV90于10月启动量产",
+      "url": "https://auto.ifeng.com/c/8yj0G0B0I5F",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】领克900L将于12月12日上市",
+      "url": "https://auto.ifeng.com/c/8yj04qu4aPt",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】国轩高科子公司拟联合资方向合肥国轩电池技术有限公司增资62.81亿元",
+      "url": "https://auto.ifeng.com/c/8yiyMkCwroC",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】采埃孚四级载荷自适应安全带模组量产装车 首搭沃尔沃EX60",
+      "url": "https://auto.ifeng.com/c/8yizdCtGqtT",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "享界G9位列50万以上SUV销量第三，累计交付突破10000台",
+      "url": "https://auto.news18a.com/news/storys_322780.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "Unity中国与吉利汽车共建联合研究中心",
+      "url": "https://www.news18a.com/news/storys_322778.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "Rivian于2026年12月9日发布基于R2打造的D2无人驾驶出租车",
+      "url": "https://www.news18a.com/news/storys_322774.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "腾势汽车针对全新腾势N8推出延期交付补偿权益",
+      "url": "https://www.news18a.com/news/storys_322771.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "印尼总统普拉博沃出席中印尼合建电动汽车电池工厂投产仪式",
+      "url": "https://www.news18a.com/news/storys_322773.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "采埃孚四级载荷自适应安全带模组量产装车 首搭沃尔沃EX60",
+      "url": "https://auto.news18a.com/news/storys_322742.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "领克900L将于12月12日上市",
+      "url": "https://www.news18a.com/news/storys_322743.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "现代汽车蔚山EV工厂竣工 捷尼赛思GV90于10月启动量产",
+      "url": "https://www.news18a.com/news/storys_322745.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "国产大众CC于12月初正式停产，十六年总产量545662台",
+      "url": "https://www.news18a.com/news/storys_322606.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众启动第9代燃油版高尔夫开发，将搭载与小鹏联合开发的电子电气架构",
+      "url": "https://www.news18a.com/news/storys_322608.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "国轩高科子公司拟联合资方向合肥国轩电池技术有限公司增资62.81亿元",
+      "url": "https://auto.news18a.com/news/storys_322609.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "全新雷克萨斯TZ纯电SUV预计2027年第一季度在中国上市",
+      "url": "https://www.news18a.com/news/storys_322619.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米汽车App宣布适配Xiaomi 18 Fold中折叠手机",
+      "url": "https://www.news18a.com/news/storys_322603.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "从泾县到古德伍德：一张手工纸的劳斯莱斯之旅",
+      "url": "https://auto.news18a.com/news/storys_322777.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "电动化时代，燃油豪华SUV靠什么立足",
+      "url": "https://auto.news18a.com/news/storys_322769.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "欧盟拟要求联网汽车引入“飞行模式”，以便在敏感区域禁用通信功能",
+      "url": "https://www.ithome.com/1/039/591.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "买卖不成仁义在：SpaceX CFO 称仍希望与特斯拉保持合作，即便双方“联姻”失败",
+      "url": "https://www.ithome.com/1/039/588.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1210：英伟达将 CEO 黄仁勋年薪降至 1 美元；华为辟谣余承东不再直管 AI 大模型业务；顺丰回应被曝明知骗局仍配合发货；《流浪地球 3》首支片段发布...",
+      "url": "https://www.ithome.com/1/039/585.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+      "url": "https://www.ithome.com/1/039/549.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
+      "url": "https://www.ithome.com/1/039/548.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Rivian 发布 D2 无人驾驶出租车：基于 R2 打造，计划 2028 年加入 Uber",
+      "url": "https://www.ithome.com/1/039/546.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪为腾势 N8 推出延期交付补偿：超 30 天未交车，每日赠送免费闪充",
+      "url": "https://www.ithome.com/1/039/544.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-09",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -78655,9 +79081,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 25,
+      "candidateCount": 23,
       "status": "ok",
-      "publicLabel": "列表已读 25 条待核验线索"
+      "publicLabel": "列表已读 23 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -78687,17 +79113,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 0,
-      "status": "no-recent-updates",
-      "publicLabel": "列表已读，窗口内未解析到新闻链接"
+      "candidateCount": 9,
+      "status": "ok",
+      "publicLabel": "列表已读 9 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -78743,9 +79169,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 17,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 17 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
