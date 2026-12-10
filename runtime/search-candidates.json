@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-10T00:15:32.697Z",
+  "collectedAt": "2026-12-10T14:31:52.456Z",
   "targetDates": [
     "2026-12-09",
     "2026-12-10"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-05 2026-12-06",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-09 2026-12-10",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-05 2026-12-06",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-09 2026-12-10",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-05 2026-12-06",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-09 2026-12-10",
       "verificationStatus": "media-discovery"
     },
     {
@@ -8790,7 +8790,7 @@
       "title": "【汽车报价】汽车最新报价_汽车价格查询_太平洋汽车",
       "url": "https://price.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-03 2026-12-04",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-09 2026-12-10",
       "verificationStatus": "media-discovery"
     },
     {
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "9听完魏建军的访谈，我重新思考了造车这件事103.39w",
+      "title": "1听完魏建军的访谈，我重新思考了造车这件事142.84w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78461,7 +78461,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利银河M8旗舰SUV上市",
+      "title": "限时指导价16.98万起/旗舰大五座SUV 吉利银河M8正式上市",
       "url": "https://www.sohu.com/a/1112587135_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78719,7 +78719,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "中国汽车前11月出口1092万辆，全年出口额有望突破2000亿美元",
+      "title": "全年汽车出口额有望突破2000亿美元",
       "url": "https://auto.gasgoo.com/news/202612/10I70480594C109.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-10",
@@ -78741,7 +78741,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "卖爆海外的中国车，治不好“设计失语症”？",
+      "title": "卖爆海外，治不好“设计失语症”？",
       "url": "https://auto.gasgoo.com/news/202612/10I70480577C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-10",
@@ -78982,7 +78982,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "从泾县到古德伍德：一张手工纸的劳斯莱斯之旅",
+      "title": "热点时评聚焦热议话题，提供深度评论，解析行业现象从泾县到古德伍德：一张手工纸的劳斯莱斯之旅2026-12-09",
       "url": "https://auto.news18a.com/news/storys_322777.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78992,7 +78992,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "电动化时代，燃油豪华SUV靠什么立足",
+      "title": "热点时评聚焦热议话题，提供深度评论，解析行业现象电动化时代，燃油豪华SUV靠什么立足2026-12-09",
       "url": "https://auto.news18a.com/news/storys_322769.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79074,6 +79074,805 @@
       "discoveryPublishedAt": "2026-12-09",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "梅赛德斯-奔驰集团股份公司董事会调整",
+      "url": "https://auto.sina.com.cn/news/2026-12-10/detail-inkcrwsf3712342.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "全新智己LS9 2.0开启预售 33.98万元",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480736C107.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂新能源车型在华拟采用尊界品牌",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480733C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "智驾收费后，车险“格局”也要变天？",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480676C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "十余城巡展一台不能开的车，特斯拉在争什么？",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480732C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "同驭汽车：面向L3+的数智底盘全栈解决方案",
+      "url": "https://auto.gasgoo.com/news/202612/10I70479349C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【全球汽车新技术观察】 10月下期〡通用申请可重构屏幕系统专利；查尔姆斯理工大学开发车队优化方法 统筹无人出租车调度与充电；LeTugrance 推生物矿物夹层复合材料，隔音隔热阻燃四合一",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480731C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "五年配套15万套，国轩高科向捷途不止于供货",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480724C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "电动车在欧洲卖爆了：份额冲上36.5%，产能先亮起红灯",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480723C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "让AI从“工具人”变身“高情商搭子”，星火智慧座舱3.0实现发布即量产",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480717C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "银河通用王鹤：要做机器人界的“链主”",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480714C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "合肥国轩拟增资62.81亿元引入战投，持股降至70.03%",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480699C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "11月汽车经销商库存系数升至1.59",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480713C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "乘联分会：12月1-6日乘用车零售23.3万辆，新能源渗透率74.6%",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480712C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "奇瑞与天纳克深化全球合作，探索海外本地化配套及合资机会",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480698C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "人事变动 | 奔驰精简董事会，中国区负责人兼任全球首席产品官",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480696C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "王兴兴：具身智能的“GPT时刻”逼近临界点",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480694C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来能源充换电站累计建成10000座",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480693C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "宁德时代回应产能利用率：保持在较高水平",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480667C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "北汽L3试点运营里程突破20万公里",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480687C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小鹏GX第40,000台交付",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480683C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "美众议院通过网联汽车安全法案",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480654C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "恒大汽车退市落定，千亿造车梦终成泡影",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480641C901.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "神车接连停产，这个年代要什么口碑",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480637C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "为什么中国车主喜欢又大又长！？",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480638C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "理想汽车MEGA香港售价超104万港元",
+      "url": "https://auto.gasgoo.com/news/202612/10I70480647C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "限时焕新价18.98万元 BJ40增程激光雷达版正式上市",
+      "url": "https://www.sohu.com/a/1112876154_430526",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "郑红艺接任东风汽车商用车事业部总经理",
+      "url": "https://www.sohu.com/a/1112870858_120774496",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "丁志辉:重卡电动化将走向干线物流 未来换电重卡有广泛增长空间",
+      "url": "https://www.sohu.com/a/1112707412_120774496",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "灯光格栅耀眼车身加长 新款捷尼赛思G90亮相",
+      "url": "https://www.163.com/auto/article/LDPLR8RC0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "奇瑞全新QQ3宁德版6.09万起 可选L2级辅助驾驶升级包",
+      "url": "https://www.163.com/auto/article/LDPKGD0J0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "限时焕新价18.98万 BJ40增程激光雷达版上市",
+      "url": "https://www.163.com/auto/article/LDQ010P30008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "BJ40增程激光雷达版正式上市！限时焕新价18.98万元",
+      "url": "https://auto.ifeng.com/c/8yk5UvkoUyk",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "焕新极氪009光辉预售价89.9万元起！敦煌限定版受产能约束仅99台",
+      "url": "https://auto.ifeng.com/c/8yk5TNYDPsi",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "宁德与奇瑞合资建厂造电池，首搭全新QQ3上市",
+      "url": "https://auto.ifeng.com/c/8yk4GoSnuqB",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】宇通客车113辆纯电动公交在智利完成交付",
+      "url": "https://auto.ifeng.com/c/8ykZfnY8DWB",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】Stellantis集团公布玛莎拉蒂与鸿蒙智行、江淮汽车及引望合作细节",
+      "url": "https://auto.ifeng.com/c/8yka1tVxwUS",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】玛莎拉蒂发布全新增长战略规划，计划2028年推出全新Levante SUV",
+      "url": "https://auto.ifeng.com/c/8ykZVkHYB0R",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "奇瑞 QQ3 宁德版上市 6.09 万起",
+      "url": "https://auto.ifeng.com/c/8ykUbTzzOei",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】上汽智己LS9 2.0开启预售，预售价33.98万元",
+      "url": "https://auto.ifeng.com/c/8ykVjKwBeJp",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北汽新能源公布享界G9成交均价超50万元及累计交付破万台",
+      "url": "https://auto.news18a.com/news/storys_322925.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宇通客车113辆纯电动公交在智利完成交付",
+      "url": "https://www.news18a.com/news/storys_322921.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂发布全新增长战略规划，计划2028年推出全新Levante SUV",
+      "url": "https://www.news18a.com/news/storys_322917.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "Stellantis集团公布玛莎拉蒂与鸿蒙智行、江淮汽车及引望合作细节",
+      "url": "https://www.news18a.com/news/storys_322916.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "“华为终端 BG 招聘”账号发布视频展示鸿蒙智行尊界SUV外观",
+      "url": "https://www.news18a.com/news/storys_322912.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽智己LS9 2.0开启预售，预售价33.98万元",
+      "url": "https://auto.news18a.com/news/storys_322909.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪公布第三代唐灵鸢后装版智能车载无人机系统",
+      "url": "https://www.news18a.com/news/storys_322903.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雷诺集团与吉利汽车集团签署新战略合作协议",
+      "url": "https://www.news18a.com/news/storys_322900.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂品牌日于2026年12月10日举行",
+      "url": "https://www.news18a.com/news/storys_322898.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪全新皮卡Mako灰鲭鲨亮相",
+      "url": "https://www.news18a.com/news/storys_322895.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "广汽传祺向往S7 PHEV开始分批推送OTA 7.0版本更新",
+      "url": "https://auto.news18a.com/news/storys_322893.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉FSD升级后首个周末北京大区单日销量接近百辆",
+      "url": "https://www.news18a.com/news/storys_322890.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "梅赛德斯-奔驰集团股份公司宣布精简董事会架构",
+      "url": "https://www.news18a.com/news/storys_322885.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "张雪机车创始人张雪称计划两三年内配备CEO或COO",
+      "url": "https://www.news18a.com/news/storys_322884.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "华境S五座版将于12月18日上市",
+      "url": "https://www.news18a.com/news/storys_322882.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北京越野BJ40增程激光雷达版12月10日上市 官方指导价20.98万元",
+      "url": "https://auto.news18a.com/news/storys_322880.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪新款海豚路试谍照曝光 预计12月进入工信部申报目录",
+      "url": "https://www.news18a.com/news/storys_322877.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "陈震提车问界M9 Ultimate并花费15000元买断华为乾崑ADS Max智驾",
+      "url": "https://www.news18a.com/news/storys_322876.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北汽L3级自动驾驶试点运营累计订单里程达203,663公里",
+      "url": "https://www.news18a.com/news/storys_322874.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "滴滴自动驾驶启用新品牌“沃芽”",
+      "url": "https://www.news18a.com/news/storys_322869.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "追赶之路，上汽大众选择先革自己的命",
+      "url": "https://auto.news18a.com/news/storys_322892.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "全新QQ3宁德版正式上市 选装后售价6.09-8.29万元",
+      "url": "https://auto.news18a.com/news/storys_322914.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "焕新极氪 009 光辉预售 89.9 万起",
+      "url": "https://auto.news18a.com/news/storys_322818.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "北汽新能源：享界 G9 成交均价超 50 万元，Ultra / Ultra+ 高配版本占比达九成",
+      "url": "https://www.ithome.com/1/040/173.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂目标将豪华汽车市场覆盖率提升一倍，从 35% 扩大至 75%",
+      "url": "https://www.ithome.com/1/040/151.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂将探索与尊界开展潜在渠道合作，在中国大陆借助后者的豪华汽车销售网络",
+      "url": "https://www.ithome.com/1/040/149.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂、鸿蒙智行、江淮汽车、引望合作细节公布：中国大陆市场，纯电及增程车型计划采用尊界品牌",
+      "url": "https://www.ithome.com/1/040/148.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂官宣重返 E 级车市场，全新 Levante SUV 计划 2028 年推出",
+      "url": "https://www.ithome.com/1/040/147.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "“玛界”来了！Stellantis 集团官宣玛莎拉蒂与鸿蒙智行、江淮汽车和引望达成合作",
+      "url": "https://www.ithome.com/1/040/146.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "33.98 万元上汽智己 LS9 2.0 开启预售：全线控 + 三激光 + 豪华高定座舱",
+      "url": "https://www.ithome.com/1/040/132.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "华为终端校招视频“曝光”鸿蒙智行尊界 SUV 外观，余承东曾透露该车“非常非常高端”",
+      "url": "https://www.ithome.com/1/040/131.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "到手价 599 元：小米 Xiaomi 智能音箱 2 Pro 开售，全新球形外观、支持小米妙播 / 苹果隔空播放",
+      "url": "https://www.ithome.com/1/040/128.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "固态锂电池安全国标启动会召开：宁德时代、比亚迪等参会，针刺测试判据成争议焦点",
+      "url": "https://www.ithome.com/1/040/103.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "全志科技：已经实现 12nm 产品量产并积极推进 6nm 平台开发",
+      "url": "https://www.ithome.com/1/040/094.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务",
+      "url": "https://www.ithome.com/1/040/093.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂品牌日今晚举行，或带来与尊界合作最新消息",
+      "url": "https://www.ithome.com/1/040/078.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-10",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -79081,9 +79880,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 23,
+      "candidateCount": 24,
       "status": "ok",
-      "publicLabel": "列表已读 23 条待核验线索"
+      "publicLabel": "列表已读 24 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -79097,9 +79896,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -79113,17 +79912,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 10,
+      "candidateCount": 13,
       "status": "ok",
-      "publicLabel": "列表已读 10 条待核验线索"
+      "publicLabel": "列表已读 13 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 27,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 27 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -79169,17 +79968,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 14,
+      "candidateCount": 15,
       "status": "ok",
-      "publicLabel": "列表已读 14 条待核验线索"
+      "publicLabel": "列表已读 15 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
