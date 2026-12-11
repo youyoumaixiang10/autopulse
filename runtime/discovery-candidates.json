@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T00:15:48.866Z",
+  "collectedAt": "2026-12-11T15:14:58.370Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10257,6 +10257,66 @@
       "url": "https://www.autohome.com.cn/news/202612/1318954.html",
       "candidateBrands": [],
       "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "售价104.88万港币！右舵版理想MEGA香港上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318993.html",
+      "candidateBrands": [
+        "理想"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "11月热销轿车盘点：前十仅有一款燃油车 小米SU7跌出前十",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318992.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全新蔚来ET5T车尾预告图 更修长的中大型旅行车 将于12月19日首发",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318986.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "剧透？由AI生成的尊界SUV现身华为BG终端视频 有望2027年4月发布",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318984.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "双Orin车主福音来了 小鹏汽车第二代VLA 2.0 Lite推送",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318981.html",
+      "candidateBrands": [
+        "小鹏"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10264,7 +10324,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 23
+      "count": 25
     },
     {
       "sourceId": "autohome-industry",
@@ -10275,7 +10335,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-11T00:15:36.612Z",
+      "collectedAt": "2026-12-11T15:14:46.880Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 40,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"

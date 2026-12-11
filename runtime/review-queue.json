@@ -4940,7 +4940,6 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51865863.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -8657,6 +8656,7 @@
     "url": "https://www.pcauto.com.cn/nation/5188/51886336.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -9800,7 +9800,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51892526.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10459,6 +10458,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897286.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10502,7 +10502,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897460.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10539,6 +10538,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897419.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10988,6 +10988,7 @@
     "url": "https://www.pcauto.com.cn/nation/5190/51905597.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11280,6 +11281,7 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51911621.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11985,7 +11987,6 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51928882.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12094,7 +12095,6 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51930866.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12131,7 +12131,6 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51931670.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13234,6 +13233,7 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51961305.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14216,6 +14216,14 @@
     "title": "有望于2027慕尼黑车展发布 全新奥迪TT量产版谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202612/1318954.html",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "国际| 吉利、奇瑞加拿大上市进入倒计时",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/11I70480800C108.shtml",
     "reasons": [
       "标题与正文不是同一事件"
     ]
