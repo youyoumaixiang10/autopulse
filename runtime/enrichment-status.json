@@ -1,131 +1,80 @@
 {
-  "completedAt": "2026-12-11T15:24:52.489Z",
-  "durationMs": 583642,
-  "fetched": 560,
-  "skipped": 3217,
-  "cached": 4875,
-  "failures": [
-    {
-      "sourceId": "chezhitong-auto",
-      "url": "https://m.12365auto.com/news/20260825/574352.shtml",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304067.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304068.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304064.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304058.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304055.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304054.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304053.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://www.news18a.com/news/storys_304052.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "pcauto-news",
-      "url": "https://www.pcauto.com.cn/",
-      "reason": "The operation was aborted due to timeout"
-    }
-  ],
+  "completedAt": "2026-12-11T16:36:43.374Z",
+  "durationMs": 108814,
+  "fetched": 180,
+  "skipped": 3175,
+  "cached": 5325,
+  "failures": [],
   "sourceBudgets": [
     {
       "sourceId": "miit",
-      "failureMs": 4775,
+      "failureMs": 4239,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "dongchedi-news",
-      "failureMs": 146181,
-      "skipped": 176,
+      "failureMs": 153897,
+      "skipped": 175,
       "stopped": true
     },
     {
-      "sourceId": "autohome-news",
-      "failureMs": 5850,
+      "sourceId": "gasgoo-auto",
+      "failureMs": 57882,
       "skipped": 0,
       "stopped": false
     },
     {
-      "sourceId": "gasgoo-auto",
-      "failureMs": 63179,
+      "sourceId": "autohome-news",
+      "failureMs": 3998,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "yiche-news",
-      "failureMs": 60028,
+      "failureMs": 36407,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sina-auto",
-      "failureMs": 99592,
-      "skipped": 6,
+      "failureMs": 93320,
+      "skipped": 4,
       "stopped": true
     },
     {
       "sourceId": "chezhitong-auto",
-      "failureMs": 24005,
-      "skipped": 0,
-      "stopped": false
-    },
-    {
-      "sourceId": "pcauto-news",
-      "failureMs": 50559,
+      "failureMs": 10580,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sohu-auto",
-      "failureMs": 92035,
-      "skipped": 642,
+      "failureMs": 94639,
+      "skipped": 637,
       "stopped": true
     },
     {
+      "sourceId": "pcauto-news",
+      "failureMs": 16726,
+      "skipped": 0,
+      "stopped": false
+    },
+    {
       "sourceId": "news18a-auto",
-      "failureMs": 198969,
-      "skipped": 2393,
+      "failureMs": 104927,
+      "skipped": 2359,
       "stopped": true
     },
     {
       "sourceId": "ithome-auto",
-      "failureMs": 1237,
+      "failureMs": 528,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "ifeng-auto",
-      "failureMs": 4825,
+      "failureMs": 3489,
       "skipped": 0,
       "stopped": false
     }

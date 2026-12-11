@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-11T15:15:07.696Z",
+  "collectedAt": "2026-12-11T16:34:53.730Z",
   "targetDates": [
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "candidates": [
     {
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6听完魏建军的访谈，我重新思考了造车这件事117.91w",
+      "title": "4听完魏建军的访谈，我重新思考了造车这件事126.21w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78461,7 +78461,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利银河M8旗舰SUV上市",
+      "title": "限时16.98万起 吉利银河M8旗舰SUV正式上市",
       "url": "https://www.sohu.com/a/1112587135_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79705,7 +79705,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "9追赶之路，上汽大众选择先革自己的命73.04w",
+      "title": "9追赶之路，上汽大众选择先革自己的命92.43w",
       "url": "https://auto.news18a.com/news/storys_322892.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -80528,7 +80528,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "国际| 吉利、奇瑞加拿大上市进入倒计时",
+      "title": "【国际快讯】吉利、奇瑞加拿大上市进入倒计时；玛莎拉蒂转向混动并联手江淮华为重振品牌；雷诺与吉利扩大分销合作",
       "url": "https://auto.gasgoo.com/news/202612/11I70480800C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-11",
@@ -81061,6 +81061,188 @@
       "discoveryPublishedAt": "2026-12-11",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "玛莎拉蒂Levante亮相 与华为引望、江淮汽车合作",
+      "url": "https://www.sohu.com/a/1113085480_115831",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车换帅：卢放辞任，蒋焘出任董事长",
+      "url": "https://auto.ifeng.com/c/8ymLxTDu2Ub",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "We向往 奇瑞瑞享生活第四届生态伙伴大会，从造车到造生活的智慧跃迁",
+      "url": "https://auto.ifeng.com/c/8ymMRA0Iwd0",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】小米澎程N90Max探索版女车主在短视频平台分享车内睡觉办公日常",
+      "url": "https://auto.ifeng.com/c/8ymKW0IyVNi",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "长安汽车与宁德时代签署百万换电战略合作 打造换电大单品",
+      "url": "https://auto.ifeng.com/c/8ymNlu4RAnL",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "富国银行12月11日首次覆盖特斯拉，给予“中性”评级及345美元目标价",
+      "url": "https://auto.news18a.com/news/storys_323427.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉Cybercab无人驾驶出租车于12月10日在迈阿密上线，行程定价5美元",
+      "url": "https://www.news18a.com/news/storys_323421.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "福特确认全新中型皮卡命名为Frontline，计划2027年上市",
+      "url": "https://www.news18a.com/news/storys_323419.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米澎程N90Max探索版女车主在短视频平台分享车内睡觉办公日常",
+      "url": "https://www.news18a.com/news/storys_323396.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "卢放辞任岚图汽车董事长 蒋焘接任",
+      "url": "https://www.news18a.com/news/storys_323259.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "长安汽车与宁德时代签署百万换电战略合作备忘录",
+      "url": "https://auto.news18a.com/news/storys_323257.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雷诺宣布全新Kangoo将于2027年1月8日布鲁塞尔车展全球首发",
+      "url": "https://www.news18a.com/news/storys_323241.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众汽车集团宣布与合作伙伴联合开发下一代定制芯片Lambda 51°",
+      "url": "https://auto.news18a.com/news/storys_323237.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "一汽丰田第12间“儿童安全体验教室”在成都市金牛区特殊教育学校落成启用",
+      "url": "https://www.news18a.com/news/storys_323224.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奥迪推出connectedwork车载办公应用 接入微软Teams和Outlook",
+      "url": "https://auto.news18a.com/news/storys_323220.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪第三代秦PLUS EV将于12月16日上市",
+      "url": "https://www.news18a.com/news/storys_323202.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成",
+      "url": "https://www.ithome.com/1/040/780.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-11",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐",
+      "url": "https://www.ithome.com/1/040/779.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-11",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -81068,9 +81250,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 26,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 26 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -81084,9 +81266,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -81100,17 +81282,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 11,
+      "candidateCount": 12,
       "status": "ok",
-      "publicLabel": "列表已读 11 条待核验线索"
+      "publicLabel": "列表已读 12 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 30,
+      "candidateCount": 22,
       "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "publicLabel": "列表已读 22 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -81156,9 +81338,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 20,
+      "candidateCount": 7,
       "status": "ok",
-      "publicLabel": "列表已读 20 条待核验线索"
+      "publicLabel": "列表已读 7 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
