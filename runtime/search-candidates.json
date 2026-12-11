@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T16:34:53.730Z",
+  "collectedAt": "2026-12-11T18:20:02.900Z",
   "targetDates": [
     "2026-12-11",
     "2026-12-12"
@@ -78461,7 +78461,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "限时16.98万起 吉利银河M8旗舰SUV正式上市",
+      "title": "吉利银河M8旗舰SUV上市",
       "url": "https://www.sohu.com/a/1112587135_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -81243,6 +81243,116 @@
       "discoveryPublishedAt": "2026-12-11",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "第三代秦PLUS EV将12月16日上市 后驱+尺寸提升 纯电续航505km",
+      "url": "https://www.pcauto.com.cn/nation/5196/51967823.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "零跑C系列“百万倒计时”：全球累计销量已破98万",
+      "url": "https://www.pcauto.com.cn/nation/5196/51967822.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "预售8.39万起 全新奇瑞艾瑞泽7将12月底上市 1.5T燃油/1.5L插混",
+      "url": "https://www.pcauto.com.cn/nation/5196/51967814.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "7分14秒616！梅赛德斯-AMG CLE 646典藏定制版刷新纽北新记录",
+      "url": "https://www.pcauto.com.cn/nation/5196/51967808.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "27款普拉多实车亮相 圆灯回归+原厂后桥差速锁 限时40.98万起",
+      "url": "https://www.pcauto.com.cn/nation/5196/51967794.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车换帅：蒋焘接任董事长",
+      "url": "https://auto.ifeng.com/c/8ymPOEwlSXu",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】富国银行12月11日首次覆盖特斯拉，给予“中性”评级及345美元目标价",
+      "url": "https://auto.ifeng.com/c/8ymRmtFRnmZ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "溶酶体的相关介绍_调控_细胞器_酸性",
+      "url": "https://www.sohu.com/a/873913229_121123581",
+      "publishedAt": null,
+      "discoveryQuery": "site:nbd.com.cn 汽车 上市 OR 发布 OR 交付 OR 订单",
+      "verificationStatus": "media-discovery"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "冰川时代4（普通话版）",
+      "url": "https://tv.sohu.com/item/MTI0MjUyOQ==.html",
+      "publishedAt": null,
+      "discoveryQuery": "site:auto.news18a.com 汽车 上市 OR 发布 OR 交付 OR 订单",
+      "verificationStatus": "media-discovery"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "《冰河世纪4》高清完整普通话版全辑-动漫视频-搜狐视频",
+      "url": "https://tv.sohu.com/v/dXMvNTQzOTExNjMvMjgyNDAzMDguc2h0bWw=.html",
+      "publishedAt": null,
+      "discoveryQuery": "site:auto.news18a.com 汽车 上市 OR 发布 OR 交付 OR 订单",
+      "verificationStatus": "media-discovery"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "上证指数 3629.10 (-0.65%)_股票行情_新浪财经_新浪网",
+      "url": "https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml",
+      "publishedAt": null,
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-11 2026-12-12",
+      "verificationStatus": "media-discovery"
     }
   ],
   "sourceResults": [
@@ -81338,9 +81448,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 20,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 20 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
@@ -81353,10 +81463,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
