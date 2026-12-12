@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-12T15:41:55.063Z",
+  "collectedAt": "2026-12-12T16:59:44.859Z",
   "targetDates": [
-    "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "candidates": [
     {
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-11 2026-12-12",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-12 2026-12-13",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-11 2026-12-12",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-12 2026-12-13",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-11 2026-12-12",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-12 2026-12-13",
       "verificationStatus": "media-discovery"
     },
     {
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "2听完魏建军的访谈，我重新思考了造车这件事125.77w",
+      "title": "7听完魏建军的访谈，我重新思考了造车这件事112.22w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79705,7 +79705,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1追赶之路，上汽大众选择先革自己的命158.09w",
+      "title": "1追赶之路，上汽大众选择先革自己的命178.18w",
       "url": "https://auto.news18a.com/news/storys_322892.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -80418,7 +80418,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "玛莎拉蒂把翻盘希望交给了华为和江汽",
+      "title": "三款电车十个月只卖出229辆，玛莎拉蒂把翻盘希望交给了华为和江汽",
       "url": "https://auto.gasgoo.com/news/202612/11I70480831C109.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-11",
@@ -80440,7 +80440,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "比亚迪钠电港口AGV在青岛港投运",
+      "title": "全球首台钠电港口AGV在青岛港投运，比亚迪把钠电推进工业场景",
       "url": "https://auto.gasgoo.com/news/202612/11I70480813C501.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-11",
@@ -80528,7 +80528,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "国际| 吉利、奇瑞加拿大上市进入倒计时",
+      "title": "【国际快讯】吉利、奇瑞加拿大上市进入倒计时；玛莎拉蒂转向混动并联手江淮华为重振品牌；雷诺与吉利扩大分销合作",
       "url": "https://auto.gasgoo.com/news/202612/11I70480800C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-11",
@@ -81391,7 +81391,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "长安汽车剑指百万台换电乘用车",
+      "title": "长安汽车与宁德时代签约，剑指百万台换电乘用车",
       "url": "https://auto.gasgoo.com/news/202612/12I70480891C501.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-12",
@@ -81413,7 +81413,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "融资周报｜鹿明机器人完成数亿元融资",
+      "title": "融资周报｜鹿明机器人完成数亿元融资，华威科完成数亿元B轮融资",
       "url": "https://auto.gasgoo.com/news/202612/12I70480830C601.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-12",
@@ -82077,6 +82077,116 @@
       "discoveryPublishedAt": "2026-12-12",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售27.99万起 方程豹钛9正式开启批量交付 并发布闪充补贴权益",
+      "url": "https://www.pcauto.com.cn/nation/5196/51968960.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "平均每三分钟卖一台！埃安i60累计破12万/售11.48万起",
+      "url": "https://www.pcauto.com.cn/nation/5196/51968900.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售价XX.XX万起，全新大7座旗舰！领克900L正式上市！",
+      "url": "https://www.pcauto.com.cn/nation/5196/51968864.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "鸥翼门配四门四座 玛莎拉蒂Tridente概念车发布",
+      "url": "https://www.pcauto.com.cn/nation/5196/51968693.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "萤火虫glow rod收藏版发布 租电价14.18万元/限量3台",
+      "url": "https://www.pcauto.com.cn/nation/5196/51968664.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "领克900L正式上市 限时置换价28.98万元起",
+      "url": "https://auto.ifeng.com/c/8yo3RSuxGAY",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "领克在900L发布会上预告首款量产性能SUV",
+      "url": "https://auto.news18a.com/news/storys_323693.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "FIA主席在上海向比亚迪颁发仰望U9X极速纪录认证证书",
+      "url": "https://www.news18a.com/news/storys_323671.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪方程豹钛6伪装测试车在深圳被拍到 计划2027年上市",
+      "url": "https://auto.news18a.com/news/storys_323530.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "捷途旅行者7与自由者7黑武士版于12月10日上市",
+      "url": "https://auto.news18a.com/news/storys_323513.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽荣威发布声明提示车主警惕“虚假召回”诈骗短信",
+      "url": "https://auto.news18a.com/news/storys_323502.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
     }
   ],
   "sourceResults": [
@@ -82084,9 +82194,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 14,
+      "candidateCount": 7,
       "status": "ok",
-      "publicLabel": "列表已读 14 条待核验线索"
+      "publicLabel": "列表已读 7 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -82100,9 +82210,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -82124,9 +82234,9 @@
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 23,
+      "candidateCount": 20,
       "status": "ok",
-      "publicLabel": "列表已读 23 条待核验线索"
+      "publicLabel": "列表已读 20 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
