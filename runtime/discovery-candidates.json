@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T18:19:48.970Z",
+  "collectedAt": "2026-12-12T14:51:45.454Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10317,6 +10317,40 @@
         "小鹏"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "商务部约谈通用汽车等美国车企 不要做有损中美经贸关系稳定的事",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319005.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "小米汽车迎来OTA 1.20版本分批推送 智能座舱重点更新",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318998.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车董事长调整 卢放卸任 蒋焘接任",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1318996.html",
+      "candidateBrands": [
+        "岚图"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10324,7 +10358,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 25
+      "count": 22
     },
     {
       "sourceId": "autohome-industry",
@@ -10335,9 +10369,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-11T18:19:36.850Z",
+      "collectedAt": "2026-12-12T14:51:33.885Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 40,
+      "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
