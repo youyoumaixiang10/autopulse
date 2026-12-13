@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-13T14:35:25.784Z",
+  "completedAt": "2026-12-13T16:11:01.104Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -328,14 +328,14 @@
       "name": "懂车帝资讯",
       "brands": [],
       "status": "partial",
-      "label": "已读 38 条 · 读取范围有限"
+      "label": "已读 55 条 · 读取范围有限"
     },
     {
       "id": "sina-auto",
       "name": "新浪汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 7 条待核验线索"
+      "label": "列表已读 6 条待核验线索"
     },
     {
       "id": "ifeng-auto",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 14 条待核验线索"
+      "label": "列表已读 13 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 23 条待核验线索"
+      "label": "列表已读 20 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 22 条待核验线索"
+      "label": "列表已读 10 条待核验线索"
     },
     {
       "id": "netease-auto",
@@ -425,8 +425,8 @@
       "id": "news18a-auto",
       "name": "网通社",
       "brands": [],
-      "status": "ok",
-      "label": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "label": "直连列表暂不可读，将回退公开检索"
     }
   ]
 }
