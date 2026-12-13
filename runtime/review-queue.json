@@ -4886,6 +4886,7 @@
     "url": "https://www.pcauto.com.cn/nation/4328/43284559.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -4940,6 +4941,7 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51865863.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11356,7 +11358,6 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51912494.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11419,6 +11420,7 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51914957.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11914,6 +11916,7 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51923731.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13666,6 +13669,34 @@
     ]
   },
   {
+    "title": "ztref95192",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51970894.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "正文尚未读取成功",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "zznation94922",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51970890.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "ztmeta95191",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51970893.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
     "title": "四季度上市/第六代DM-i混动技术 方程豹钛9内饰谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202609/1317075.html",
@@ -14325,6 +14356,14 @@
     "title": "2027 款长安星卡 PLUS 皮卡上市：5.29 万元起",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/040/964.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/041/183.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]

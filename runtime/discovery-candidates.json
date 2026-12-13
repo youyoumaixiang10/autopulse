@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T16:59:36.009Z",
+  "collectedAt": "2026-12-13T13:31:53.511Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10351,6 +10351,55 @@
         "岚图"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "新款问界M7/全新蔚来ET5T等 2026年第51周(12.14-12.20)新车预告",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319012.html",
+      "candidateBrands": [
+        "鸿蒙智行",
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "将于2027年上半年发布并交付 疑似全新蔚来ES6谍照 小号ES8？",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319014.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "道路兜底最高300万等 问界汽车辅助驾驶无忧服务保障升级",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319008.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "额外赠送一个月免费闪充等 方程豹钛9延期交付补贴权益公告",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319007.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10358,7 +10407,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "sourceId": "autohome-industry",
@@ -10369,7 +10418,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-12T16:59:24.414Z",
+      "collectedAt": "2026-12-13T13:31:42.215Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 40,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
