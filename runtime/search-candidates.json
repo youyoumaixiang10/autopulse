@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-13T13:32:00.544Z",
+  "collectedAt": "2026-12-13T14:33:15.305Z",
   "targetDates": [
     "2026-12-12",
     "2026-12-13"
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "8听完魏建军的访谈，我重新思考了造车这件事106.41w",
+      "title": "9听完魏建军的访谈，我重新思考了造车这件事102.83w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79705,7 +79705,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "7追赶之路，上汽大众选择先革自己的命111.45w",
+      "title": "8追赶之路，上汽大众选择先革自己的命111.36w",
       "url": "https://auto.news18a.com/news/storys_322892.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -82745,6 +82745,188 @@
       "discoveryPublishedAt": "2026-12-13",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】大众ID.Buzz两款纯电车型在南非正式上市",
+      "url": "https://auto.ifeng.com/c/8ypYFL4Tt9C",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】新款现代胜达官图发布 计划2027年在韩国市场投放",
+      "url": "https://auto.ifeng.com/c/8ypYTLhIiez",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】奇瑞全新瑞虎7上市 限时优惠后6.99万元起售",
+      "url": "https://auto.ifeng.com/c/8ypYV3OtShy",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】尊界品牌全新SUV预计2027年上市",
+      "url": "https://auto.ifeng.com/c/8ypYFL4Tt9D",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】捷尼赛思新款G90官图发布 轴距加长70mm",
+      "url": "https://auto.ifeng.com/c/8ypYV3OtShz",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部公示北京新能源享界V8申报电耗百公里23.0度",
+      "url": "https://auto.news18a.com/news/storys_323746.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众ID.Buzz两款纯电车型在南非正式上市",
+      "url": "https://www.news18a.com/news/storys_323743.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "新款现代胜达官图发布 计划2027年在韩国市场投放",
+      "url": "https://www.news18a.com/news/storys_323740.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "尊界品牌全新SUV预计2027年上市",
+      "url": "https://www.news18a.com/news/storys_323736.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "捷尼赛思新款G90官图发布 轴距加长70mm",
+      "url": "https://www.news18a.com/news/storys_323737.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奇瑞全新瑞虎7上市 限时优惠后6.99万元起售",
+      "url": "https://auto.news18a.com/news/storys_323739.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "极氪公布009光辉敦煌限定版内饰细节，焕新车型将于12月17日上市",
+      "url": "https://www.news18a.com/news/storys_323734.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "消息称比亚迪天神之眼系统2027年将在欧洲正式启用",
+      "url": "https://auto.news18a.com/news/storys_323726.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米5C充电桩已开启站点实装",
+      "url": "https://www.news18a.com/news/storys_323724.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利银河M8、星越L PLUS、奇瑞QQ3宁德版上市，梅赛德斯-AMG C 53纯电版发布",
+      "url": "https://auto.news18a.com/news/storys_323717.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "俄罗斯车主宣称破解特斯拉FSD V15并在当地道路行驶",
+      "url": "https://www.news18a.com/news/storys_323713.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "现代胜达中期改款官图公布：全新外观设计，现款 19.58 万元起",
+      "url": "https://www.ithome.com/1/041/249.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-13",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "极氪 009 光辉敦煌限定版内饰细节公布：手工玑镂工艺旋钮、鸣沙白内饰等",
+      "url": "https://www.ithome.com/1/041/246.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-13",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -82784,9 +82966,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 15,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 15 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",

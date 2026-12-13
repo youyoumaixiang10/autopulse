@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T13:40:54.177Z",
+  "checkedAt": "2026-12-13T14:35:25.756Z",
   "passed": true,
   "summary": {
     "completeBrands": 8,
@@ -28,11 +28,11 @@
           "id": "hima-weibo",
           "sourceId": "hima-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:53.525Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3032210184",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -54,9 +54,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -73,7 +73,7 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-12-13T13:31:25.214Z",
+          "checkedAt": "2026-12-13T14:32:33.142Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 173,
@@ -88,11 +88,11 @@
           "id": "byd-weibo",
           "sourceId": "byd-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.678Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/bydauto",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -114,9 +114,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -133,7 +133,7 @@
           "id": "leapmotor-news",
           "sourceId": "leapmotor-news",
           "url": "https://leapmotor.cn/news/news.html",
-          "checkedAt": "2026-12-13T13:31:25.214Z",
+          "checkedAt": "2026-12-13T14:32:33.142Z",
           "status": "partial",
           "listRead": false,
           "candidateCount": 0,
@@ -146,11 +146,11 @@
           "id": "leapmotor-weibo",
           "sourceId": "leapmotor-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.692Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/u/5872290888",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -172,9 +172,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -202,11 +202,11 @@
           "id": "nio-weibo",
           "sourceId": "nio-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.693Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/nextevofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -228,9 +228,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -258,11 +258,11 @@
           "id": "onvo-weibo",
           "sourceId": "onvo-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.715Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7892483716",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -284,9 +284,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -314,11 +314,11 @@
           "id": "li-auto-weibo",
           "sourceId": "li-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.419Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/lixiangzhizao",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -340,9 +340,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -359,7 +359,7 @@
           "id": "zeekr-info",
           "sourceId": "zeekr-info",
           "url": "https://www.zeekrlife.com/information",
-          "checkedAt": "2026-12-13T13:31:25.214Z",
+          "checkedAt": "2026-12-13T14:32:33.142Z",
           "status": "failed",
           "listRead": false,
           "candidateCount": 0,
@@ -371,11 +371,11 @@
           "id": "zeekr-weibo",
           "sourceId": "zeekr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:53.242Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7576049404",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -397,9 +397,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -422,11 +422,11 @@
           "id": "xiaomi-auto-weibo",
           "sourceId": "xiaomi-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.965Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7871239944",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -448,9 +448,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -473,11 +473,11 @@
           "id": "xpeng-weibo",
           "sourceId": "xpeng-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.959Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/5710264970",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -499,9 +499,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -524,11 +524,11 @@
           "id": "voyah-weibo",
           "sourceId": "voyah-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.968Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7351024207",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -550,9 +550,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -584,11 +584,11 @@
           "id": "avatr-weibo",
           "sourceId": "avatr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.982Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/avatr",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -610,9 +610,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -629,7 +629,7 @@
           "id": "deepal-news",
           "sourceId": "deepal-news",
           "url": "https://deepal.com.cn/news",
-          "checkedAt": "2026-12-13T13:31:25.214Z",
+          "checkedAt": "2026-12-13T14:32:33.142Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 46,
@@ -648,11 +648,11 @@
           "id": "deepal-weibo",
           "sourceId": "deepal-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:53.232Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/7751244203",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -674,9 +674,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -697,7 +697,7 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-12-13T13:31:25.214Z",
+          "checkedAt": "2026-12-13T14:32:33.142Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 173,
@@ -712,11 +712,11 @@
           "id": "denza-weibo",
           "sourceId": "denza-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:52.430Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/2664689831",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -738,9 +738,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -757,7 +757,7 @@
           "id": "galaxy-official",
           "sourceId": "galaxy-official",
           "url": "https://galaxy.geely.com/news",
-          "checkedAt": "2026-12-13T13:31:37.944Z",
+          "checkedAt": "2026-12-13T14:32:45.792Z",
           "listRead": true,
           "status": "partial",
           "candidateCount": 0,
@@ -769,11 +769,11 @@
           "id": "galaxy-weibo",
           "sourceId": "galaxy-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:53.260Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7794864065",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -795,9 +795,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -814,7 +814,7 @@
           "id": "tesla-home",
           "sourceId": "tesla-home",
           "url": "https://www.tesla.cn/blog",
-          "checkedAt": "2026-12-13T13:31:37.939Z",
+          "checkedAt": "2026-12-13T14:32:45.787Z",
           "listRead": true,
           "status": "no-recent-updates",
           "candidateCount": 0,
@@ -827,11 +827,11 @@
           "id": "tesla-weibo",
           "sourceId": "tesla-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:53.236Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/teslaofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -853,9 +853,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -882,11 +882,11 @@
           "id": "changan-qiyuan-weibo",
           "sourceId": "changan-qiyuan-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-13T13:31:42.151Z",
+          "collectedAt": "2026-12-13T14:32:53.503Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3194397971",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "访客会话未签发"
+          "reason": "微博公开时间线未返回帖文"
         }
       ],
       "discoveryStatuses": [
@@ -908,9 +908,9 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "partial",
-          "collectedAt": "2026-12-13T13:31:42.215Z",
+          "collectedAt": "2026-12-13T14:32:53.590Z",
           "entryUrl": "https://www.dongchedi.com/",
-          "candidateCount": 40,
+          "candidateCount": 38,
           "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
         }
       ]
@@ -938,9 +938,9 @@
       "name": "懂车帝资讯",
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-13T13:31:42.215Z",
+      "collectedAt": "2026-12-13T14:32:53.590Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 40,
+      "candidateCount": 38,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     },
     {
@@ -989,9 +989,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 15,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 15 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
