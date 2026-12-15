@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-15T20:26:24.836Z",
-  "completedAt": "2026-12-15T20:30:13.976Z",
+  "startedAt": "2026-12-15T21:47:17.548Z",
+  "completedAt": "2026-12-15T21:50:54.746Z",
   "state": "partial",
   "failures": [],
   "blocking": [],
@@ -48,58 +48,68 @@
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/news/storys_299736.html",
       "reason": "The operation was aborted due to timeout"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "url": "https://auto.news18a.com/news/storys_299728.html",
+      "reason": "The operation was aborted due to timeout"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "url": "https://www.pcauto.com.cn/",
+      "reason": "The operation was aborted due to timeout"
     }
   ],
   "steps": [
     {
       "script": "collect-pilot.mjs",
-      "completedAt": "2026-12-15T20:27:11.806Z",
-      "durationMs": 46969
+      "completedAt": "2026-12-15T21:48:01.846Z",
+      "durationMs": 44298
     },
     {
       "script": "collect-discovery.mjs",
-      "completedAt": "2026-12-15T20:27:23.733Z",
-      "durationMs": 11927
+      "completedAt": "2026-12-15T21:48:13.378Z",
+      "durationMs": 11532
     },
     {
       "script": "collect-openai-web-discovery.mjs",
-      "completedAt": "2026-12-15T20:27:23.782Z",
-      "durationMs": 49
+      "completedAt": "2026-12-15T21:48:13.418Z",
+      "durationMs": 40
     },
     {
       "script": "collect-search-discovery.mjs",
-      "completedAt": "2026-12-15T20:27:31.786Z",
-      "durationMs": 8004
+      "completedAt": "2026-12-15T21:48:19.354Z",
+      "durationMs": 5936
     },
     {
       "script": "enrich-content.mjs",
-      "completedAt": "2026-12-15T20:29:44.187Z",
-      "durationMs": 132401
+      "completedAt": "2026-12-15T21:50:34.473Z",
+      "durationMs": 135119
     },
     {
       "script": "title-editor.mjs",
-      "completedAt": "2026-12-15T20:29:44.225Z",
-      "durationMs": 38
+      "completedAt": "2026-12-15T21:50:34.504Z",
+      "durationMs": 31
     },
     {
       "script": "reconcile-launch-calendar.mjs",
-      "completedAt": "2026-12-15T20:29:44.447Z",
-      "durationMs": 221
+      "completedAt": "2026-12-15T21:50:34.678Z",
+      "durationMs": 174
     },
     {
       "script": "build-daily-report.mjs",
-      "completedAt": "2026-12-15T20:30:13.623Z",
-      "durationMs": 29176
+      "completedAt": "2026-12-15T21:50:54.475Z",
+      "durationMs": 19797
     },
     {
       "script": "validate-content.mjs",
-      "completedAt": "2026-12-15T20:30:13.885Z",
-      "durationMs": 262
+      "completedAt": "2026-12-15T21:50:54.675Z",
+      "durationMs": 200
     },
     {
       "script": "check-coverage.mjs",
-      "completedAt": "2026-12-15T20:30:13.950Z",
-      "durationMs": 65
+      "completedAt": "2026-12-15T21:50:54.724Z",
+      "durationMs": 49
     }
   ],
   "sourceResults": [
@@ -146,7 +156,7 @@
     {
       "sourceId": "byd-news",
       "url": "https://prod.byd.com/cn/news",
-      "checkedAt": "2026-12-15T20:26:32.619Z",
+      "checkedAt": "2026-12-15T21:47:24.485Z",
       "status": "no-recent-updates",
       "listRead": true,
       "itemCount": 173,
@@ -158,7 +168,7 @@
     {
       "sourceId": "deepal-news",
       "url": "https://deepal.com.cn/news",
-      "checkedAt": "2026-12-15T20:26:32.619Z",
+      "checkedAt": "2026-12-15T21:47:24.485Z",
       "status": "no-recent-updates",
       "listRead": true,
       "itemCount": 46,
@@ -170,7 +180,7 @@
     {
       "sourceId": "zeekr-info",
       "url": "https://www.zeekrlife.com/information",
-      "checkedAt": "2026-12-15T20:26:32.619Z",
+      "checkedAt": "2026-12-15T21:47:24.485Z",
       "status": "failed",
       "listRead": false,
       "candidateCount": 0,
@@ -179,7 +189,7 @@
     {
       "sourceId": "leapmotor-news",
       "url": "https://leapmotor.cn/news/news.html",
-      "checkedAt": "2026-12-15T20:26:32.619Z",
+      "checkedAt": "2026-12-15T21:47:24.485Z",
       "status": "partial",
       "listRead": false,
       "candidateCount": 0,
@@ -189,7 +199,7 @@
     {
       "sourceId": "tesla-home",
       "url": "https://www.tesla.cn/blog",
-      "checkedAt": "2026-12-15T20:27:03.571Z",
+      "checkedAt": "2026-12-15T21:47:55.602Z",
       "listRead": true,
       "status": "no-recent-updates",
       "candidateCount": 0,
@@ -199,7 +209,7 @@
     {
       "sourceId": "galaxy-official",
       "url": "https://galaxy.geely.com/news",
-      "checkedAt": "2026-12-15T20:27:03.578Z",
+      "checkedAt": "2026-12-15T21:47:55.608Z",
       "listRead": true,
       "status": "partial",
       "candidateCount": 0,
@@ -208,7 +218,7 @@
     {
       "sourceId": "li-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:10.677Z",
+      "collectedAt": "2026-12-15T21:48:00.947Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/lixiangzhizao",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -217,7 +227,7 @@
     {
       "sourceId": "denza-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:10.674Z",
+      "collectedAt": "2026-12-15T21:48:00.954Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/2664689831",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -226,7 +236,7 @@
     {
       "sourceId": "byd-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:10.888Z",
+      "collectedAt": "2026-12-15T21:48:00.947Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/bydauto",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -235,7 +245,7 @@
     {
       "sourceId": "leapmotor-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:10.892Z",
+      "collectedAt": "2026-12-15T21:48:00.942Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/u/5872290888",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -244,7 +254,7 @@
     {
       "sourceId": "nio-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:10.954Z",
+      "collectedAt": "2026-12-15T21:48:01.231Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/nextevofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -253,7 +263,7 @@
     {
       "sourceId": "onvo-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:10.961Z",
+      "collectedAt": "2026-12-15T21:48:01.237Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7892483716",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -262,7 +272,7 @@
     {
       "sourceId": "xiaomi-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.180Z",
+      "collectedAt": "2026-12-15T21:48:01.240Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7871239944",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -271,7 +281,7 @@
     {
       "sourceId": "xpeng-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.184Z",
+      "collectedAt": "2026-12-15T21:48:01.243Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/5710264970",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -280,7 +290,7 @@
     {
       "sourceId": "voyah-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.253Z",
+      "collectedAt": "2026-12-15T21:48:01.517Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7351024207",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -289,7 +299,7 @@
     {
       "sourceId": "avatr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.258Z",
+      "collectedAt": "2026-12-15T21:48:01.533Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/avatr",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -298,7 +308,7 @@
     {
       "sourceId": "deepal-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.468Z",
+      "collectedAt": "2026-12-15T21:48:01.539Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/7751244203",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -307,7 +317,7 @@
     {
       "sourceId": "tesla-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.477Z",
+      "collectedAt": "2026-12-15T21:48:01.539Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/teslaofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -316,7 +326,7 @@
     {
       "sourceId": "zeekr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.541Z",
+      "collectedAt": "2026-12-15T21:48:01.808Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7576049404",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -325,7 +335,7 @@
     {
       "sourceId": "galaxy-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.556Z",
+      "collectedAt": "2026-12-15T21:48:01.822Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7794864065",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -334,7 +344,7 @@
     {
       "sourceId": "changan-qiyuan-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.756Z",
+      "collectedAt": "2026-12-15T21:48:01.829Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3194397971",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -343,7 +353,7 @@
     {
       "sourceId": "hima-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T20:27:11.777Z",
+      "collectedAt": "2026-12-15T21:48:01.830Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3032210184",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -353,7 +363,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 25
+      "count": 26
     },
     {
       "sourceId": "autohome-industry",
@@ -364,7 +374,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-15T20:27:11.869Z",
+      "collectedAt": "2026-12-15T21:48:01.895Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 54,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
@@ -389,9 +399,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",

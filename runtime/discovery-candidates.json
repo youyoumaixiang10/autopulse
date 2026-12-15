@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T20:27:23.718Z",
+  "collectedAt": "2026-12-15T21:48:13.367Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10627,6 +10627,18 @@
         "鸿蒙智行"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全新蔚来ET5T全揭秘：从产品到价格猜想，发布前你想知道的都在这",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319043.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10634,7 +10646,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 25
+      "count": 26
     },
     {
       "sourceId": "autohome-industry",
@@ -10645,7 +10657,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-15T20:27:11.869Z",
+      "collectedAt": "2026-12-15T21:48:01.895Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 54,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"

@@ -12240,7 +12240,6 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51937970.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13815,6 +13814,16 @@
     "url": "https://www.ithome.com/1/042/497.htm",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "上证指数 3629.10 (-0.65%)_股票行情_新浪财经_新浪网",
+    "sourceName": "新浪汽车",
+    "url": "https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml",
+    "reasons": [
+      "缺少原文发布日期",
+      "正文尚未读取成功",
+      "尚未具备完整的日期与原文"
     ]
   },
   {
