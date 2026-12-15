@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T19:34:59.314Z",
+  "collectedAt": "2026-12-15T20:27:11.781Z",
   "cutoffDate": "2026-11-01",
   "candidates": [
     {
@@ -224,7 +224,7 @@
     {
       "sourceId": "byd-news",
       "url": "https://prod.byd.com/cn/news",
-      "checkedAt": "2026-12-15T19:34:41.814Z",
+      "checkedAt": "2026-12-15T20:26:32.619Z",
       "status": "no-recent-updates",
       "listRead": true,
       "itemCount": 173,
@@ -236,7 +236,7 @@
     {
       "sourceId": "deepal-news",
       "url": "https://deepal.com.cn/news",
-      "checkedAt": "2026-12-15T19:34:41.814Z",
+      "checkedAt": "2026-12-15T20:26:32.619Z",
       "status": "no-recent-updates",
       "listRead": true,
       "itemCount": 46,
@@ -248,7 +248,7 @@
     {
       "sourceId": "zeekr-info",
       "url": "https://www.zeekrlife.com/information",
-      "checkedAt": "2026-12-15T19:34:41.814Z",
+      "checkedAt": "2026-12-15T20:26:32.619Z",
       "status": "failed",
       "listRead": false,
       "candidateCount": 0,
@@ -257,7 +257,7 @@
     {
       "sourceId": "leapmotor-news",
       "url": "https://leapmotor.cn/news/news.html",
-      "checkedAt": "2026-12-15T19:34:41.814Z",
+      "checkedAt": "2026-12-15T20:26:32.619Z",
       "status": "partial",
       "listRead": false,
       "candidateCount": 0,
@@ -267,7 +267,7 @@
     {
       "sourceId": "tesla-home",
       "url": "https://www.tesla.cn/blog",
-      "checkedAt": "2026-12-15T19:34:53.145Z",
+      "checkedAt": "2026-12-15T20:27:03.571Z",
       "listRead": true,
       "status": "no-recent-updates",
       "candidateCount": 0,
@@ -277,7 +277,7 @@
     {
       "sourceId": "galaxy-official",
       "url": "https://galaxy.geely.com/news",
-      "checkedAt": "2026-12-15T19:34:53.151Z",
+      "checkedAt": "2026-12-15T20:27:03.578Z",
       "listRead": true,
       "status": "partial",
       "candidateCount": 0,
@@ -286,7 +286,7 @@
     {
       "sourceId": "li-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.302Z",
+      "collectedAt": "2026-12-15T20:27:10.677Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/lixiangzhizao",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -295,7 +295,7 @@
     {
       "sourceId": "denza-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.311Z",
+      "collectedAt": "2026-12-15T20:27:10.674Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/2664689831",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -304,7 +304,7 @@
     {
       "sourceId": "byd-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.533Z",
+      "collectedAt": "2026-12-15T20:27:10.888Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/bydauto",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -313,7 +313,7 @@
     {
       "sourceId": "leapmotor-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.542Z",
+      "collectedAt": "2026-12-15T20:27:10.892Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/u/5872290888",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -322,7 +322,7 @@
     {
       "sourceId": "nio-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.559Z",
+      "collectedAt": "2026-12-15T20:27:10.954Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/nextevofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -331,7 +331,7 @@
     {
       "sourceId": "onvo-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.573Z",
+      "collectedAt": "2026-12-15T20:27:10.961Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7892483716",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -340,7 +340,7 @@
     {
       "sourceId": "xiaomi-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.786Z",
+      "collectedAt": "2026-12-15T20:27:11.180Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7871239944",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -349,7 +349,7 @@
     {
       "sourceId": "xpeng-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.802Z",
+      "collectedAt": "2026-12-15T20:27:11.184Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/5710264970",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -358,7 +358,7 @@
     {
       "sourceId": "voyah-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.818Z",
+      "collectedAt": "2026-12-15T20:27:11.253Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7351024207",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -367,7 +367,7 @@
     {
       "sourceId": "avatr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:58.832Z",
+      "collectedAt": "2026-12-15T20:27:11.258Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/avatr",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -376,7 +376,7 @@
     {
       "sourceId": "deepal-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:59.044Z",
+      "collectedAt": "2026-12-15T20:27:11.468Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/7751244203",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -385,7 +385,7 @@
     {
       "sourceId": "tesla-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:59.058Z",
+      "collectedAt": "2026-12-15T20:27:11.477Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/teslaofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -394,7 +394,7 @@
     {
       "sourceId": "zeekr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:59.060Z",
+      "collectedAt": "2026-12-15T20:27:11.541Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7576049404",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -403,7 +403,7 @@
     {
       "sourceId": "galaxy-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:59.096Z",
+      "collectedAt": "2026-12-15T20:27:11.556Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7794864065",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -412,7 +412,7 @@
     {
       "sourceId": "changan-qiyuan-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:59.295Z",
+      "collectedAt": "2026-12-15T20:27:11.756Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3194397971",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
@@ -421,7 +421,7 @@
     {
       "sourceId": "hima-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-15T19:34:59.311Z",
+      "collectedAt": "2026-12-15T20:27:11.777Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3032210184",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",

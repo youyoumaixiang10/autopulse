@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T19:35:19.314Z",
+  "collectedAt": "2026-12-15T20:27:31.727Z",
   "targetDates": [
     "2026-12-15",
     "2026-12-16"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-14 2026-12-15",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-15 2026-12-16",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-14 2026-12-15",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-15 2026-12-16",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-14 2026-12-15",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-15 2026-12-16",
       "verificationStatus": "media-discovery"
     },
     {
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "5听完魏建军的访谈，我重新思考了造车这件事116.1w",
+      "title": "7听完魏建军的访谈，我重新思考了造车这件事112.72w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79705,7 +79705,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "3追赶之路，上汽大众选择先革自己的命129.93w",
+      "title": "4追赶之路，上汽大众选择先革自己的命125.13w",
       "url": "https://auto.news18a.com/news/storys_322892.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -81475,7 +81475,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "领克900L上市标配后轮转向",
+      "title": "限时置换价28.98万起 领克900L正式上市",
       "url": "https://www.sohu.com/a/1113977286_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -84396,7 +84396,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "28.98万元起 问界新M7正式上市",
+      "title": "全系标配800V高压平台 28.98万元起 问界新M7正式上市",
       "url": "https://www.sohu.com/a/1115182445_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -84406,7 +84406,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "魏牌V9X/V8X纯电版12月18日上市",
+      "title": "魏牌V9X/V8X纯电版12月18日上市 首款龙鳞甲混合固液超充电池",
       "url": "https://www.sohu.com/a/1114758465_114760",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -84436,7 +84436,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "售109.9万起 岚图梦想家9右舵版中国香港上市",
+      "title": "岚图梦想家9右舵版中国香港上市 售109.9万起",
       "url": "https://www.sohu.com/a/1115285484_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -84766,7 +84766,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "问界新M7正式上市 售价28.98万起 全系标配华为乾崑智驾ADS 5系统",
+      "title": "问界新 M7 上市 28.98 万起",
       "url": "https://auto.news18a.com/news/storys_324307.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -84913,9 +84913,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -84985,9 +84985,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 19,
+      "candidateCount": 7,
       "status": "ok",
-      "publicLabel": "列表已读 19 条待核验线索"
+      "publicLabel": "列表已读 7 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
