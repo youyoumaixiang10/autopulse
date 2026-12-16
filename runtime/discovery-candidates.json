@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T21:48:13.367Z",
+  "collectedAt": "2026-12-16T11:47:29.963Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10639,6 +10639,69 @@
         "蔚来"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "售28.98万起/配置迎来升级 新款问界M7上市1小时大定突破5800台",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319059.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "工信部：挡位、雨刮器等应装备实体操纵件 纳入强制性国家标准",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319056.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "锚定全球物理AI布局 小鹏成立香港研发中心 聚焦机器人与通用智能",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319053.html",
+      "candidateBrands": [
+        "小鹏"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "置换价9.69万元起 全新比亚迪秦PLUS EV上市 全系续航里程为505km",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319052.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "第三代比亚迪秦PLUS EV上市",
+      "url": "https://www.dongchedi.com/article/7719450197356659225",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "article",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10646,7 +10709,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 26
+      "count": 23
     },
     {
       "sourceId": "autohome-industry",
@@ -10657,7 +10720,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-15T21:48:01.895Z",
+      "collectedAt": "2026-12-16T11:47:18.092Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 54,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
