@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T05:56:51.279Z",
+  "collectedAt": "2026-12-17T07:25:29.124Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10738,6 +10738,18 @@
         "腾势"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "“跟车不跟人”/可转至全新车辆 特斯拉推辅助驾驶套件限时转移",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319076.html",
+      "candidateBrands": [
+        "特斯拉"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10745,7 +10757,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 23
+      "count": 24
     },
     {
       "sourceId": "autohome-industry",
@@ -10756,7 +10768,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-17T05:56:39.571Z",
+      "collectedAt": "2026-12-17T07:25:17.982Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 54,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"

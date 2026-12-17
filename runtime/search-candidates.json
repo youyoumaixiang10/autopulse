@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T05:56:58.267Z",
+  "collectedAt": "2026-12-17T07:25:41.807Z",
   "targetDates": [
     "2026-12-16",
     "2026-12-17"
@@ -87047,6 +87047,112 @@
       "discoveryPublishedAt": "2026-12-17",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来：工业智能体，从生产要素重构到高精度制造",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481316C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "东风汽车研发总院：从智能驾驶到具身智能，汽车企业的机器人本体研发与技术迁移",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481317C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】Waymo于12月16日公布安全数据：截至2026年9月无人驾驶累计里程达3.391亿英里",
+      "url": "https://auto.ifeng.com/c/8yvj4xly8tZ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉汽车业务高级副总裁朱晓彤12月14日行权并卖出32970股，套现约1202.30万美元",
+      "url": "https://auto.ifeng.com/c/8yvhqv5nbW8",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】MG07旅行版计划2027年在欧洲上市，2027年内暂无国内上市计划",
+      "url": "https://auto.ifeng.com/c/8yveMG5tcrs",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】生态环境部发布年报：2025年全国移动源污染物排放总量比2020年下降22%",
+      "url": "https://auto.ifeng.com/c/8yveDrN37VB",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "“一代经典”雪铁龙 2CV 电动化复活，高管确认量产版将与概念车“有八九分像”",
+      "url": "https://www.ithome.com/1/043/485.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "奇瑞全新艾瑞泽 7 将于 12 月 28 日上市，预售价 8.39 万元起",
+      "url": "https://www.ithome.com/1/043/465.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+      "url": "https://www.ithome.com/1/043/366.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽确认 MG 07 旅行版明年国内暂不上市，优先面向海外市场",
+      "url": "https://www.ithome.com/1/043/342.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -87070,9 +87176,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 2,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 2 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -87157,10 +87263,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
