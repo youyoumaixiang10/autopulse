@@ -6931,7 +6931,6 @@
     "url": "https://www.pcauto.com.cn/nation/5188/51880916.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12544,7 +12543,6 @@
     "url": "https://www.pcauto.com.cn/nation/5194/51947874.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13167,7 +13165,6 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51961054.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13936,6 +13933,22 @@
     ]
   },
   {
+    "title": "《道路机动车辆生产企业及产品》（第414批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十三批）、《减免车辆购置税的新能源汽车车型目录》（第三十八批）",
+    "sourceName": "工业和信息化部",
+    "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_3f688e4f0f6a4aa79eea51db469c7b80.html",
+    "reasons": [
+      "列表与原文发布日期不一致"
+    ]
+  },
+  {
+    "title": "2026年度节水技术装备、汽车行业绿色制冷装备创新任务揭榜挂帅入围项目名单公示",
+    "sourceName": "工业和信息化部",
+    "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_8c8ba76d2faa4638a192cd4e9907b3fb.html",
+    "reasons": [
+      "列表与原文发布日期不一致"
+    ]
+  },
+  {
     "title": "四季度上市/第六代DM-i混动技术 方程豹钛9内饰谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202609/1317075.html",
@@ -14603,6 +14616,14 @@
     "title": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/041/183.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "东风日产NX7上市20天， 5000台现车2小时售空",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/17I70481304C107.shtml",
     "reasons": [
       "标题与正文不是同一事件"
     ]

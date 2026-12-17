@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T00:15:58.929Z",
+  "collectedAt": "2026-12-17T05:56:51.279Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10702,6 +10702,42 @@
         "比亚迪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "延续家族式设计风格 零跑DX内饰谍照曝光 后排空间真大",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319074.html",
+      "candidateBrands": [
+        "零跑"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "与小米YU7 GT掰手腕 宝马iX4 M谍照曝光 最大功率超过800马力",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319072.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "现款售30.98万起/定位中大型MPV 腾势D9迎来第40万辆下线",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319070.html",
+      "candidateBrands": [
+        "腾势"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10720,9 +10756,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-17T00:15:47.259Z",
+      "collectedAt": "2026-12-17T05:56:39.571Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 7,
+      "candidateCount": 54,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
