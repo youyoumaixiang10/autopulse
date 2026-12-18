@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T08:33:42.085Z",
+  "collectedAt": "2026-12-18T00:11:25.095Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10750,6 +10750,30 @@
         "特斯拉"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "售79.9万起 升级900V平台/全新专属标识 新款极氪009光辉上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319085.html",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "量产交付规格 腾势Z Racing赛道版创下纽北赛道6:50.964圈速成绩",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319082.html",
+      "candidateBrands": [
+        "腾势"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10768,7 +10792,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-17T08:33:30.306Z",
+      "collectedAt": "2026-12-18T00:11:13.677Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 55,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"

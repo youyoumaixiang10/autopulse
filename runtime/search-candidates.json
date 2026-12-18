@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-17T08:33:47.650Z",
+  "collectedAt": "2026-12-18T00:11:38.474Z",
   "targetDates": [
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "candidates": [
     {
@@ -71053,7 +71053,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "方程豹鲨鱼混动皮卡售21.68万",
+      "title": "方程豹鲨鱼混动皮卡售价公布",
       "url": "https://www.sohu.com/a/1109528071_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -73144,7 +73144,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "别克至境世家纯电上市",
+      "title": "全新别克至境世家上市",
       "url": "https://www.sohu.com/a/1110391157_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -74904,7 +74904,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "吉利星越L PLUS上市",
+      "title": "吉利星越L PLUS混动版上市",
       "url": "https://www.sohu.com/a/1111134264_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -81475,7 +81475,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "领克900L正式上市",
+      "title": "领克900L上市标配后轮转向",
       "url": "https://www.sohu.com/a/1113977286_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -85159,7 +85159,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "限时9.69万起 第三代比亚迪秦PLUS EV上市",
+      "title": "比亚迪秦PLUS EV上市",
       "url": "https://www.sohu.com/a/1115446120_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -87505,6 +87505,521 @@
       "discoveryPublishedAt": "2026-12-17",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "全新智己LS9 2.0正式上市，31.98万元起",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481371C107.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "意优智控：产品管理双驱动，关节规模制造推动机器人普及",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481281C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "工厂停产、货款延期，欧洲汽车巨头承压",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481365C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "Seeds | 潜界科技完成数亿元天使轮融资，首个具身基座模型 Versal即将发布",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481366C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "高精度电流传感器集成电路设计",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481328C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "斯凯孚5,680万美元出售汽车密封件业务给ECCO Group",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481364C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "利纳马入股加拿大智能纺织企业Myant",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481363C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "大众监事会批准奥迪40亿美元美国工厂项目，年产能约20万辆",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481362C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "加拿大10月零排放车销量同比增长超四成，渗透率12.4%",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481361C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "欧盟拟将日韩汽车零部件排除在电动车补贴本地含量认定之外",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481359C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "UQI优奇：以“AI+机器人”技术加速汽车行业全栈式无人物流变革",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481358C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "曝斯泰兰蒂斯部分供应商款项推迟至2027年结算 米兰股价盘中最多下跌11%",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481352C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "曝大众评估将中国开发的车载软件适配欧洲现有车型 SSP平台仍采用与Rivian合作架构",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481351C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "11月欧洲19个主要市场纯电乘用车渗透率达34.4%，同比升幅显著",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481350C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "2026年10月中国车企出口新动态：欧洲、独联体及中南美成主要市场丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481329C110.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "性能，家庭旗舰的新门槛?",
+      "url": "https://auto.gasgoo.com/news/202612/17I70481280C107.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售价79.9-139.9万元 焕新极氪009光辉上市 专属内外配色/四座布局",
+      "url": "https://www.pcauto.com.cn/nation/5197/51975985.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "权益后售10.99万元起 一汽-大众ID. AURA L5上市/CLTC续航580km",
+      "url": "https://www.pcauto.com.cn/nation/5197/51975963.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "6分50秒964！腾势Z刷新纽北量产电车圈速第一",
+      "url": "https://www.pcauto.com.cn/nation/5197/51975956.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "奇瑞全新艾瑞泽7将于12月28日上市 预售价8.39万元起",
+      "url": "https://www.pcauto.com.cn/nation/5197/51975954.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "宝马iX5续航曝光 配145.8度电池/纯电续航921km 搭载双电机四驱",
+      "url": "https://www.pcauto.com.cn/nation/5197/51975646.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "11月最畅销的10款MPV！新能源包揽前三/冠军不到6000辆",
+      "url": "https://www.pcauto.com.cn/nation/5197/51975644.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售31.98-36.98万元 智己LS9正式上市",
+      "url": "https://www.pcauto.com.cn/nation/5197/51973945.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "全新智己LS9 2.0正式上市",
+      "url": "https://www.sohu.com/a/1116258414_430526",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "一汽-大众ID.AURA L5上市",
+      "url": "https://www.sohu.com/a/1116238667_430526",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "MG4冬季续航实测",
+      "url": "https://www.sohu.com/a/1116284709_120013240",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "焕新极氪009光辉79.9万起 还有百万级敦煌限定版",
+      "url": "https://www.163.com/auto/article/LECTH3J90008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "电动CC来了 一汽-大众ID. AURA L5上市 限时10.99万起",
+      "url": "https://www.163.com/auto/article/LECCKM8N0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "全新智己LS9权益价31.98万起 全系标配全线控底盘",
+      "url": "https://www.163.com/auto/article/LECQNN030008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "焕新极氪009光辉上市售价79.9万元起 敦煌限定版全球限量99台",
+      "url": "https://auto.ifeng.com/c/8ywCEOlD6c9",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "从规模突破到体系竞争，中国汽车出海进入2.0深水区——华汽研究院携手罗兰贝格联合发布《中国汽车全球化发展报告2026》",
+      "url": "https://auto.ifeng.com/c/8yvrxTFN33k",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "《中国汽车可持续发展蓝皮书2026》发布：系统回应汽车出海重大ESG挑战",
+      "url": "https://auto.ifeng.com/c/8yvqwOMwtcJ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "简单的贸易出海不可持续，未来的方向在哪里？",
+      "url": "https://auto.ifeng.com/c/8yvqd20j1QO",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "13万华系超级纯电轿车，Ray7 702EMB宁德版上市13.47万元！",
+      "url": "https://auto.ifeng.com/c/8yvqd20j1P8",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "都冤枉宝马高管了？人家说闪充“伤电池”，是有“真情实感”的",
+      "url": "https://auto.ifeng.com/c/8ywtrhAYPam",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】标致启动E-T16初步开发并论证量产可行性",
+      "url": "https://auto.ifeng.com/c/8ywrjH5Jkht",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "31.98万元起，智己LS9 2.0给“9系旗舰”重新标价",
+      "url": "https://auto.ifeng.com/c/8ywMC3P1dXO",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "轿车王者再造超级家轿，一汽-大众ID. AURA L5正式上市",
+      "url": "https://auto.ifeng.com/c/8ywGvcmpnpM",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】工信部公布国产宝马iX5电池及续航信息：动力电池145.8kWh，CLTC续航921公里",
+      "url": "https://auto.ifeng.com/c/8ywBNBBwl0V",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】小米以澎程N70为原型的冰雕暖舱亮相哈尔滨冰雪大世界",
+      "url": "https://auto.ifeng.com/c/8ywC1QrmlKl",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+      "url": "https://www.ithome.com/1/043/803.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+      "url": "https://www.ithome.com/1/043/791.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "标致史上最强车型：E-T16“超级小钢炮”走向量产，805 马力、零百加速 2.5 秒",
+      "url": "https://www.ithome.com/1/043/796.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+      "url": "https://www.ithome.com/1/043/794.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
+      "url": "https://www.ithome.com/1/043/775.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "国产宝马 iX5 电池曝光：145.8 度大容量，CLTC 续航达 921 公里",
+      "url": "https://www.ithome.com/1/043/743.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "11 月国内动力电池装车量 123.3GWh 同比增长 31.8%，近九成磷酸铁锂",
+      "url": "https://www.ithome.com/1/043/738.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢",
+      "url": "https://www.ithome.com/1/043/732.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "79.9 万元焕新极氪 009 光辉上市：敦煌限定版 139.9 万元全球限量 99 台",
+      "url": "https://www.ithome.com/1/043/729.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-17",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -87512,17 +88027,17 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 7,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 7 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
       "url": "https://auto.ifeng.com/",
       "listRead": true,
-      "candidateCount": 29,
+      "candidateCount": 30,
       "status": "ok",
-      "publicLabel": "列表已读 29 条待核验线索"
+      "publicLabel": "列表已读 30 条待核验线索"
     },
     {
       "sourceId": "yiche-news",
@@ -87544,17 +88059,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 9,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 9 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 30,
+      "candidateCount": 21,
       "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "publicLabel": "列表已读 21 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -87600,25 +88115,26 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 18,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 18 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 14,
+      "candidateCount": 17,
       "status": "ok",
-      "publicLabel": "列表已读 14 条待核验线索"
+      "publicLabel": "列表已读 17 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

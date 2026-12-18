@@ -9799,6 +9799,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51892526.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10767,6 +10768,7 @@
     "url": "https://www.pcauto.com.cn/nation/5190/51902139.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11914,6 +11916,7 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51923731.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12366,6 +12369,7 @@
     "url": "https://www.pcauto.com.cn/nation/5194/51944383.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13350,6 +13354,7 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51965323.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13946,6 +13951,77 @@
     "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_8c8ba76d2faa4638a192cd4e9907b3fb.html",
     "reasons": [
       "列表与原文发布日期不一致"
+    ]
+  },
+  {
+    "title": "售价79.9-139.9万元 焕新极氪009光辉上市 专属内外配色/四座布局",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975985.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "权益后售10.99万元起 一汽-大众ID. AURA L5上市/CLTC续航580km",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975963.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "6分50秒964！腾势Z刷新纽北量产电车圈速第一",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975956.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "奇瑞全新艾瑞泽7将于12月28日上市 预售价8.39万元起",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975954.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "宝马iX5续航曝光 配145.8度电池/纯电续航921km 搭载双电机四驱",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975646.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "11月最畅销的10款MPV！新能源包揽前三/冠军不到6000辆",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975644.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "售31.98-36.98万元 智己LS9正式上市",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51973945.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/043/803.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
     ]
   },
   {
@@ -14624,6 +14700,14 @@
     "title": "东风日产NX7上市20天， 5000台现车2小时售空",
     "sourceName": "盖世汽车",
     "url": "https://auto.gasgoo.com/news/202612/17I70481304C107.shtml",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/043/794.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
