@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T06:47:15.017Z",
+  "collectedAt": "2026-12-18T08:26:17.129Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10803,7 +10803,7 @@
       "sourceId": "autohome-news",
       "sourceName": "汽车之家资讯",
       "sourceType": "vertical-media",
-      "title": "零跑C11L续航曝光 插混/纯电续航都挺高 相比C11尺寸大幅升级",
+      "title": "零跑C11L续航曝光 增程/纯电续航都挺高 相比C11尺寸大幅升级",
       "sourceMonth": "2026-12",
       "url": "https://www.autohome.com.cn/news/202612/1319092.html",
       "candidateBrands": [
@@ -10846,6 +10846,23 @@
         "鸿蒙智行"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "焕新极氪009光辉正式上市",
+      "url": "https://www.dongchedi.com/article/7720196344577786393",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "article",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10864,9 +10881,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-18T06:47:03.293Z",
+      "collectedAt": "2026-12-18T08:26:05.132Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 55,
+      "candidateCount": 8,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],

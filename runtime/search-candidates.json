@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T06:47:21.826Z",
+  "collectedAt": "2026-12-18T08:26:27.427Z",
   "targetDates": [
     "2026-12-17",
     "2026-12-18"
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "4听完魏建军的访谈，我重新思考了造车这件事129.9w",
+      "title": "3听完魏建军的访谈，我重新思考了造车这件事123.55w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78992,7 +78992,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "9电动化时代，燃油豪华SUV靠什么立足106.49w",
+      "title": "1电动化时代，燃油豪华SUV靠什么立足124.65w",
       "url": "https://auto.news18a.com/news/storys_322769.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79705,7 +79705,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "2追赶之路，上汽大众选择先革自己的命136.61w",
+      "title": "2追赶之路，上汽大众选择先革自己的命123.8w",
       "url": "https://auto.news18a.com/news/storys_322892.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -88803,6 +88803,308 @@
       "discoveryPublishedAt": "2026-12-18",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "HERE Technologies与NVIDIA扩大在集成式自动驾驶解决方案方面的合作",
+      "url": "https://auto.gasgoo.com/news/202612/18I70481457C101.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "东京大学发明柔性机器人传感器 能够感知肌肉的紧绷或番茄的变软",
+      "url": "https://auto.gasgoo.com/news/202612/18I70481455C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "Helm.ai推出感知、AI决策及仿真软件Open Box",
+      "url": "https://auto.gasgoo.com/news/202612/18I70481453C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "盖世汽车研究院于第四届智能车载光峰会解读车载后排显示趋势",
+      "url": "https://auto.gasgoo.com/news/202612/18I70481452C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "深蓝G318试驾 华为智驾加持",
+      "url": "https://www.sohu.com/a/1116656249_120110948",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】德国30亿欧元电动车补贴中中国制造车辆占比26.5%居首位",
+      "url": "https://auto.ifeng.com/c/8yxRXL2KLiS",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】奕境汽车宣布奕境X9两个月内交付量突破10000台",
+      "url": "https://auto.ifeng.com/c/8yxRY9QPYMk",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】工信部公布岚图梦想家8电池及续航数据",
+      "url": "https://auto.ifeng.com/c/8yxRVb16ZrQ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】雷军公布小米汽车极寒穿越测试成绩：SU7 Pro与YU7长续航版完成约350公里行驶",
+      "url": "https://auto.ifeng.com/c/8yxRY9QPYMj",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】思特威车载CMOS图像传感器累计出货量突破1亿颗",
+      "url": "https://auto.ifeng.com/c/8yxQo56vBxr",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "车市下行，极狐销量打出“反转牌”",
+      "url": "https://auto.ifeng.com/c/8yxS6zNbpdY",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽奥迪E7X旗舰quattro冰火庆典版上市，限时价36.0888万元",
+      "url": "https://auto.news18a.com/news/storys_325216.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "德国30亿欧元电动车补贴中中国制造车辆占比26.5%居首位",
+      "url": "https://www.news18a.com/news/storys_325212.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奕境汽车宣布奕境X9两个月内交付量突破10000台",
+      "url": "https://www.news18a.com/news/storys_325208.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部公布岚图梦想家8电池及续航数据",
+      "url": "https://www.news18a.com/news/storys_325210.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "思特威车载CMOS图像传感器累计出货量突破1亿颗",
+      "url": "https://www.news18a.com/news/storys_325203.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雷军公布小米汽车极寒穿越测试成绩：SU7 Pro与YU7长续航版完成约350公里行驶",
+      "url": "https://auto.news18a.com/news/storys_325205.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来宣布全新ET5T将于12月19日发布售价并开启预订",
+      "url": "https://www.news18a.com/news/storys_325201.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "理想汽车发布2026年第四季度超充报告，高速超充站近1400座并将上线5C专属车位",
+      "url": "https://www.news18a.com/news/storys_325198.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国六家连锁加油站及软件公司Kalibrate被提起集体诉讼",
+      "url": "https://www.news18a.com/news/storys_325197.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏汽车成立图灵芯片独立公司极睿智芯，计划引入外部融资",
+      "url": "https://www.news18a.com/news/storys_325195.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元",
+      "url": "https://www.ithome.com/1/044/151.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.ithome.com/1/044/149.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽奥迪 E7X 旗舰 quattro 冰火庆典版上市，限时价 36.0888 万元",
+      "url": "https://www.ithome.com/1/044/142.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "奕境 X9 两个月累计交付破万台：满配华为乾崑全栈智能，27.98 万元起",
+      "url": "https://www.ithome.com/1/044/140.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
+      "url": "https://www.ithome.com/1/044/070.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "思特威车载 CMOS 图像传感器累计出货量突破 1 亿颗，部分产品实现全流程国产化",
+      "url": "https://www.ithome.com/1/044/049.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "蔚来全新 ET5T 将于明日发布正式售价，2027 年 3 月到店",
+      "url": "https://www.ithome.com/1/044/027.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "理想超充网络升级：将推出 5C 专属车位，全国高速总站数近 1400 座",
+      "url": "https://www.ithome.com/1/044/010.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -88826,9 +89128,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 2,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 2 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -88842,17 +89144,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 11,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 11 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 29,
+      "candidateCount": 30,
       "status": "ok",
-      "publicLabel": "列表已读 29 条待核验线索"
+      "publicLabel": "列表已读 30 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -88898,9 +89200,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 20,
+      "candidateCount": 19,
       "status": "ok",
-      "publicLabel": "列表已读 20 条待核验线索"
+      "publicLabel": "列表已读 19 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
