@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T05:29:43.050Z",
+  "collectedAt": "2026-12-18T06:47:21.826Z",
   "targetDates": [
     "2026-12-17",
     "2026-12-18"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-16 2026-12-17",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-17 2026-12-18",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-16 2026-12-17",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-17 2026-12-18",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-16 2026-12-17",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-17 2026-12-18",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2638,7 +2638,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/?lang=zh",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-16 2026-12-17",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-17 2026-12-18",
       "verificationStatus": "media-discovery"
     },
     {
@@ -77449,7 +77449,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "8听完魏建军的访谈，我重新思考了造车这件事104.99w",
+      "title": "4听完魏建军的访谈，我重新思考了造车这件事129.9w",
       "url": "https://auto.news18a.com/news/storys_322266.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -78992,7 +78992,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "4电动化时代，燃油豪华SUV靠什么立足128.07w",
+      "title": "9电动化时代，燃油豪华SUV靠什么立足106.49w",
       "url": "https://auto.news18a.com/news/storys_322769.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79705,7 +79705,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "5追赶之路，上汽大众选择先革自己的命123.68w",
+      "title": "2追赶之路，上汽大众选择先革自己的命136.61w",
       "url": "https://auto.news18a.com/news/storys_322892.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -88680,6 +88680,129 @@
       "discoveryPublishedAt": "2026-12-18",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "实测MG 07续航达成热销揭秘",
+      "url": "https://www.sohu.com/a/1116507886_540947",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2026年11月中国汽车出口103.2万辆 年度累计突破1000万辆",
+      "url": "https://auto.news18a.com/news/storys_325192.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉Cybercab无人出租车误入迈阿密海滩步行道被骑行者拦停",
+      "url": "https://www.news18a.com/news/storys_325186.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部公布新款小米SU7 Ultra续航及电池数据",
+      "url": "https://auto.news18a.com/news/storys_325179.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "谷歌“绿灯计划”已在全球100多个城市落地",
+      "url": "https://www.news18a.com/news/storys_325177.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "HorsePowertrain发布新一代混合动力总成HORSEF20",
+      "url": "https://auto.news18a.com/news/storys_325169.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来公布全新ET5T设计细节：车长5060mm，前备舱216L",
+      "url": "https://www.news18a.com/news/storys_325167.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "东风乘用车科技（成都）有限公司注册资本增至约55.2亿元",
+      "url": "https://auto.news18a.com/news/storys_325157.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "千里科技公告：股票连续三日涨幅偏离值累计超20%，“WA-JEPA”研究尚未落地具体车型",
+      "url": "https://www.news18a.com/news/storys_325155.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
+      "url": "https://www.ithome.com/1/044/003.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
+      "url": "https://www.ithome.com/1/043/989.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉高管朱晓彤减持 32970 股，套现超 1200 万美元",
+      "url": "https://www.ithome.com/1/043/987.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-18",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -88703,9 +88826,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 2,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 2 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -88719,9 +88842,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 13,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 13 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",

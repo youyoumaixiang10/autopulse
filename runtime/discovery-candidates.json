@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T05:29:37.128Z",
+  "collectedAt": "2026-12-18T06:47:15.017Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10632,7 +10632,7 @@
       "sourceId": "autohome-news",
       "sourceName": "汽车之家资讯",
       "sourceType": "vertical-media",
-      "title": "ȫ��ε��ET5Tȫ���أ��Ӳ�Ʒ���۸���룬����ǰ����֪���Ķ����� 2��ǰ 1.4�� 0 [����֮�� ��Ѷ] ����2026 NIO Day�����ٽ���ε��ȫ��ET5T�Ĺٷ�Ԥ���زġ��߹ܹ�ͨ����¶��Ϣ��·͸����Ϣ�Ѿ������ͷš�ȫ����Ϣ��Ϊ��...",
+      "title": "全新蔚来ET5T全揭秘：从产品到价格猜想，发布前你想知道的都在这",
       "sourceMonth": "2026-12",
       "url": "https://www.autohome.com.cn/news/202612/1319043.html",
       "candidateBrands": [
@@ -10779,7 +10779,7 @@
       "sourceId": "autohome-news",
       "sourceName": "汽车之家资讯",
       "sourceType": "vertical-media",
-      "title": "��˹�˰�ʾ��Optimus�����˽�Ϊ��˹��Robotaxi������벹�ܹ��� 2Сʱǰ 377 0 [����֮�� ��Ѷ] ���գ�����Ԥ�⵽2027��ף�Optimus���λ����˽�����˹�����վ��ΪCybercab����๤��������˹�����˹�˶Դ˱�ʾ��...",
+      "title": "马斯克暗示：Optimus机器人将为特斯拉Robotaxi做清洁与补能工作",
       "sourceMonth": "2026-12",
       "url": "https://www.autohome.com.cn/news/202612/1319089.html",
       "candidateBrands": [
@@ -10791,11 +10791,59 @@
       "sourceId": "autohome-news",
       "sourceName": "汽车之家资讯",
       "sourceType": "vertical-media",
-      "title": "2027��4�¿�ʼ����/����3050mm ȫ��ε��ET5T��ʽ���� 4Сʱǰ 1.2�� 0 [����֮�� �³��׷�] 12��18�գ�ε��Ʒ������ȫ���д������г�����ȫ��ε��ET5T��ʽ���ࡣ�ó�����12��19�տ�Ļ��2026 NIO Day��...",
+      "title": "2027年4月开始交付/轴距达3050mm 全新蔚来ET5T正式亮相",
       "sourceMonth": "2026-12",
       "url": "https://www.autohome.com.cn/news/202612/1319084.html",
       "candidateBrands": [
         "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "零跑C11L续航曝光 插混/纯电续航都挺高 相比C11尺寸大幅升级",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319092.html",
+      "candidateBrands": [
+        "零跑"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "纯电/插混双动力 纯电车型续航711公里 岚图梦想家8续航信息",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319091.html",
+      "candidateBrands": [
+        "岚图"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "新款小米SU7 Ultra最大续航630km 综合功率1138kW 极速318km/h",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319088.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全系车型下定即享2万积分 智界汽车推出三周年限定礼遇",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319086.html",
+      "candidateBrands": [
+        "鸿蒙智行"
       ],
       "industry": false
     }
@@ -10805,7 +10853,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 3
+      "count": 25
     },
     {
       "sourceId": "autohome-industry",
@@ -10816,7 +10864,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-18T05:29:04.861Z",
+      "collectedAt": "2026-12-18T06:47:03.293Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 55,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
