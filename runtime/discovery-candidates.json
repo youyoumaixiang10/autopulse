@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-19T06:30:21.203Z",
+  "collectedAt": "2026-12-19T08:01:19.844Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11107,7 +11107,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 29
+      "count": 28
     },
     {
       "sourceId": "autohome-industry",
@@ -11118,7 +11118,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-19T06:30:09.284Z",
+      "collectedAt": "2026-12-19T08:01:08.131Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 8,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
