@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T08:26:17.129Z",
+  "collectedAt": "2026-12-19T00:15:50.817Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -10863,6 +10863,58 @@
         "极氪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "乘联分会：12月狭义乘用车零售预计182.0万辆 新能源渗透率68.1%",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319108.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "超4500台 GX460/GX400/IS300C等 气囊存在安全隐患 雷克萨斯召回",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319103.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "保时捷召回1789辆911和Panamera车型 气囊可能意外展开",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319102.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "因泊车辅助特定情况下退出 广汽丰田召回50191辆铂智3X",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319101.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全新蔚来ET5T将于12月19日公布售价 尺寸大幅升级 车内七屏互联",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319095.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -10870,7 +10922,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 25
+      "count": 26
     },
     {
       "sourceId": "autohome-industry",
@@ -10881,9 +10933,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-18T08:26:05.132Z",
+      "collectedAt": "2026-12-19T00:15:38.983Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 8,
+      "candidateCount": 55,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],

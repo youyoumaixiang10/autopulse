@@ -12446,6 +12446,7 @@
     "url": "https://www.pcauto.com.cn/nation/5194/51947527.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12758,6 +12759,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51951584.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14020,11 +14022,108 @@
     ]
   },
   {
+    "title": "新款小米SU7 Ultra最大续航630km 综合功率1138kW 极速318km/h",
+    "sourceName": "汽车之家资讯",
+    "url": "https://www.autohome.com.cn/news/202612/1319088.html",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
     "title": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/044/070.htm",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "无线控，不旗舰，智己LS9 2.0正式上市",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/19I70481541C1202.shtml",
+    "reasons": [
+      "正文尚未读取成功",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "售101.6万起 新款奔驰S级上市/配Momenta R7+六缸发动机",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51977198.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "限时26.98万元起 魏牌V8X/V9X EV上市 搭龙鳞甲混合固液超充",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51977163.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "超级置换价17.68万起 华境S五座版上市 大型SUV/搭载1.5T插混",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51977178.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "奕境X9累计交付突破10000台 限时27.98万元起/纯电增程双动力",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51976346.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "家越06续航信息曝光 65.4度电池/纯电581-602km",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975995.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "问界 M9 Ultimate领世加长版斩获两项“世界十佳车型“大奖",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975994.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "新款小米SU7 Ultra续航曝光 1138kW功率/极速318km/h",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975993.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "全新蔚来ET5T将于12月19日发布 天际屏+216L前备厢",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51975989.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/044/361.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
     ]
   },
   {
@@ -14711,6 +14810,22 @@
     "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/043/794.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "东风日产 NX7 上市 20 天刷新 N 序列订单纪录",
+    "sourceName": "凤凰网汽车",
+    "url": "https://auto.ifeng.com/c/8yx8aBovDxg",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "华境S五座版17.68万元起，全系标配华为乾崑智驾ADS 5 Pro",
+    "sourceName": "凤凰网汽车",
+    "url": "https://auto.ifeng.com/c/8yxvgeM13Cs",
     "reasons": [
       "标题与正文不是同一事件"
     ]
