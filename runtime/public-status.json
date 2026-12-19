@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-19T00:23:35.047Z",
+  "completedAt": "2026-12-19T05:22:38.481Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -117,8 +117,8 @@
       "brands": [
         "深蓝"
       ],
-      "status": "no-recent-updates",
-      "label": "列表可读 · 最近发布 2026-06-15"
+      "status": "failed",
+      "label": "读取异常"
     },
     {
       "id": "changan-qiyuan",
@@ -313,22 +313,22 @@
       "id": "autohome-news",
       "name": "汽车之家资讯",
       "brands": [],
-      "status": "ok",
-      "label": "已读 26 条"
+      "status": "failed",
+      "label": "读取异常"
     },
     {
       "id": "autohome-industry",
       "name": "汽车之家行业频道",
       "brands": [],
-      "status": "ok",
-      "label": "已读 0 条"
+      "status": "failed",
+      "label": "读取异常"
     },
     {
       "id": "dongchedi-news",
       "name": "懂车帝资讯",
       "brands": [],
       "status": "partial",
-      "label": "已读 55 条 · 读取范围有限"
+      "label": "已读 52 条 · 读取范围有限"
     },
     {
       "id": "sina-auto",
@@ -349,7 +349,7 @@
       "name": "易车",
       "brands": [],
       "status": "partial",
-      "label": "直连列表与公开检索均未匹配"
+      "label": "公开检索发现 2 条待核验线索"
     },
     {
       "id": "cailianpress-auto",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 14 条待核验线索"
+      "label": "列表已读 19 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 22 条待核验线索"
+      "label": "列表已读 29 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 21 条待核验线索"
+      "label": "列表已读 11 条待核验线索"
     },
     {
       "id": "netease-auto",
