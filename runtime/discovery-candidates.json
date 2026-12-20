@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T05:07:11.024Z",
+  "collectedAt": "2026-12-20T06:38:43.909Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11124,6 +11124,57 @@
         "腾势"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "豪华纯电 阿维塔07L Ultra",
+      "url": "https://www.dongchedi.com/video/7720568751657140761",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "video",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "阿维塔"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "岚图知音实测复盘",
+      "url": "https://www.dongchedi.com/video/7721040243021120024",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "video",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "岚图"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "2027款长安启源Q05怎么选",
+      "url": "https://www.dongchedi.com/video/7721045799031292440",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "video",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "启源"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11142,9 +11193,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-20T05:06:59.359Z",
+      "collectedAt": "2026-12-20T06:38:32.513Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 7,
+      "candidateCount": 55,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
