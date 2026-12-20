@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-19T08:01:19.844Z",
+  "collectedAt": "2026-12-20T00:07:28.564Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11100,6 +11100,30 @@
         "鸿蒙智行"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "租电方案17.08万起/升级为中大型旅行车 全新蔚来ET5T开启预售",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319118.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "预售68万起 量产电车“纽北圈速新王” 腾势Z将于12月底上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319117.html",
+      "candidateBrands": [
+        "腾势"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11107,7 +11131,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 28
+      "count": 26
     },
     {
       "sourceId": "autohome-industry",
@@ -11118,7 +11142,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-19T08:01:08.131Z",
+      "collectedAt": "2026-12-20T00:07:17.124Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 8,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"

@@ -13689,6 +13689,7 @@
     "url": "https://www.pcauto.com.cn/nation/5197/51970893.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14129,6 +14130,31 @@
     "url": "https://www.ithome.com/1/044/383.htm",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "The NIO All-New ET5T Unveiled, Starting at RMB 278,800",
+    "sourceName": "蔚来新闻中心",
+    "url": "https://www.nio.com/news/20261219001",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "电池租用价17.08万起 蔚来全新ET5T发布 入门即高配/续航805km",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5197/51977867.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/044/644.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
     ]
   },
   {
@@ -14831,6 +14857,14 @@
     "title": "华境S五座版17.68万元起，全系标配华为乾崑智驾ADS 5 Pro",
     "sourceName": "凤凰网汽车",
     "url": "https://auto.ifeng.com/c/8yxvgeM13Cs",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/19I70481587C103.shtml",
     "reasons": [
       "标题与正文不是同一事件"
     ]
