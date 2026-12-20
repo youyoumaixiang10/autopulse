@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T00:07:41.404Z",
+  "collectedAt": "2026-12-20T05:07:24.221Z",
   "targetDates": [
     "2026-12-19",
     "2026-12-20"
@@ -87756,7 +87756,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "智己LS9 2.0正式上市",
+      "title": "权益价31.98万起 全新智己LS9 2.0正式上市",
       "url": "https://www.sohu.com/a/1116258414_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -89460,7 +89460,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "魏牌V9X EV/V8X EV上市",
+      "title": "限时26.98万起 魏牌V9X EV/V8X EV上市",
       "url": "https://www.sohu.com/a/1116781725_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91011,6 +91011,269 @@
       "discoveryPublishedAt": "2026-12-19",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "共议整车智能下一程，探索物理AI新领域，2026地平线技术生态大会成功举办",
+      "url": "https://auto.gasgoo.com/news/202612/20I70481647C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "东莞艾可迅：碳纤维轻量化如何为全球整车创造价值",
+      "url": "https://auto.gasgoo.com/news/202612/20I70481443C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小智一周要闻｜赛力斯发布物理AI AIROB",
+      "url": "https://auto.gasgoo.com/news/202612/20I70481596C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "国产超跑跑赢保时捷!腾势Z刷新纽北纪录:月底国内上市",
+      "url": "https://www.sohu.com/a/1117114465_258768",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "宝马、蔚来、小鹏扎堆入局!2027年 纯电旅行车终于要火了?",
+      "url": "https://www.sohu.com/a/1117102217_116157",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "起底汽检隐秘规则:尊界报告为何与调查相反",
+      "url": "https://www.sohu.com/a/1117140888_114986",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "尊界踏板事件落锤 暴露快造车时代的能力短板",
+      "url": "https://www.sohu.com/a/1117128282_100273473",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "马斯克:二手特斯拉价格正上涨 Model S/X未来或比新车还贵",
+      "url": "https://www.sohu.com/a/1117153088_114760",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来全新ET5T正式发布 上市售价27.88万元起",
+      "url": "https://www.163.com/auto/article/LEJBBATJ0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】华为智选车产品总监回应尚界退出鸿蒙智行传闻称系造谣",
+      "url": "https://auto.ifeng.com/c/8z0XFzQR9HC",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】蔚来主品牌首次推出单电机车型 全新ET5T开启预订",
+      "url": "https://auto.ifeng.com/c/8z0XFzQR9HD",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】莲花汽车营销体系完成组织调整 合并三部门组建用户增长部",
+      "url": "https://auto.ifeng.com/c/8z0Upp3Qk0d",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉Cybertruck二手车均价上涨21%，高于新车售价5000美元以上",
+      "url": "https://auto.ifeng.com/c/8z0UGN1zp6C",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】蔚来李斌在NIO DAY 2026媒体沟通会上回应智驾收费话题",
+      "url": "https://auto.ifeng.com/c/8z0UOzym3Va",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】网传尚界将退出鸿蒙智行，微博CEO王高飞转发参与讨论",
+      "url": "https://auto.ifeng.com/c/8z0ScjxQ74j",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
+      "url": "https://www.ithome.com/1/044/703.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣”",
+      "url": "https://www.ithome.com/1/044/700.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "蔚来李斌：有信心实现 2026 年全年 Non-GAAP 盈利",
+      "url": "https://www.ithome.com/1/044/696.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+      "url": "https://www.ithome.com/1/044/694.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜",
+      "url": "https://www.ithome.com/1/044/688.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "尊界 V800 调查结果发布：网友留言“沉冤得雪”，懂车帝测试负责人东门健男回应一个字“唉”",
+      "url": "https://www.ithome.com/1/044/676.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市",
+      "url": "https://www.ithome.com/1/044/670.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
+      "url": "https://www.ithome.com/1/044/668.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
+      "url": "https://www.ithome.com/1/044/658.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
+      "url": "https://www.ithome.com/1/044/656.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-20",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -91050,17 +91313,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 20,
+      "candidateCount": 29,
       "status": "ok",
-      "publicLabel": "列表已读 20 条待核验线索"
+      "publicLabel": "列表已读 29 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -91106,17 +91369,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 25,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 25 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 15,
+      "candidateCount": 16,
       "status": "ok",
-      "publicLabel": "列表已读 15 条待核验线索"
+      "publicLabel": "列表已读 16 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",

@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-20T00:14:36.918Z",
+  "completedAt": "2026-12-20T05:09:51.163Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -328,7 +328,7 @@
       "name": "懂车帝资讯",
       "brands": [],
       "status": "partial",
-      "label": "已读 8 条 · 读取范围有限"
+      "label": "已读 7 条 · 读取范围有限"
     },
     {
       "id": "sina-auto",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 8 条待核验线索"
+      "label": "列表已读 11 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 20 条待核验线索"
+      "label": "列表已读 29 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -412,14 +412,14 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 25 条待核验线索"
+      "label": "列表已读 14 条待核验线索"
     },
     {
       "id": "netease-auto",
       "name": "网易汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 15 条待核验线索"
+      "label": "列表已读 16 条待核验线索"
     },
     {
       "id": "news18a-auto",
