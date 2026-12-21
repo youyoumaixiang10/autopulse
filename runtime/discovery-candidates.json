@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-21T05:45:38.820Z",
+  "collectedAt": "2026-12-21T07:23:39.385Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11223,6 +11223,18 @@
         "岚图"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "比亚迪正谋划在2030年进军F1 优先评估收购现有车队",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319137.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11241,9 +11253,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-21T05:45:27.212Z",
+      "collectedAt": "2026-12-21T07:23:27.798Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 43,
+      "candidateCount": 10,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
