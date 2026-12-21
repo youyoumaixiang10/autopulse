@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-21T00:12:47.844Z",
+  "collectedAt": "2026-12-21T05:45:38.820Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11105,7 +11105,7 @@
       "sourceId": "autohome-news",
       "sourceName": "汽车之家资讯",
       "sourceType": "vertical-media",
-      "title": "租电方案17.08万起/升级为中大型旅行车 全新蔚来ET5T开启预售",
+      "title": "租电方案17.08万起/升级为中大型旅行车 全新蔚来ET5T公布售价",
       "sourceMonth": "2026-12",
       "url": "https://www.autohome.com.cn/news/202612/1319118.html",
       "candidateBrands": [
@@ -11187,6 +11187,42 @@
         "蔚来"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "介于钛3和钛7之间/2027年上半年发布 方程豹钛6最新谍照曝光",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319135.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全系标配900V 新款极氪001将于12月24日预售/1月8日上市",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319133.html",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "岚图梦想家 9 右舵版在香港上市，全球化布局进入新阶段！",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319130.html",
+      "candidateBrands": [
+        "岚图"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11194,7 +11230,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 25
+      "count": 27
     },
     {
       "sourceId": "autohome-industry",
@@ -11205,9 +11241,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-21T00:12:36.490Z",
+      "collectedAt": "2026-12-21T05:45:27.212Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 8,
+      "candidateCount": 43,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
