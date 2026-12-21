@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-21T07:23:52.542Z",
+  "collectedAt": "2026-12-21T09:04:38.110Z",
   "targetDates": [
     "2026-12-20",
     "2026-12-21"
@@ -74904,7 +74904,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "星越L PLUS上市搭智擎混动",
+      "title": "吉利星越L PLUS混动版上市",
       "url": "https://www.sohu.com/a/1111134264_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -76569,7 +76569,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "岚图泰山新款上市即交付",
+      "title": "岚图泰山2027款上市即交付",
       "url": "https://www.sohu.com/a/1111769153_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -79365,7 +79365,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "BJ40激光雷达版上市",
+      "title": "BJ40增程激光雷达版上市",
       "url": "https://www.sohu.com/a/1112876154_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -85159,7 +85159,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "比亚迪秦PLUS EV上市",
+      "title": "秦PLUS EV第三代上市",
       "url": "https://www.sohu.com/a/1115446120_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -87756,7 +87756,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "智己LS9 2.0正式上市",
+      "title": "智己LS9 2.0上市 搭载灵蜥底盘",
       "url": "https://www.sohu.com/a/1116258414_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -87766,7 +87766,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "一汽-大众ID.AURA L5上市",
+      "title": "ID.AURA L5正式上市",
       "url": "https://www.sohu.com/a/1116238667_430526",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91510,7 +91510,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "5米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰",
+      "title": "热点时评聚焦热议话题，提供深度评论，解析行业现象5米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰2026-12-19",
       "url": "https://auto.news18a.com/news/storys_325444.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91831,7 +91831,7 @@
       "sourceId": "sohu-auto",
       "sourceName": "搜狐汽车",
       "sourceType": "vertical-media",
-      "title": "福田汽车加速迈向新能源",
+      "title": "福田发布全场景NOA新品",
       "url": "https://www.sohu.com/a/1117478100_120774496",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -92813,6 +92813,423 @@
       "discoveryPublishedAt": "2026-12-21",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "大赛璐开发出新型LAPEROS液晶聚合物 耐热冲击性能优异并提升嵌件成型效率",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481733C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "迈来芯推出两款多像素磁传感器 可单芯片追踪任意运动",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481732C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "新奇机器人：打通材料-传动-模组全链路，构建具身智能执行器量产技术底座",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481494C106.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "德莎携手通快开发激光辅助电池粘接工艺 可牢固粘接并按需精准解粘",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481728C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "美国闭环芯片出口管制：芯片卖出去要追踪，连设备维修也要管？",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481721C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "伯恩斯推出CSS4C-2726系列车规电流检测电阻 阻值低至0.2 mΩ且额定功率最高12 W",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481727C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "Elmos推出两款高集成度电机控制芯片 单芯片驱动且外围元件最多仅需5个",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481726C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "EGI Battery与Elementium推出极寒软包电芯 无需加热即可在-60°C供电",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481725C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481722C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "美参议院通过一揽子芯片出口管制法案，法案已移交众议院审议",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481723C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "上海出租汽车新规首日：交通委否认“清退8万人”传言",
+      "url": "https://auto.gasgoo.com/news/202612/21I70481720C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】岚图汽车宣布泰山X8将前往长白山挑战雪地45°陡坡",
+      "url": "https://auto.ifeng.com/c/8z2UgNBnDRT",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "小鹏图灵芯片拟拆分融资",
+      "url": "https://auto.ifeng.com/c/8z2UjA5mDlb",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】三部门联合调查组认定尊界V800制动踏板支架存在设计缺陷，江淮汽车召回25321辆车",
+      "url": "https://auto.ifeng.com/c/8z2UcJ3jjFM",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "特斯拉推 4.64.0 版应用 支持 Cybercab",
+      "url": "https://auto.ifeng.com/c/8z2UcJ3jjFK",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉自动换挡功能在中国内地开启Beta内测",
+      "url": "https://auto.ifeng.com/c/8z2UjA5mDlc",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】九号电动宣布推出电动车上门补胎/换胎服务",
+      "url": "https://auto.ifeng.com/c/8z2UcJ3jjFL",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车宣布泰山X8将前往长白山挑战雪地45°陡坡",
+      "url": "https://auto.news18a.com/news/storys_325908.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "三部门联合调查组认定尊界V800制动踏板支架存在设计缺陷，江淮汽车召回25321辆车",
+      "url": "https://www.news18a.com/news/storys_325905.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉自动换挡功能在中国内地开启Beta内测",
+      "url": "https://www.news18a.com/news/storys_325898.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "九号电动宣布推出电动车上门补胎/换胎服务",
+      "url": "https://www.news18a.com/news/storys_325895.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "张纪中试驾小鹏X9后下大定",
+      "url": "https://www.news18a.com/news/storys_325893.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "AIVA ME7在12月21日正式亮相并开启预订，预售价25万元至35万元",
+      "url": "https://auto.news18a.com/news/storys_325891.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中国汽研拟投资约17.08亿元建设大足智能网联汽车试验场二期项目",
+      "url": "https://www.news18a.com/news/storys_325896.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "尊界V800制动踏板支架断裂联合调查结果公布，江淮汽车召回25321辆车",
+      "url": "https://www.news18a.com/news/storys_325889.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国佐治亚州父子驾驶特斯拉Model 3撞树起火遇难，家属起诉指控车门断电锁死及辅助驾驶未干预",
+      "url": "https://www.news18a.com/news/storys_325886.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉推送4.64.0版手机应用，新增Cybercab支持及自动泊车等功能",
+      "url": "https://www.news18a.com/news/storys_325884.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来公布全新ET5T预订政策及交付计划 预计2027年3月到店",
+      "url": "https://auto.news18a.com/news/storys_325882.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "12月21日小鹏集团港股股价上涨13%，自研图灵芯片业务拟拆分融资",
+      "url": "https://www.news18a.com/news/storys_325878.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪研究2030年进军F1可行性方案，小红牛车队进入考察范围",
+      "url": "https://www.news18a.com/news/storys_325875.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来全新ET5T于12月19日发布并开启预订，详细配置表将于近期公布",
+      "url": "https://www.news18a.com/news/storys_325873.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中汽协:1-11月前十位汽车企业(集团)共销售2488.5万辆，占汽车销售总量84.7%",
+      "url": "https://www.news18a.com/news/storys_325871.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "OPPO与上汽集团等联合发布《晕动舒缓白皮书",
+      "url": "https://auto.news18a.com/news/storys_325869.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "江淮汽车股价开盘跌超7%，备案召回25321辆尊界汽车",
+      "url": "https://www.news18a.com/news/storys_325849.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "第 5 万台蔚来 ES9 汽车官宣本周交付，租电购买 39 万元起",
+      "url": "https://www.ithome.com/1/045/187.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "中国汽研：拟 17.08 亿元投建重庆大足智能网联汽车试验场二期项目",
+      "url": "https://www.ithome.com/1/045/170.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
+      "url": "https://www.ithome.com/1/045/159.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "url": "https://www.ithome.com/1/045/157.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "以“导师带赚”等为幌子诱导下载，一批网络博彩类高风险 App 被曝光",
+      "url": "https://www.ithome.com/1/045/103.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家",
+      "url": "https://www.ithome.com/1/045/075.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-21",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -92852,17 +93269,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 10,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 10 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 29,
+      "candidateCount": 30,
       "status": "ok",
-      "publicLabel": "列表已读 29 条待核验线索"
+      "publicLabel": "列表已读 30 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -92908,9 +93325,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 24,
+      "candidateCount": 23,
       "status": "ok",
-      "publicLabel": "列表已读 24 条待核验线索"
+      "publicLabel": "列表已读 23 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
@@ -92923,11 +93340,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

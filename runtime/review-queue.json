@@ -4931,7 +4931,6 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51869675.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -5113,7 +5112,6 @@
     "url": "https://www.pcauto.com.cn/nation/5185/51850762.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -7906,7 +7904,6 @@
     "url": "https://www.pcauto.com.cn/nation/5188/51885265.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10451,7 +10448,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897288.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13389,7 +13385,6 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51965309.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14205,6 +14200,14 @@
     ]
   },
   {
+    "title": "美国闭环芯片出口管制：芯片卖出去要追踪，连设备维修也要管？",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/21I70481721C601.shtml",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
     "title": "四季度上市/第六代DM-i混动技术 方程豹钛9内饰谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202609/1317075.html",
@@ -14920,6 +14923,14 @@
     "title": "2026蔚来日，全新ET5T正式发布",
     "sourceName": "凤凰网汽车",
     "url": "https://auto.ifeng.com/c/8z0uXvdLEY3",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/045/157.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
