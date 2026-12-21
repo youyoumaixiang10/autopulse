@@ -10500,6 +10500,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897460.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13474,6 +13475,7 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51965395.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14162,6 +14164,41 @@
     "url": "https://www.ithome.com/1/044/676.htm",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "C Talk | 安道拓全球执行副总裁兼亚太区总裁黄坚：坚持技术创新，要比市场快半个身段",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/21I70481315C1207.shtml",
+    "reasons": [
+      "正文尚未读取成功",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "预售68万元起/纯电超跑月底将上市！腾势Z三电机1604马力",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980229.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "上汽奥迪E7X quattro冰火庆典版上市 限时售36.0888万元",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980231.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1221：特朗普说芯片不卖中国很荒唐；华为智选车总监辟谣尚界退出鸿蒙智行；充电宝新规过渡期合规仍可携带；比亚迪杨冬生预判 2028 年 L3 能上路...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/044/854.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
     ]
   },
   {
@@ -14872,6 +14909,14 @@
     "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
     "sourceName": "盖世汽车",
     "url": "https://auto.gasgoo.com/news/202612/19I70481587C103.shtml",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "2026蔚来日，全新ET5T正式发布",
+    "sourceName": "凤凰网汽车",
+    "url": "https://auto.ifeng.com/c/8z0uXvdLEY3",
     "reasons": [
       "标题与正文不是同一事件"
     ]

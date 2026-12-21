@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T08:18:56.480Z",
+  "collectedAt": "2026-12-21T00:12:47.844Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11175,6 +11175,18 @@
         "启源"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "蔚来ET5换代规划同步曝光 李斌透露全新蔚来ET5T订单量",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319125.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11182,7 +11194,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 26
+      "count": 25
     },
     {
       "sourceId": "autohome-industry",
@@ -11193,9 +11205,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-20T08:18:44.756Z",
+      "collectedAt": "2026-12-21T00:12:36.490Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 57,
+      "candidateCount": 8,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
