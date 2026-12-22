@@ -10500,6 +10500,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897460.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13689,6 +13690,7 @@
     "url": "https://www.pcauto.com.cn/nation/5197/51970893.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14205,6 +14207,86 @@
     "url": "https://auto.gasgoo.com/news/202612/21I70481721C601.shtml",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "GF坦克700官图 配GF专属标识+大尾翼 搭载3.0T插混系统",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51981344.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "搭载豆包座舱助手双擎版 AIVA ME7正式开启预订 预售价25万元起",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980817.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "宝马5系仅需22.98万元？网传6折促销，是营销套路还是价格崩盘？",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980819.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "奇瑞全新QQ3宁德版上市10天订单突破8000台 售6.09万元起",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980634.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "2026年10款方盒子盘点：最贵54.98万/最便宜8.99万！",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980617.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "10.29万起！新款逍客上市/8155P+14.6英寸大屏上车",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980605.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "2027款极氪001将12月24日开启预售 标配900V兆瓦智充",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980485.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1222：2026 年度字词揭晓“智”“词元”；客服回应 TCL 电视终身会员 12 年后失效；曝 DeepSeek 将首次向普通用户收费...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/045/432.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
+    ]
+  },
+  {
+    "title": "问界M6荣膺2026年度“五星健康车” 售价22.98-29.98万元",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51980571.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
     ]
   },
   {
@@ -14931,6 +15013,14 @@
     "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/045/157.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "GF坦克700外观细节官图曝光 年底正式发布",
+    "sourceName": "网易汽车",
+    "url": "https://www.163.com/auto/article/LEN7U9HS0008856R.html",
     "reasons": [
       "标题与正文不是同一事件"
     ]

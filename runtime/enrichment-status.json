@@ -1,121 +1,80 @@
 {
-  "completedAt": "2026-12-21T09:07:07.643Z",
-  "durationMs": 148090,
-  "fetched": 160,
-  "skipped": 3694,
-  "cached": 6045,
-  "failures": [
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304071.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304056.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304051.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_304047.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_303569.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_301101.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_300904.html",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "sourceId": "news18a-auto",
-      "url": "https://auto.news18a.com/news/storys_299736.html",
-      "reason": "The operation was aborted due to timeout"
-    }
-  ],
+  "completedAt": "2026-12-22T00:22:37.179Z",
+  "durationMs": 479038,
+  "fetched": 666,
+  "skipped": 3672,
+  "cached": 5628,
+  "failures": [],
   "sourceBudgets": [
     {
       "sourceId": "miit",
-      "failureMs": 10021,
+      "failureMs": 7970,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "dongchedi-news",
-      "failureMs": 153655,
+      "failureMs": 154633,
       "skipped": 193,
       "stopped": true
     },
     {
       "sourceId": "autohome-news",
-      "failureMs": 4089,
-      "skipped": 0,
-      "stopped": false
-    },
-    {
-      "sourceId": "yiche-news",
-      "failureMs": 57988,
+      "failureMs": 4397,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "gasgoo-auto",
-      "failureMs": 67801,
+      "failureMs": 83402,
+      "skipped": 0,
+      "stopped": false
+    },
+    {
+      "sourceId": "yiche-news",
+      "failureMs": 49708,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sina-auto",
-      "failureMs": 96886,
-      "skipped": 4,
+      "failureMs": 96871,
+      "skipped": 5,
       "stopped": true
     },
     {
+      "sourceId": "chezhitong-auto",
+      "failureMs": 8760,
+      "skipped": 0,
+      "stopped": false
+    },
+    {
       "sourceId": "pcauto-news",
-      "failureMs": 32175,
+      "failureMs": 24748,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sohu-auto",
-      "failureMs": 91034,
-      "skipped": 737,
+      "failureMs": 103708,
+      "skipped": 734,
       "stopped": true
     },
     {
-      "sourceId": "chezhitong-auto",
-      "failureMs": 21525,
-      "skipped": 0,
-      "stopped": false
-    },
-    {
       "sourceId": "news18a-auto",
-      "failureMs": 213936,
-      "skipped": 2760,
+      "failureMs": 100397,
+      "skipped": 2740,
       "stopped": true
     },
     {
       "sourceId": "ithome-auto",
-      "failureMs": 820,
+      "failureMs": 823,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "ifeng-auto",
-      "failureMs": 4402,
+      "failureMs": 4540,
       "skipped": 0,
       "stopped": false
     }

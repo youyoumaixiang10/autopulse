@@ -6286,6 +6286,25 @@
     "observation": "谍照或申报不是正式上市，未公布的价格与日期保持待定。"
   },
   {
+    "id": "launch-ed9d0b3de39242bc",
+    "month": "2027-01",
+    "date": "2027-01-08",
+    "dateText": "1月8日",
+    "brand": "极氪",
+    "model": "R21",
+    "kind": "年款上市",
+    "powertrain": "动力形式待公布",
+    "priceText": "以品牌公告为准",
+    "status": "launched",
+    "statusLabel": "已上市",
+    "sourceName": "凤凰网汽车",
+    "sourceUrl": "https://auto.ifeng.com/c/8z24GoyFWPa",
+    "evidenceLabel": "媒体报道",
+    "publishedAt": "2026-12-21",
+    "detail": "极氪宣布旗下2027款极氪001车型将于12月24日开启预售，展车同步到店。2027年1月8日正式上市并即刻交付，系列车型全系标配900V兆瓦智充。根据工信部第413批《道路机动车辆生产企业及产品公告》信息，新车采用贯穿式尾灯组，尾部中央带有“ZEEKR”标识，右侧标注“001”型号。车身尺寸方面，新车长宽高分别为4977mm/5029mm×1999mm×1545mm/1533mm，轴距为3005mm。其中选装空气悬架时车高为1533mm，对应轮胎规格为255/45R21；普通版本车高为1545mm，轮胎规格可选255/55R19。整车整备质量为2350kg/2420kg，总质量为2810kg/2880kg，额定载客5人。 “特别声明：以上作品内容(包括在内的视频、图片或音频)为凤凰网旗下自媒体平台“大风号”用户上传并发布，本平台仅提供信息存储空间服务。 Notice: The content above (including ",
+    "observation": "由日报新车事件自动写入；价格与上市日只取原文可追溯表述。"
+  },
+  {
     "id": "launch-c7b494dc625cb355",
     "month": "2027-01",
     "dateText": "待定",
@@ -6533,12 +6552,12 @@
     "observation": "谍照或申报不是正式上市，未公布的价格与日期保持待定。"
   },
   {
-    "id": "launch-2ce034f5654726ba",
+    "id": "launch-98cc619bd5ac92de",
     "month": "2027-04",
     "dateText": "待定",
     "windowText": "4月上旬（具体日期待官宣）",
     "brand": "蔚来",
-    "model": "ET5T",
+    "model": "蔚来ET5T",
     "kind": "官宣",
     "powertrain": "纯电 SUV",
     "priceText": "价格待公布",
