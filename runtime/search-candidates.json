@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T00:14:36.886Z",
+  "collectedAt": "2026-12-22T06:47:21.450Z",
   "targetDates": [
     "2026-12-21",
     "2026-12-22"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-18 2026-12-19",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-18 2026-12-19",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-18 2026-12-19",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
       "verificationStatus": "media-discovery"
     },
     {
@@ -93841,6 +93841,577 @@
       "discoveryPublishedAt": "2026-12-21",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+      "url": "https://auto.sina.com.cn/news/2026-12-22/detail-inkeypit7220135.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "美众议院以331票对0票通过芯片出口管制法案，法案送交特朗普",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481825C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "欧盟混动进口限制生效前，中国汽车品牌11月欧洲销量同比翻倍",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481823C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "Stellantis退出2027年CES，CEO推进成本削减",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481822C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "欧盟就电动汽车补贴法案零部件产地条款谈判陷入僵局",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481820C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "“中国答案”，走不通全球智驾？",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481817C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小鹏Robotaxi面向公众开放 广州开展L4级示范运营",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481811C111.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "昆仑行机器人利用Skydive完成机器狗导航实验并确立模型分工路径",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481640C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "埃安AION i60登陆香港，纯电版意向价25.99万港元起",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481810C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "国地中心发布EgoLoong一站式解决方案并完成真机验证",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481797C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "赛豆科技AIVA ME7开启预订，预售价25万至35万元",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481809C107.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "OpenAI深夜放大招：新模型可以让机器人自己开锁、取花瓶",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481806C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "2026年1-10月ADAS供应商装机量排行榜：本土供应商主导空气悬架市场丨盖世汽车研究院",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481805C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "极氪官宣:新车1月8日上市 标配900V兆瓦智充",
+      "url": "https://www.sohu.com/a/1117932668_190872",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "尊界召回之后 中国高端车的\"滤镜\"碎了?",
+      "url": "https://www.sohu.com/a/1117885595_121339238",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "告别商圈流量叙事:商超店收缩 汽车渠道从流量走向成交",
+      "url": "https://www.sohu.com/a/1118056984_389163",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "郭晶晶对话沃尔沃，看见被忽略的“她安全”",
+      "url": "https://www.163.com/auto/article/LEM5H05A000884ML.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "9系通胀 谁在给旗舰重新定价",
+      "url": "https://www.163.com/auto/article/LEOPC1970008856S.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "从“智能网联”到“具身智能”：AIVA ME7如何重新定义AI汽车？",
+      "url": "https://auto.ifeng.com/c/8z3pY6TNS2O",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "阿斯顿·马丁AMR Dreadnought将领衔三车阵容出征达喀尔拉力赛",
+      "url": "https://auto.ifeng.com/c/8z3p1U7eq6f",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "华境独立进程已明晰，换电新车与新车标明年一起亮相",
+      "url": "https://auto.ifeng.com/c/8z3xMvn4igh",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "特斯拉私人版 Cybercab 首批买家获付款通知",
+      "url": "https://auto.ifeng.com/c/8z3wZSxBQsN",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "11 月全球纯电占比 25.6% 中国首超 50%",
+      "url": "https://auto.ifeng.com/c/8z3wZSxBQsO",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】特斯拉私人版Cybercab首批买家收到付款通知，预计24至48小时内提车",
+      "url": "https://auto.ifeng.com/c/8z3vrqVetKn",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】绿地集团董事长张玉良出席“上海·格鲁吉亚日”活动 与格副总理交流新能源汽车出口等合作",
+      "url": "https://auto.ifeng.com/c/8z3sJs1sJSa",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】蔚来正与光谷洽谈新能源零部件制造基地项目",
+      "url": "https://auto.ifeng.com/c/8z3sGIEcyAY",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "极氪在韩国公布2027年新车计划 三款新车将陆续登场",
+      "url": "https://auto.news18a.com/news/storys_326204.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国汽车评测频道Savagegeese将第七代宝马M5列为2026年度最糟糕汽车",
+      "url": "https://www.news18a.com/news/storys_326202.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉私人版Cybercab首批买家收到付款通知，预计24至48小时内提车",
+      "url": "https://www.news18a.com/news/storys_326194.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "绿地集团董事长张玉良出席“上海·格鲁吉亚日”活动 与格副总理交流新能源汽车出口等合作",
+      "url": "https://www.news18a.com/news/storys_326191.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来正与光谷洽谈新能源零部件制造基地项目",
+      "url": "https://www.news18a.com/news/storys_326189.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "澳大利亚部分特斯拉车主对超充站向其他品牌开放表达不满",
+      "url": "https://auto.news18a.com/news/storys_326185.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国公共充电网络可靠性调查结果公布：Ionna位列第一，特斯拉排名第二",
+      "url": "https://www.news18a.com/news/storys_326182.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "国家能源局发布2026年11月全国电动汽车充电设施数据",
+      "url": "https://www.news18a.com/news/storys_326177.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田一项利用车内音乐节拍引导驾驶员变道的专利申请在美国公开",
+      "url": "https://www.news18a.com/news/storys_326173.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "固特异宣布与蔚来达成合作 SightLine技术应用于全新ET5T车型",
+      "url": "https://www.news18a.com/news/storys_326172.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉因2025年Model 3撞半挂卡车致死事故面临诉讼",
+      "url": "https://auto.news18a.com/news/storys_326168.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏Robotaxi正式面向公众开放，广州市人民政府副秘书长陈键华成为首个订单乘客",
+      "url": "https://www.news18a.com/news/storys_326163.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏L4级Robotaxi正式面向公众开放，首单在广州完成",
+      "url": "https://www.news18a.com/news/storys_326161.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2026年11月全球纯电动汽车销量占比达25.6%，中国市场首次超过50%",
+      "url": "https://www.news18a.com/news/storys_326154.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "Stellantis确认退出CES 2027",
+      "url": "https://www.news18a.com/news/storys_326143.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米澎程首次入驻哈尔滨冰雪大世界 展区用冰超2800立方米",
+      "url": "https://auto.news18a.com/news/storys_326142.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "本田、丰田和马自达近期召回近130万辆搭载高田气囊气体发生器的老款汽车",
+      "url": "https://www.news18a.com/news/storys_326130.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中国汽研获批首批汽车领域国家标准实施监测点",
+      "url": "https://www.news18a.com/news/storys_326140.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "福田汽车与渤海汽车在山东成立合资公司，注册资本6000万元",
+      "url": "https://www.news18a.com/news/storys_326139.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "零跑汽车旗下公司在重庆成立凌朔汽车销售服务有限公司",
+      "url": "https://www.news18a.com/news/storys_326137.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "假如没有懂车帝",
+      "url": "https://auto.news18a.com/news/storys_326200.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "起售价有望下探：广汽埃安 N60 510 Pro 车型 12 月 25 日上市，纯电续航 510km",
+      "url": "https://www.ithome.com/1/045/637.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
+      "url": "https://www.ithome.com/1/045/558.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "九年三度追投，蔚来与光谷洽谈新能源零部件制造基地项目",
+      "url": "https://www.ithome.com/1/045/556.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "黄仁勋致英伟达全员年终信：我们共同成就了一番非凡的事业（附全文）",
+      "url": "https://www.ithome.com/1/045/538.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个",
+      "url": "https://www.ithome.com/1/045/537.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+      "url": "https://www.ithome.com/1/045/514.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏 L4 级无人驾驶出租车面向公众开放，将在广州天河、黄埔部分区域开门迎客",
+      "url": "https://www.ithome.com/1/045/474.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "11 月全球纯电动汽车销量占比首次突破 25%，中国市场首次过半",
+      "url": "https://www.ithome.com/1/045/471.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -93848,9 +94419,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 6,
+      "candidateCount": 7,
       "status": "ok",
-      "publicLabel": "列表已读 6 条待核验线索"
+      "publicLabel": "列表已读 7 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -93864,9 +94435,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -93880,17 +94451,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 6,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 6 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 21,
+      "candidateCount": 28,
       "status": "ok",
-      "publicLabel": "列表已读 21 条待核验线索"
+      "publicLabel": "列表已读 28 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -93936,17 +94507,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 12,
+      "candidateCount": 13,
       "status": "ok",
-      "publicLabel": "列表已读 12 条待核验线索"
+      "publicLabel": "列表已读 13 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 19,
+      "candidateCount": 21,
       "status": "ok",
-      "publicLabel": "列表已读 19 条待核验线索"
+      "publicLabel": "列表已读 21 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",

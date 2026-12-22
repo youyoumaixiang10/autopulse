@@ -1,80 +1,80 @@
 {
-  "completedAt": "2026-12-22T00:22:37.179Z",
-  "durationMs": 479038,
-  "fetched": 666,
-  "skipped": 3672,
-  "cached": 5628,
+  "completedAt": "2026-12-22T06:56:08.573Z",
+  "durationMs": 525680,
+  "fetched": 665,
+  "skipped": 3710,
+  "cached": 5649,
   "failures": [],
   "sourceBudgets": [
     {
       "sourceId": "miit",
-      "failureMs": 7970,
+      "failureMs": 13576,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "dongchedi-news",
-      "failureMs": 154633,
+      "failureMs": 156730,
       "skipped": 193,
       "stopped": true
     },
     {
       "sourceId": "autohome-news",
-      "failureMs": 4397,
+      "failureMs": 4698,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "gasgoo-auto",
-      "failureMs": 83402,
+      "failureMs": 83480,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "yiche-news",
-      "failureMs": 49708,
+      "failureMs": 35815,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sina-auto",
-      "failureMs": 96871,
-      "skipped": 5,
+      "failureMs": 99510,
+      "skipped": 7,
       "stopped": true
     },
     {
       "sourceId": "chezhitong-auto",
-      "failureMs": 8760,
+      "failureMs": 8248,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "pcauto-news",
-      "failureMs": 24748,
+      "failureMs": 34546,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "sohu-auto",
-      "failureMs": 103708,
-      "skipped": 734,
+      "failureMs": 91304,
+      "skipped": 744,
       "stopped": true
     },
     {
       "sourceId": "news18a-auto",
-      "failureMs": 100397,
-      "skipped": 2740,
+      "failureMs": 99825,
+      "skipped": 2766,
       "stopped": true
     },
     {
       "sourceId": "ithome-auto",
-      "failureMs": 823,
+      "failureMs": 902,
       "skipped": 0,
       "stopped": false
     },
     {
       "sourceId": "ifeng-auto",
-      "failureMs": 4540,
+      "failureMs": 4973,
       "skipped": 0,
       "stopped": false
     }

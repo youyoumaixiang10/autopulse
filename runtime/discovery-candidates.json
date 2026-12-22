@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T00:14:27.953Z",
+  "collectedAt": "2026-12-22T06:47:13.629Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11235,6 +11235,42 @@
         "比亚迪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "12月24日预售/2027年1月8日上市交付 新款极氪001实车谍照曝光",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319153.html",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "纽北最速量产电车 1.96秒破百 腾势Z将于12月29日上市 预售68万起",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319150.html",
+      "candidateBrands": [
+        "腾势"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "小鹏Robotaxi正式面向公众开放 定制车型YOYO-01计划于2027发布",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319148.html",
+      "candidateBrands": [
+        "小鹏"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11242,7 +11278,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 26
+      "count": 24
     },
     {
       "sourceId": "autohome-industry",
@@ -11253,9 +11289,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-22T00:14:16.486Z",
+      "collectedAt": "2026-12-22T06:47:01.962Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 8,
+      "candidateCount": 7,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
