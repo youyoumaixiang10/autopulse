@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T06:47:13.629Z",
+  "collectedAt": "2026-12-22T07:39:24.119Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11289,7 +11289,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-22T06:47:01.962Z",
+      "collectedAt": "2026-12-22T07:39:12.311Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 7,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"

@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-22T06:56:41.365Z",
+  "completedAt": "2026-12-22T07:42:21.459Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -349,7 +349,7 @@
       "name": "易车",
       "brands": [],
       "status": "partial",
-      "label": "公开检索发现 1 条待核验线索"
+      "label": "公开检索发现 2 条待核验线索"
     },
     {
       "id": "cailianpress-auto",
@@ -370,7 +370,7 @@
       "name": "盖世汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 28 条待核验线索"
+      "label": "列表已读 29 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -425,8 +425,8 @@
       "id": "news18a-auto",
       "name": "网通社",
       "brands": [],
-      "status": "ok",
-      "label": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "label": "直连列表暂不可读，将回退公开检索"
     }
   ]
 }

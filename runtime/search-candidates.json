@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T06:47:21.450Z",
+  "collectedAt": "2026-12-22T07:39:37.802Z",
   "targetDates": [
     "2026-12-21",
     "2026-12-22"
@@ -2638,7 +2638,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/?lang=zh",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-18 2026-12-19",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
       "verificationStatus": "media-discovery"
     },
     {
@@ -94412,6 +94412,132 @@
       "discoveryPublishedAt": "2026-12-22",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "全球首次演示 日本NICT实现千兆比特级光无线通信",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481831C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "大众集团新的一年，或以员工罢工开始",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481818C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "LG电子与T-Mobile验证软件定义智能车载远程信息处理系统",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481830C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "采埃孚为智能底盘推出路噪控制功能 让路面噪音“静音”",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481829C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "共议整车智能下一程，探索物理AI新领域 ，第二届地平线技术生态大会成功举办",
+      "url": "https://auto.ifeng.com/c/8z3zo7n4EKX",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "url": "https://auto.ifeng.com/c/8z3zSx9dbBN",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "10.99万起！一汽-大众ID. AURA L5上市",
+      "url": "https://auto.ifeng.com/c/8z3zq2AMfh1",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】广汽埃安N60 510 Pro车型将于12月25日上市",
+      "url": "https://auto.ifeng.com/c/8z40uHx0iRD",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】极氪在韩国公布2027年新车计划 三款新车将陆续登场",
+      "url": "https://auto.ifeng.com/c/8z40Ila31FZ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】美国汽车评测频道Savagegeese将第七代宝马M5列为2026年度最糟糕汽车",
+      "url": "https://auto.ifeng.com/c/8z40Ila31FY",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪考虑 2030 年进军 F1 赛事，曝红牛二队 Racing Bulls 成候选收购对象",
+      "url": "https://www.ithome.com/1/045/677.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "阿斯顿 · 马丁达喀尔战车公布：“无畏舰”造型， 3.0 升双涡轮 V6 心脏加持",
+      "url": "https://www.ithome.com/1/045/672.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -94435,9 +94561,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 2,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "公开检索发现 2 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -94459,9 +94585,9 @@
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 28,
+      "candidateCount": 29,
       "status": "ok",
-      "publicLabel": "列表已读 28 条待核验线索"
+      "publicLabel": "列表已读 29 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -94522,10 +94648,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
