@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T07:39:37.802Z",
+  "collectedAt": "2026-12-22T09:05:03.492Z",
   "targetDates": [
     "2026-12-21",
     "2026-12-22"
@@ -94538,6 +94538,193 @@
       "discoveryPublishedAt": "2026-12-22",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481833C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "锂电池包电子管理系统BMS硬件设计及软件仿真",
+      "url": "https://auto.gasgoo.com/news/202612/22I70481832C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】华境汽车宣布获得隶属于上汽通用五菱的造车资质，品牌独立筹备进入收尾阶段",
+      "url": "https://auto.ifeng.com/c/8z490Z5hVnw",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "别等了！新世代BMW iX3 30L已开启交付，春节前提车回家 | 汽势封面",
+      "url": "https://auto.ifeng.com/c/8z490Z5hVi0",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】智己LS6全球第15万台车下线",
+      "url": "https://auto.ifeng.com/c/8z455jr6khE",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】美国电动汽车初创企业Slate首款纯电动皮卡下线",
+      "url": "https://auto.ifeng.com/c/8z455jr6khF",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】一汽-大众在长春基地启动CSP全新高端新能源项目",
+      "url": "https://auto.ifeng.com/c/8z45Msdq8MC",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "华境汽车宣布获得隶属于上汽通用五菱的造车资质，品牌独立筹备进入收尾阶段",
+      "url": "https://auto.news18a.com/news/storys_326220.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "智己LS6全球第15万台车下线",
+      "url": "https://www.news18a.com/news/storys_326215.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国电动汽车初创企业Slate首款纯电动皮卡下线",
+      "url": "https://www.news18a.com/news/storys_326210.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "一汽-大众在长春基地启动CSP全新高端新能源项目",
+      "url": "https://www.news18a.com/news/storys_326213.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "广汽埃安N60 510 Pro车型将于12月25日上市",
+      "url": "https://www.news18a.com/news/storys_326206.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "限制中国混动车进口，反倒为中国车企打开了欧洲工厂大门？",
+      "url": "https://auto.news18a.com/news/storys_326211.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "飞傲推出翡声巨人 GIGAS2 便携耳机功率放大器：采用 21700 规格可更换电池设计、双 3.5mm 输入接口，399 元",
+      "url": "https://www.ithome.com/1/045/781.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "技术深度绑定华为：华境汽车品牌明年正式独立，已获隶属于上汽通用五菱造车资质",
+      "url": "https://www.ithome.com/1/045/775.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "乘联分会崔东树：中国汽车全球销量剑指 5000 万辆，海外市场将贡献超 2000 万辆增量",
+      "url": "https://www.ithome.com/1/045/752.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "智己 LS6 大五座 SUV 全球第 15 万台车正式下线，现款 19.79 万元起",
+      "url": "https://www.ithome.com/1/045/717.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "一台不到 2.5 万美元，美国造车新势力 Slate“性价比皮卡”下线",
+      "url": "https://www.ithome.com/1/045/692.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-22",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -94561,9 +94748,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 2,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 2 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -94577,17 +94764,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 29,
+      "candidateCount": 30,
       "status": "ok",
-      "publicLabel": "列表已读 29 条待核验线索"
+      "publicLabel": "列表已读 30 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -94648,11 +94835,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

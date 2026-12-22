@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T07:39:24.119Z",
+  "collectedAt": "2026-12-22T09:04:54.457Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11271,6 +11271,28 @@
         "小鹏"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "深化技术研发等 蔚来与光谷洽谈新能源零部件制造基地项目",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319159.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全球最大规模汽车召回未完 高田气囊隐患再现 3000万汽车或将召回",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319157.html",
+      "candidateBrands": [],
+      "industry": true
     }
   ],
   "sourceResults": [
@@ -11289,9 +11311,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-22T07:39:12.311Z",
+      "collectedAt": "2026-12-22T09:04:42.891Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 7,
+      "candidateCount": 9,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
