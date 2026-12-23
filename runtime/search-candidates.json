@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T07:24:06.939Z",
+  "collectedAt": "2026-12-23T08:53:30.762Z",
   "targetDates": [
     "2026-12-22",
     "2026-12-23"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-22 2026-12-23",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-22 2026-12-23",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-22 2026-12-23",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2638,7 +2638,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/?lang=zh",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-21 2026-12-22",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-22 2026-12-23",
       "verificationStatus": "media-discovery"
     },
     {
@@ -95972,7 +95972,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "上汽大众傅强：站在科技与品质的交汇口",
+      "title": "【2026地平线技术生态大会】上汽大众傅强：站在科技与品质的交汇口",
       "url": "https://auto.gasgoo.com/news/202612/23I70481992C103.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -95983,7 +95983,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "奇瑞汽车胡伟龙：技术向新，聚力致远",
+      "title": "【2026地平线技术生态大会】奇瑞汽车胡伟龙：技术向新，聚力致远",
       "url": "https://auto.gasgoo.com/news/202612/23I70481991C103.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -95994,7 +95994,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分⼯",
+      "title": "【2026地平线技术生态大会】长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分⼯",
       "url": "https://auto.gasgoo.com/news/202612/23I70481990C103.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -96016,7 +96016,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "比亚迪杨冬生：汽车是物理AI或具身智能最好的落地载体",
+      "title": "【2026地平线技术生态大会】比亚迪杨冬生：汽车是物理AI或具身智能最好的落地载体",
       "url": "https://auto.gasgoo.com/news/202612/23I70481988C103.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -96038,7 +96038,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "余凯：地平线生态已经成为中国智驾最大生态",
+      "title": "【2026地平线技术生态大会】余凯：地平线生态已经成为中国智驾最大生态",
       "url": "https://auto.gasgoo.com/news/202612/23I70481980C103.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -96227,6 +96227,286 @@
       "discoveryPublishedAt": "2026-12-23",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】陈黎明：半导体最贵的不是算力，是确定性",
+      "url": "https://auto.gasgoo.com/news/202612/23I70482008C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "乘联分会：12月1-20日乘用车零售103.5万辆，同比下降15%",
+      "url": "https://auto.gasgoo.com/news/202612/23I70482007C110.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】圆桌论坛：链接全球生态，激活智能驾驶出海新动能",
+      "url": "https://auto.gasgoo.com/news/202612/23I70482005C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】圆桌讨论：从“尝鲜”到“常用”智驾普惠破局之道（2）",
+      "url": "https://auto.gasgoo.com/news/202612/23I70482004C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】圆桌讨论：从“尝鲜”到“常用”，智驾普惠破局之道（1）",
+      "url": "https://auto.gasgoo.com/news/202612/23I70482003C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小马智行获德国全境L4测试许可，计划2027年在柏林推出Robotaxi服务",
+      "url": "https://auto.gasgoo.com/news/202612/23I70482001C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】智驾新程厉飚：以通用智能移动底座，连接全球每一程美好出行",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481999C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】博世陈大宇：全球视眼，将中国智驾带向更广阔的市场",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481998C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "一汽铸锻镁合金混动电驱壳行业首发，6款产品获定点",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481996C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【2026地平线技术生态大会】地平线联合创始人、酷睿程CTO黄畅：交付创造客户价值和用户价值",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481994C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "卢放调研神龙汽车，要求聚焦新能源产品投放与全球市场拓展",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481993C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "神龙武汉工厂P4J新能源产线开工，首阶段改造计划2027年2月完成",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481966C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "破纪录了！岚图泰山X8登顶45度100%坡度雪坡，创城市SUV先河",
+      "url": "https://auto.ifeng.com/c/8z5k4aLa6I3",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "小拇指22周年庆典在扬州扬帆启航",
+      "url": "https://auto.ifeng.com/c/8z5l1ndQ3kn",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "岚图泰山X8在45度100%坡度雪坡用登顶重排座次",
+      "url": "https://auto.ifeng.com/c/8z5mdmTHOOt",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】本田宣布终止与通用汽车所有合作项目",
+      "url": "https://auto.ifeng.com/c/8z5kp3c4HVn",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】小米汽车发布冬季大挑战答疑 公布漠河至根河极寒测试数据",
+      "url": "https://auto.ifeng.com/c/8z5jkMzlFH7",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】岚图泰山X8在长白山登顶45度雪坡并获中汽中心认证",
+      "url": "https://auto.ifeng.com/c/8z5jkMzlFH8",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "保时捷回应“20 多万能开上二手 718”传闻：极端个别案例",
+      "url": "https://www.ithome.com/1/046/367.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟",
+      "url": "https://www.ithome.com/1/046/361.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过",
+      "url": "https://www.ithome.com/1/046/357.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "合作近 30 年，本田宣布将终止与通用汽车现有的全部合作项目",
+      "url": "https://www.ithome.com/1/046/352.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "理想高管谈追觅：现金流一断，什么故事都编不下去了，苟住才有机会",
+      "url": "https://www.ithome.com/1/046/348.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米汽车谈漠河-35℃ 冬测：-15℃ 是多数人开车低温极限，极寒测试是必要的边界验证",
+      "url": "https://www.ithome.com/1/046/346.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "全球限量「蝙蝠战车」正式亮相：极氪 001 蝙蝠侠套装外观公布，全系可选",
+      "url": "https://www.ithome.com/1/046/300.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "铁路 12306 已上线高铁巴士服务：覆盖全国 129 座高铁站，支持多点停靠与反向接驳",
+      "url": "https://www.ithome.com/1/046/278.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -96250,9 +96530,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 2,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 2 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -96266,9 +96546,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 12,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 12 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -96337,10 +96617,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

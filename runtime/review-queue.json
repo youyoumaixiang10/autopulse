@@ -5014,7 +5014,6 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51865327.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -6934,7 +6933,6 @@
     "url": "https://www.pcauto.com.cn/nation/5188/51880916.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10682,7 +10680,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51899666.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12763,7 +12760,6 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51951584.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13100,7 +13096,6 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51960693.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14356,6 +14351,46 @@
     ]
   },
   {
+    "title": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/046/357.htm",
+    "reasons": [
+      "正文获取失败",
+      "尚未具备完整的日期与原文",
+      "信息来源待核验"
+    ]
+  },
+  {
+    "title": "合作近 30 年，本田宣布将终止与通用汽车现有的全部合作项目",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/046/352.htm",
+    "reasons": [
+      "正文获取失败",
+      "尚未具备完整的日期与原文",
+      "信息来源待核验"
+    ]
+  },
+  {
+    "title": "小米汽车谈漠河-35℃ 冬测：-15℃ 是多数人开车低温极限，极寒测试是必要的边界验证",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/046/346.htm",
+    "reasons": [
+      "正文获取失败",
+      "尚未具备完整的日期与原文",
+      "信息来源待核验"
+    ]
+  },
+  {
+    "title": "全球限量「蝙蝠战车」正式亮相：极氪 001 蝙蝠侠套装外观公布，全系可选",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/046/300.htm",
+    "reasons": [
+      "正文获取失败",
+      "尚未具备完整的日期与原文",
+      "信息来源待核验"
+    ]
+  },
+  {
     "title": "四季度上市/第六代DM-i混动技术 方程豹钛9内饰谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202609/1317075.html",
@@ -15095,6 +15130,14 @@
     "title": "FIA主席放话“需要一支中国车队” 比亚迪距离F1还有多远",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202612/1319162.html",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "一汽铸锻镁合金混动电驱壳行业首发，6款产品获定点",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/23I70481996C103.shtml",
     "reasons": [
       "标题与正文不是同一事件"
     ]
