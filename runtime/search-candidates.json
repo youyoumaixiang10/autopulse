@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T00:13:58.349Z",
+  "collectedAt": "2026-12-23T06:05:58.558Z",
   "targetDates": [
     "2026-12-22",
     "2026-12-23"
@@ -89790,7 +89790,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "3把万元芯片全系标配，智己LS9 2.0的账是怎么算平的130.52w",
+      "title": "1把万元芯片全系标配，智己LS9 2.0的账是怎么算平的134.32w",
       "url": "https://auto.news18a.com/news/storys_325258.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91510,7 +91510,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "105米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰105.04w",
+      "title": "75米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰115.79w",
       "url": "https://auto.news18a.com/news/storys_325444.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91789,7 +91789,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "C Talk | 安道拓全球执行副总裁兼亚太区总裁黄坚：坚持技术创新，要比市场快半个身段",
+      "title": "安道拓黄坚:坚持创新,比市场快半个身段",
       "url": "https://auto.gasgoo.com/news/202612/21I70481315C1207.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-21",
@@ -94543,7 +94543,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "欧盟与英国正式达成协议，电动车10%关税暂缓至2029年",
+      "title": "欧英达成协议，电动车关税暂缓至2029年",
       "url": "https://auto.gasgoo.com/news/202612/22I70481833C501.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-22",
@@ -94741,7 +94741,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "【国际快讯】中国汽车11月在欧洲销量同比翻倍；欧洲车市连续11个月增长；Stellantis进一步扩大法国停产",
+      "title": "【国际】中国汽车11月在欧销量同比翻倍",
       "url": "https://auto.gasgoo.com/news/202612/23I70481900C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -95369,6 +95369,593 @@
       "discoveryPublishedAt": "2026-12-22",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小鹏XOS 6.4.0面向图灵车型推送，VLA2.0与自适应减速上车",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481965C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "福田汽车发布全场景NOA及新一代三电等核心成果",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481663C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "广汽集团分享体系化出海实践，前11月出口24.7万辆",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481911C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "灵动佳芯：吴牟雄出任首席技术官",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481957C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "赛力斯申请注册“问界E9/E8/E7”商标",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481947C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "英飞凌推出新一代中压氮化镓产品组合",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481943C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "问界成为北京首批智能网联汽车保险试点车企",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481942C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "亿咖通科技装机量突破1300万辆，Flyme Auto超400万辆",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481941C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "神龙公司P4J产线改造在武汉工厂开工",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481912C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "智己LS6第15万台整车正式下线",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481921C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "极佳视界发布GigaBrain-R0框架，精细任务成功率接近100%",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481923C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "一汽-大众国家领航工厂启航暨高端新能源项目在长春启动",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481940C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "11月底全国电动汽车充电设施（枪）达2606.6万个",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481939C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来与宁德时代深化战略合作",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481938C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来与武汉光谷洽谈新能源零部件制造基地项目",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481937C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "长安汽车成立新公司",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481936C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "首批车辆抵达，吉利加拿大市场再提速",
+      "url": "https://auto.gasgoo.com/news/202612/23I70481935C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "新极氪001实车曝光:12月24日开启预售 明年1月8日上市交付",
+      "url": "https://www.sohu.com/a/1118536789_121092262",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "马斯克晒成绩:特斯拉年产200万辆车 SpaceX包揽约90%入轨载荷",
+      "url": "https://www.sohu.com/a/1118532480_258768",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "蔚来宁德时代深化合作",
+      "url": "https://auto.ifeng.com/c/8z5apngcd7Y",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】加州提议对Waymo罚款250万美元，涉嫌违规搭载未成年人",
+      "url": "https://auto.ifeng.com/c/8z5W97L1Frm",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】奇瑞iCAR03T在积雪山路发生碰撞后车身后部出现大面积分离",
+      "url": "https://auto.ifeng.com/c/8z5WWKfDsM1",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "黑河不黑 极寒不急，一汽-大众极限智电科目考“稳”操胜券｜汽势",
+      "url": "https://auto.ifeng.com/c/8z5TzNCI0U6",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】丰田召开技术沟通会 确认全固态电池量产目标锁定2027年至2028年",
+      "url": "https://auto.ifeng.com/c/8z5Tk6vtWGI",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "加州提议对Waymo罚款250万美元，涉嫌违规搭载未成年人",
+      "url": "https://auto.news18a.com/news/storys_326514.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田召开技术沟通会 确认全固态电池量产目标锁定2027年至2028年",
+      "url": "https://www.news18a.com/news/storys_326510.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "恒工精密等共同持股的恒环智驱科技制造（苏州）有限公司成立",
+      "url": "https://www.news18a.com/news/storys_326507.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "极氪宣布2027款极氪001将提供《蝙蝠侠》联名车型",
+      "url": "https://www.news18a.com/news/storys_326504.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马i4于12月初在慕尼黑工厂停产，燃油版4系GranCoupe将于2027年2月结束生产",
+      "url": "https://www.news18a.com/news/storys_326502.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雷诺CEO公开催促法国电池企业Verkor交付，该工厂量产计划推迟至2027年",
+      "url": "https://auto.news18a.com/news/storys_326487.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "神龙公司P4J产线改造在武汉工厂开工 计划2027至2029年推出7款新车",
+      "url": "https://www.news18a.com/news/storys_326488.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来、小鹏、理想、小米2027年新车规划公布",
+      "url": "https://www.news18a.com/news/storys_326485.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田确认全固态电池进入生产准备阶段 计划2027至2028年首次商业化装车",
+      "url": "https://www.news18a.com/news/storys_326482.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "亿咖通科技技术方案全球累计装机量突破1300万辆，Flyme Auto累计装机量突破400万辆",
+      "url": "https://www.news18a.com/news/storys_326483.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "豪森智能与JSW Motors签约提供3条锂电池CTP智能线",
+      "url": "https://auto.news18a.com/news/storys_326479.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "Stellantis扩大法国及北美工厂减产规模，并以2.28亿美元出售铜矿项目股权",
+      "url": "https://www.news18a.com/news/storys_326477.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "问界汽车宣布成为北京首批智能网联汽车保险试点车企",
+      "url": "https://www.news18a.com/news/storys_326476.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宝马纯电版M3在保罗·里卡德赛道与M4 GT4 EVO进行多项测试",
+      "url": "https://www.news18a.com/news/storys_326472.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏Robotaxi面向公众开放，美国约3000万辆汽车面临潜在召回风险，蔚来与光谷洽谈新能源零部件制造基地项目，欧盟与英国再推迟征收电动汽车关税",
+      "url": "https://www.news18a.com/news/storys_326465.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "欧盟委员会与英国政府达成协议暂缓征收电动汽车和电池进口关税至2028年底",
+      "url": "https://auto.news18a.com/news/storys_326469.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2026年11月欧盟、EFTA及英国新车注册量同比增长7.3%",
+      "url": "https://www.news18a.com/news/storys_326468.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "自动驾驶汽车产业发展联席会正式成立",
+      "url": "https://www.news18a.com/news/storys_326467.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "五菱星光560换标为雪佛兰科帕奇XL在中东亮相",
+      "url": "https://www.news18a.com/news/storys_326462.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉FSD辅助驾驶系统登陆瑞士，欧洲覆盖国家增至13个",
+      "url": "https://www.news18a.com/news/storys_326460.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "“幻影刹车”修不好就砍功能？挪威红旗车主要求退车",
+      "url": "https://auto.news18a.com/news/storys_326498.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "25万起的AIVA ME7，买一台越用越懂你的车",
+      "url": "https://auto.news18a.com/news/storys_326475.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Counterpoint：Q3 全球“晶圆代工 2.0”营收 1094 亿美元，台积电吃下大部分增长",
+      "url": "https://www.ithome.com/1/046/189.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "公安部网安局：针对赛力斯公司遭受网络谣言、网络暴力侵害案件，依法查处违法行为人 22 名",
+      "url": "https://www.ithome.com/1/046/190.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
+      "url": "https://www.ithome.com/1/046/179.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "明天预售、明年 1 月 8 日上市，2027 款极氪 001《蝙蝠侠》联名车型官宣",
+      "url": "https://www.ithome.com/1/046/100.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Model 3 撞半挂车致驾驶员死亡，特斯拉再因 Autopilot 致命车祸被起诉",
+      "url": "https://www.ithome.com/1/046/099.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "亿咖通宣布 Flyme Auto 3.0 计划 2027 年推出，以智能体架构为核心",
+      "url": "https://www.ithome.com/1/046/071.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Cox Automotive：预计今年美国纯电新车销量约 97.1 万辆，同比下滑 24%",
+      "url": "https://www.ithome.com/1/046/069.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及超 2.8 亿人次",
+      "url": "https://www.ithome.com/1/046/050.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Stellantis 扩大减产规模，并出售 2.28 亿美元铜矿项目股权回笼资金",
+      "url": "https://www.ithome.com/1/046/049.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "问界成为北京首批智能网联汽车保险试点车企：激光雷达、摄像头均在保障范围内",
+      "url": "https://www.ithome.com/1/046/045.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-23",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -95408,17 +95995,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 21,
+      "candidateCount": 25,
       "status": "ok",
-      "publicLabel": "列表已读 21 条待核验线索"
+      "publicLabel": "列表已读 25 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -95464,17 +96051,17 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 12,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 12 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 22,
+      "candidateCount": 19,
       "status": "ok",
-      "publicLabel": "列表已读 22 条待核验线索"
+      "publicLabel": "列表已读 19 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
