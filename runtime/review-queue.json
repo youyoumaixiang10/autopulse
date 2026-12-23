@@ -819,6 +819,7 @@
     "sourceName": "新浪汽车",
     "url": "https://k.sina.cn/article_7857201856_1d45362c001908n84a.html",
     "reasons": [
+      "缺少原文发布日期",
       "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
@@ -1009,6 +1010,7 @@
     "url": "https://news.yiche.com/hao/wenzhang/113062371/",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -1065,6 +1067,7 @@
     "sourceName": "新浪汽车",
     "url": "https://k.sina.cn/article_7857201856_1d45362c001908nawa.html",
     "reasons": [
+      "缺少原文发布日期",
       "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
@@ -6957,6 +6960,7 @@
     "url": "https://www.pcauto.com.cn/nation/5188/51880879.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13688,6 +13692,7 @@
     "url": "https://www.pcauto.com.cn/nation/5197/51970893.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14287,13 +14292,64 @@
     ]
   },
   {
-    "title": "【网通社快报】华境汽车宣布获得隶属于上汽通用五菱的造车资质，品牌独立筹备进入收尾阶段",
-    "sourceName": "凤凰网汽车",
-    "url": "https://auto.ifeng.com/c/8z490Z5hVnw",
+    "title": "LG Display推出全球首款人形机器人Real-Face显示屏 软件控制即可生成逼真表情",
+    "sourceName": "盖世汽车",
+    "url": "https://auto.gasgoo.com/news/202612/22I70481871C409.shtml",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "MG 07T续航曝光 最大配91度电池/CLTC续航825km",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51983372.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "第15万台整车下线！智己LS6配800V＋全线控底盘，19.79万起",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51983350.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "小鹏Robotaxi正式面向公众开放 价格介于专车与六座专车之间",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51983325.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "预售68万起 腾势Z将12月29日上市 搭载三电机四驱+超1600马力",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51983349.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "路虎揽胜运动二十周年版上市 售101.6万元/限量300台",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51983336.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/046/018.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
     ]
   },
   {
@@ -15028,6 +15084,14 @@
     "title": "GF坦克700外观细节官图曝光 年底正式发布",
     "sourceName": "网易汽车",
     "url": "https://www.163.com/auto/article/LEN7U9HS0008856R.html",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "FIA主席放话“需要一支中国车队” 比亚迪距离F1还有多远",
+    "sourceName": "汽车之家资讯",
+    "url": "https://www.autohome.com.cn/news/202612/1319162.html",
     "reasons": [
       "标题与正文不是同一事件"
     ]
