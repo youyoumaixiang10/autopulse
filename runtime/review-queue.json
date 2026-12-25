@@ -9792,6 +9792,7 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51892488.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -10450,7 +10451,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51897288.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11190,6 +11190,7 @@
     "url": "https://www.pcauto.com.cn/nation/5190/51909143.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11280,6 +11281,7 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51911621.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11916,6 +11918,7 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51923731.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12146,6 +12149,7 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51931667.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14415,6 +14419,40 @@
     ]
   },
   {
+    "title": "GF坦克700线上首发并开启盲订 3.0T插混+六座布局",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51987515.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "2027款极氪001开启预售 新增副驾零重力座椅/全系可选蝙蝠侠套装",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5198/51987460.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 1225：普华永道 CEO 与黄仁勋同台豪饮引担忧；京东注资后追觅再获 6000 万美元贷款；奇瑞辟谣 iCAR 车身撕裂照...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/047/253.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
+    ]
+  },
+  {
+    "title": "比亚迪何志奇谈“新国标明确汽车 9 大功能须保留实体键”：本质是回归安全优先，实体键靠肌肉记忆就能操作",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/047/192.htm",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
     "title": "四季度上市/第六代DM-i混动技术 方程豹钛9内饰谍照曝光",
     "sourceName": "汽车之家资讯",
     "url": "https://www.autohome.com.cn/news/202609/1317075.html",
@@ -15170,6 +15208,14 @@
     "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/046/597.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "【网通社快报】2028款纯电动宝马M3旅行车原型车路测图曝光",
+    "sourceName": "凤凰网汽车",
+    "url": "https://auto.ifeng.com/c/8z7GjLbjWwJ",
     "reasons": [
       "标题与正文不是同一事件"
     ]
