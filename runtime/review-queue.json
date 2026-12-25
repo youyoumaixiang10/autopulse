@@ -9792,7 +9792,6 @@
     "url": "https://www.pcauto.com.cn/nation/5189/51892488.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11190,7 +11189,6 @@
     "url": "https://www.pcauto.com.cn/nation/5190/51909143.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11281,7 +11279,6 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51911621.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11918,7 +11915,6 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51923731.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12149,7 +12145,6 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51931667.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -15216,6 +15211,14 @@
     "title": "【网通社快报】2028款纯电动宝马M3旅行车原型车路测图曝光",
     "sourceName": "凤凰网汽车",
     "url": "https://auto.ifeng.com/c/8z7GjLbjWwJ",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/047/323.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]

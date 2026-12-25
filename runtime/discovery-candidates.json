@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T00:16:02.519Z",
+  "collectedAt": "2026-12-25T06:07:00.659Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11535,6 +11535,31 @@
       "url": "https://www.autohome.com.cn/news/202612/1319192.html",
       "candidateBrands": [],
       "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "对标问界M9/理想L9 奔驰计划2030年推出大电池混动新车 赶趟么？",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319198.html",
+      "candidateBrands": [
+        "鸿蒙智行",
+        "理想"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "比亚迪智能化发布会将于12月27日举行 官方：超越期待",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319196.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11542,7 +11567,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 23
+      "count": 22
     },
     {
       "sourceId": "autohome-industry",
@@ -11553,9 +11578,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-25T00:15:51.184Z",
+      "collectedAt": "2026-12-25T06:06:49.329Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 8,
+      "candidateCount": 57,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
