@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T09:09:22.499Z",
+  "collectedAt": "2026-12-26T00:15:57.506Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11560,6 +11560,18 @@
         "比亚迪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "雷军：小米10年之内不会造摩托车，目前也没有造火箭的计划",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319211.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11567,7 +11579,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 21
+      "count": 22
     },
     {
       "sourceId": "autohome-industry",
@@ -11577,11 +11589,11 @@
     },
     {
       "sourceId": "dongchedi-news",
-      "status": "partial",
-      "collectedAt": "2026-12-25T09:09:11.088Z",
+      "status": "failed",
+      "collectedAt": "2026-12-26T00:15:21.150Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 55,
-      "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
+      "candidateCount": 0,
+      "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
     }
   ],
   "publicationRule": "原文、发布日期与作者校验后，可标注为媒体报道；缺少正文、日期或出处的线索留在待核实队列。"
