@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-26T07:24:52.818Z",
+  "collectedAt": "2026-12-26T08:46:52.489Z",
   "targetDates": [
     "2026-12-25",
     "2026-12-26"
@@ -100297,7 +100297,7 @@
       "sourceId": "ifeng-auto",
       "sourceName": "凤凰网汽车",
       "sourceType": "vertical-media",
-      "title": "吉利式安全是什么？从全品牌智能主动安全测试看懂吉利的“安全平权”",
+      "title": "让你爱上“一切尽在掌握”试驾新一代梅赛德斯-奔驰S级",
       "url": "https://auto.ifeng.com/c/8z9cHx6ZZXJ",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -100630,6 +100630,38 @@
       "discoveryPublishedAt": "2026-12-26",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】2026年11月中国汽车进口2.4万辆 同比下降44%",
+      "url": "https://auto.ifeng.com/c/8zAhfBNgBbL",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "url": "https://www.ithome.com/1/047/895.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万辆，同比下降 44%",
+      "url": "https://www.ithome.com/1/047/893.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -100669,9 +100701,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 7,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 7 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -100740,10 +100772,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"

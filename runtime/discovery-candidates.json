@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-26T07:24:44.056Z",
+  "collectedAt": "2026-12-26T08:46:39.523Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11589,6 +11589,18 @@
         "特斯拉"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "已覆盖全国294条高速公路 比亚迪第3000座闪充高速站落成",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319218.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11596,7 +11608,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 20
+      "count": 21
     },
     {
       "sourceId": "autohome-industry",
@@ -11607,9 +11619,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-26T07:24:32.353Z",
+      "collectedAt": "2026-12-26T08:46:27.691Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 56,
+      "candidateCount": 57,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
