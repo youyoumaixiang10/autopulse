@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-26T06:00:46.523Z",
+  "completedAt": "2026-12-26T07:33:25.754Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -327,8 +327,8 @@
       "id": "dongchedi-news",
       "name": "懂车帝资讯",
       "brands": [],
-      "status": "failed",
-      "label": "读取异常"
+      "status": "partial",
+      "label": "已读 56 条 · 读取范围有限"
     },
     {
       "id": "sina-auto",
@@ -349,7 +349,7 @@
       "name": "易车",
       "brands": [],
       "status": "partial",
-      "label": "公开检索发现 1 条待核验线索"
+      "label": "直连列表与公开检索均未匹配"
     },
     {
       "id": "cailianpress-auto",
@@ -363,7 +363,7 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 10 条待核验线索"
+      "label": "列表已读 8 条待核验线索"
     },
     {
       "id": "gasgoo-auto",

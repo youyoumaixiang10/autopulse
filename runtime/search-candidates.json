@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-26T05:58:06.056Z",
+  "collectedAt": "2026-12-26T07:24:52.818Z",
   "targetDates": [
     "2026-12-25",
     "2026-12-26"
@@ -89790,7 +89790,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "4把万元芯片全系标配，智己LS9 2.0的账是怎么算平的113.34w",
+      "title": "5把万元芯片全系标配，智己LS9 2.0的账是怎么算平的124.18w",
       "url": "https://auto.news18a.com/news/storys_325258.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91510,7 +91510,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "35米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰113.36w",
+      "title": "95米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰103.9w",
       "url": "https://auto.news18a.com/news/storys_325444.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -98171,7 +98171,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1外资努力“留下来”，自主努力“走出去”，谁对谁错？116.29w",
+      "title": "10外资努力“留下来”，自主努力“走出去”，谁对谁错？92.22w",
       "url": "https://auto.news18a.com/news/storys_326834.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -100528,6 +100528,108 @@
       "discoveryPublishedAt": "2026-12-26",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】工信部公示郑州日产Z9 PHEV插电混动轻型货车能源消耗信息",
+      "url": "https://auto.ifeng.com/c/8zAe7Poe2jh",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】比亚迪第3000座高速闪充站在吉林松原落成",
+      "url": "https://auto.ifeng.com/c/8zAZO1BSvQZ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部公示郑州日产Z9 PHEV插电混动轻型货车能源消耗信息",
+      "url": "https://auto.news18a.com/news/storys_327262.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪第3000座高速闪充站在吉林松原落成",
+      "url": "https://www.news18a.com/news/storys_327257.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田汽车、明治等三家日本机构与加纳达成投资承诺",
+      "url": "https://auto.news18a.com/news/storys_327240.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中国汽研黄延君辞任董事会秘书职务",
+      "url": "https://www.news18a.com/news/storys_327239.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来乐道L70新谍照曝光 车顶配备激光雷达",
+      "url": "https://auto.news18a.com/news/storys_327177.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "欧洲车企扩大采用中国零部件，进口电机数量增至24倍",
+      "url": "https://auto.news18a.com/news/storys_327163.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
+      "url": "https://www.ithome.com/1/047/884.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "覆盖全国 294 条高速公路，比亚迪第 3000 座闪充高速站落成",
+      "url": "https://www.ithome.com/1/047/875.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -100551,9 +100653,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -100567,9 +100669,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 10,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 10 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
