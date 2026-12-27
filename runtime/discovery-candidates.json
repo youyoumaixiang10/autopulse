@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T00:12:39.437Z",
+  "collectedAt": "2026-12-27T05:51:09.619Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11681,6 +11681,54 @@
         "极氪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "或为全新设计语言 乐道L70最新谍照 依旧主打大空间 价格值得期待",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319226.html",
+      "candidateBrands": [
+        "乐道"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "比亚迪2027年计划新增3000座闪充高速站 上半年实现县域闪充覆盖",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319225.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "城市领航纳入保障范围 享界S9/S9T入选北京智能网联汽车保险试点",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319224.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "再迎进化 新款小米SU7 Ultra将于2027年第二季度发布",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319223.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11688,7 +11736,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 20
+      "count": 23
     },
     {
       "sourceId": "autohome-industry",
@@ -11698,11 +11746,11 @@
     },
     {
       "sourceId": "dongchedi-news",
-      "status": "partial",
-      "collectedAt": "2026-12-27T00:12:27.516Z",
+      "status": "failed",
+      "collectedAt": "2026-12-27T05:50:57.871Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 63,
-      "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
+      "candidateCount": 0,
+      "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
     }
   ],
   "publicationRule": "原文、发布日期与作者校验后，可标注为媒体报道；缺少正文、日期或出处的线索留在待核实队列。"
