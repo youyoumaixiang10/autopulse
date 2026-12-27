@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-26T08:46:52.489Z",
+  "collectedAt": "2026-12-27T00:12:53.439Z",
   "targetDates": [
-    "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "candidates": [
     {
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-25 2026-12-26",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-26 2026-12-27",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-25 2026-12-26",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-26 2026-12-27",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-25 2026-12-26",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-26 2026-12-27",
       "verificationStatus": "media-discovery"
     },
     {
@@ -98849,7 +98849,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "大众首次出口在华开发的新能源车型",
+      "title": "大众首次出口在华开发的新能源车型，增程SUV率先进入越南",
       "url": "https://auto.gasgoo.com/news/202612/25I70482185C109.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-25",
@@ -99814,7 +99814,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "元戎不只押注智驾量产",
+      "title": "融资超30亿，接连合作北汽、VinFast，元戎不只押注智驾",
       "url": "https://auto.gasgoo.com/news/202612/25I70482220C601.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-25",
@@ -99825,7 +99825,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "进厂“上班”的机器人交了第一份考勤表",
+      "title": "进厂“上班”的机器人，交出了第一份考勤表",
       "url": "https://auto.gasgoo.com/news/202612/25I70482140C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-25",
@@ -100246,7 +100246,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "10万级唯一2.0T 5米大方盒子，来了",
+      "title": "10万级唯一2.0T 5米大方盒子，北汽星钽5X燃油版上市",
       "url": "https://auto.gasgoo.com/news/202612/26I70482241C501.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-26",
@@ -100662,6 +100662,270 @@
       "discoveryPublishedAt": "2026-12-26",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
+      "url": "https://auto.sina.com.cn/news/2026-12-26/detail-inkfnkxz5779645.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售26.99万起 腾势N8第10000台正式下线 纯电续航最高1003km",
+      "url": "https://www.pcauto.com.cn/nation/5198/51988008.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "全新一代问界M9、问界新M8在赛力斯超级工厂举行交付仪式",
+      "url": "https://www.pcauto.com.cn/nation/5198/51988006.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "切入日本K-Car市场！奇瑞等五方合资EMTA/首款车1月15日首发",
+      "url": "https://www.pcauto.com.cn/nation/5198/51987982.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "art125663-ch000039844",
+      "url": "https://www.pcauto.com.cn/nation/5198/51987901.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "从城市到山海之间 神行者8与华为如何重新定义智能出行",
+      "url": "https://www.163.com/auto/article/LF3J07Q40008856S.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "全新一代问界M9、问界新M8在赛力斯超级工厂举行交付仪式",
+      "url": "https://auto.ifeng.com/c/8zAwkvq6E38",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "纯电车销量，超过油车了！油车唯一的优势，在省钱面前一文不值？",
+      "url": "https://auto.ifeng.com/c/8zBpUy9qh3K",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】奇瑞全新艾瑞泽7公布部分规格，将于12月28日上市",
+      "url": "https://auto.ifeng.com/c/8zBD5mDsLOG",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "高效闪充护航出行，比亚迪第3000座闪充高速站落成",
+      "url": "https://auto.ifeng.com/c/8zB73qV9dlX",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "比亚迪第 3000 座闪充高速站落成",
+      "url": "https://auto.ifeng.com/c/8zB7LPcK9gh",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "新款小米SU7 Ultra将于明年二季度发布 造型设计更激进",
+      "url": "https://auto.ifeng.com/c/8zBGYUXQ2Zv",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "url": "https://www.ithome.com/1/048/001.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-27",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+      "url": "https://www.ithome.com/1/047/994.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-27",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市",
+      "url": "https://www.ithome.com/1/047/985.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
+      "url": "https://www.ithome.com/1/047/984.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
+      "url": "https://www.ithome.com/1/047/976.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克 X 发文回忆宾大中国室友任宇翔：同车赴斯坦福，退学创业前已想造火箭",
+      "url": "https://www.ithome.com/1/047/973.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "官宣：新款小米 SU7 Ultra 预计 2027 年第二季度发布",
+      "url": "https://www.ithome.com/1/047/972.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+      "url": "https://www.ithome.com/1/047/967.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "海思星闪 Mesh 正式开放：主打统一组网、调度和时间三大特性，干扰中断时长仅为传统方案 1/8",
+      "url": "https://www.ithome.com/1/047/953.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "雷军回应俞敏洪：多谢帮小米澎程宣传，回北京请你喝酒！",
+      "url": "https://www.ithome.com/1/047/938.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪腾势 N8 第 1 万辆下线，售价 26.99 万元起",
+      "url": "https://www.ithome.com/1/047/937.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪明年再建 3000 座闪充高速站，争取 2027 年底基本覆盖全国服务区",
+      "url": "https://www.ithome.com/1/047/936.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "地平线余凯回应“为什么不造车”：做能力圈内的事，人生烦恼都来自贪多",
+      "url": "https://www.ithome.com/1/047/930.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-26",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -100669,9 +100933,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 5,
+      "candidateCount": 4,
       "status": "ok",
-      "publicLabel": "列表已读 5 条待核验线索"
+      "publicLabel": "列表已读 4 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -100685,9 +100949,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -100701,17 +100965,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 13,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 13 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 23,
+      "candidateCount": 22,
       "status": "ok",
-      "publicLabel": "列表已读 23 条待核验线索"
+      "publicLabel": "列表已读 22 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",

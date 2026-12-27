@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-26T08:46:39.523Z",
+  "collectedAt": "2026-12-27T00:12:39.437Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11601,6 +11601,86 @@
         "比亚迪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "提供纯电/插混双动力 阿维塔T09技术发布会将于12月29日举行",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319221.html",
+      "candidateBrands": [
+        "阿维塔"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "小米汽车上海举办“Ultra之夜”",
+      "url": "https://www.dongchedi.com/article/7723232947210715672",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "article",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "26款腾势N8L DM选购指南",
+      "url": "https://www.dongchedi.com/video/7723627173562974782",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "video",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "腾势"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "2026款理想i6选购指南",
+      "url": "https://www.dongchedi.com/video/7723619696754786840",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "video",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "理想"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "dongchedi-news",
+      "sourceName": "懂车帝公开首页",
+      "sourceType": "vertical-media",
+      "title": "创刊号新奇迹 2027极氪001",
+      "url": "https://www.dongchedi.com/video/7723587299204006424",
+      "publishedAt": null,
+      "sourceMonth": null,
+      "contentFormat": "video",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed",
+      "discoveryUrl": "https://www.dongchedi.com/",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -11608,7 +11688,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 21
+      "count": 20
     },
     {
       "sourceId": "autohome-industry",
@@ -11619,9 +11699,9 @@
     {
       "sourceId": "dongchedi-news",
       "status": "partial",
-      "collectedAt": "2026-12-26T08:46:27.691Z",
+      "collectedAt": "2026-12-27T00:12:27.516Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 57,
+      "candidateCount": 63,
       "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
