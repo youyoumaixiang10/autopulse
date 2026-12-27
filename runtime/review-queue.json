@@ -4933,6 +4933,7 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51869675.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -5014,6 +5015,7 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51865327.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12296,6 +12298,7 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51936589.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12715,6 +12718,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51951465.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12900,6 +12904,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51955822.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14287,6 +14292,7 @@
     "url": "https://www.pcauto.com.cn/nation/5198/51980571.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -15349,6 +15355,14 @@
     "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能特性",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/047/766.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "因存在起火风险，法国雷诺要求超 1100 辆 Alpine A390 汽车停驶",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/048/111.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
