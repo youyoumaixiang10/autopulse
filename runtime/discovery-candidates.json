@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T08:21:31.910Z",
+  "collectedAt": "2026-12-28T09:55:39.563Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11868,7 +11868,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     {
       "sourceId": "autohome-industry",
@@ -11878,11 +11878,11 @@
     },
     {
       "sourceId": "dongchedi-news",
-      "status": "failed",
-      "collectedAt": "2026-12-28T08:21:19.806Z",
+      "status": "partial",
+      "collectedAt": "2026-12-28T09:55:27.298Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 0,
-      "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
+      "candidateCount": 63,
+      "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
     }
   ],
   "publicationRule": "原文、发布日期与作者校验后，可标注为媒体报道；缺少正文、日期或出处的线索留在待核实队列。"
