@@ -7906,7 +7906,6 @@
     "url": "https://www.pcauto.com.cn/nation/5188/51885265.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11280,7 +11279,6 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51911621.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11396,7 +11394,6 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51912474.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11458,7 +11455,6 @@
     "url": "https://www.pcauto.com.cn/nation/5191/51915109.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11795,7 +11791,6 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51921704.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11920,6 +11915,7 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51923731.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12185,7 +12181,6 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51936400.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12302,6 +12297,7 @@
     "url": "https://www.pcauto.com.cn/nation/5193/51936589.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12533,6 +12529,7 @@
     "url": "https://www.pcauto.com.cn/nation/5194/51949925.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12794,6 +12791,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51951588.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12898,6 +12896,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51955823.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13698,7 +13697,6 @@
     "url": "https://www.pcauto.com.cn/nation/5197/51970893.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14294,6 +14292,7 @@
     "url": "https://www.pcauto.com.cn/nation/5198/51980571.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14557,6 +14556,7 @@
     "url": "https://www.pcauto.com.cn/nation/5198/51987901.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -15442,6 +15442,14 @@
     "title": "奇瑞 EMTA 品牌 K-Car 将于 2027 年 1 月 15 日东京改装展首发",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/048/210.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "东安动力 R05DE、R05TE 转子发动机点火成功，分别适配新能源车、航空领域",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/049/098.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
