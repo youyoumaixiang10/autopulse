@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-30T08:06:22.948Z",
+  "checkedAt": "2026-12-30T09:32:04.085Z",
   "passed": true,
   "summary": {
     "completeBrands": 5,
     "totalBrands": 16,
-    "healthyMedia": 9,
+    "healthyMedia": 10,
     "totalMedia": 17,
-    "policyHealthy": false,
-    "unresolvedCandidates": 1650
+    "policyHealthy": true,
+    "unresolvedCandidates": 1653
   },
   "brands": [
     {
@@ -28,11 +28,11 @@
           "id": "hima-weibo",
           "sourceId": "hima-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.418Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3032210184",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -54,7 +54,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -73,7 +73,7 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-12-30T08:02:27.234Z",
+          "checkedAt": "2026-12-30T09:28:07.548Z",
           "status": "failed",
           "listRead": false,
           "candidateCount": 0,
@@ -85,11 +85,11 @@
           "id": "byd-weibo",
           "sourceId": "byd-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.676Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/bydauto",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -111,7 +111,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -130,7 +130,7 @@
           "id": "leapmotor-news",
           "sourceId": "leapmotor-news",
           "url": "https://leapmotor.cn/news/news.html",
-          "checkedAt": "2026-12-30T08:02:27.234Z",
+          "checkedAt": "2026-12-30T09:28:07.548Z",
           "status": "partial",
           "listRead": false,
           "candidateCount": 0,
@@ -143,11 +143,11 @@
           "id": "leapmotor-weibo",
           "sourceId": "leapmotor-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.674Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/u/5872290888",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -169,7 +169,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -199,11 +199,11 @@
           "id": "nio-weibo",
           "sourceId": "nio-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.759Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/nextevofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -225,7 +225,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -255,11 +255,11 @@
           "id": "onvo-weibo",
           "sourceId": "onvo-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.780Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7892483716",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -281,7 +281,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -311,11 +311,11 @@
           "id": "li-auto-weibo",
           "sourceId": "li-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.518Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/lixiangzhizao",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -337,7 +337,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -356,7 +356,7 @@
           "id": "zeekr-info",
           "sourceId": "zeekr-info",
           "url": "https://www.zeekrlife.com/information",
-          "checkedAt": "2026-12-30T08:02:27.234Z",
+          "checkedAt": "2026-12-30T09:28:07.548Z",
           "status": "failed",
           "listRead": false,
           "candidateCount": 0,
@@ -368,11 +368,11 @@
           "id": "zeekr-weibo",
           "sourceId": "zeekr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.243Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7576049404",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -394,7 +394,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -419,11 +419,11 @@
           "id": "xiaomi-auto-weibo",
           "sourceId": "xiaomi-auto-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.932Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7871239944",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -445,7 +445,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -470,11 +470,11 @@
           "id": "xpeng-weibo",
           "sourceId": "xpeng-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.929Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/5710264970",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -496,7 +496,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -521,11 +521,11 @@
           "id": "voyah-weibo",
           "sourceId": "voyah-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.005Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7351024207",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -547,7 +547,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -581,11 +581,11 @@
           "id": "avatr-weibo",
           "sourceId": "avatr-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.027Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/avatr",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -607,7 +607,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -626,7 +626,7 @@
           "id": "deepal-news",
           "sourceId": "deepal-news",
           "url": "https://deepal.com.cn/news",
-          "checkedAt": "2026-12-30T08:02:27.234Z",
+          "checkedAt": "2026-12-30T09:28:07.548Z",
           "status": "no-recent-updates",
           "listRead": true,
           "itemCount": 46,
@@ -645,11 +645,11 @@
           "id": "deepal-weibo",
           "sourceId": "deepal-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.180Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/7751244203",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -671,7 +671,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -694,7 +694,7 @@
           "id": "byd-news",
           "sourceId": "byd-news",
           "url": "https://prod.byd.com/cn/news",
-          "checkedAt": "2026-12-30T08:02:27.234Z",
+          "checkedAt": "2026-12-30T09:28:07.548Z",
           "status": "failed",
           "listRead": false,
           "candidateCount": 0,
@@ -706,11 +706,11 @@
           "id": "denza-weibo",
           "sourceId": "denza-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:41.515Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/2664689831",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -732,7 +732,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -751,11 +751,12 @@
           "id": "galaxy-official",
           "sourceId": "galaxy-official",
           "url": "https://galaxy.geely.com/news",
-          "checkedAt": "2026-12-30T08:02:36.795Z",
-          "listRead": true,
+          "checkedAt": "2026-12-30T09:28:38.441Z",
+          "listRead": false,
           "status": "partial",
           "candidateCount": 0,
-          "publicLabel": "新闻接口可读，但返回条目没有可公开访问的详情链接"
+          "publicLabel": "官网新闻接口暂不可读",
+          "error": "fetch failed"
         }
       ],
       "socialStatuses": [
@@ -763,11 +764,11 @@
           "id": "galaxy-weibo",
           "sourceId": "galaxy-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.269Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/7794864065",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -789,7 +790,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -808,7 +809,7 @@
           "id": "tesla-home",
           "sourceId": "tesla-home",
           "url": "https://www.tesla.cn/blog",
-          "checkedAt": "2026-12-30T08:02:36.788Z",
+          "checkedAt": "2026-12-30T09:28:38.436Z",
           "listRead": false,
           "status": "partial",
           "candidateCount": 0,
@@ -821,11 +822,11 @@
           "id": "tesla-weibo",
           "sourceId": "tesla-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.169Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://www.weibo.com/teslaofficial",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -847,7 +848,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -876,11 +877,11 @@
           "id": "changan-qiyuan-weibo",
           "sourceId": "changan-qiyuan-weibo",
           "status": "degraded",
-          "collectedAt": "2026-12-30T08:02:42.402Z",
+          "collectedAt": "2026-12-30T09:28:49.868Z",
           "candidateCount": 0,
           "entryUrl": "https://weibo.com/u/3194397971",
           "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-          "reason": "微博公开时间线未返回帖文"
+          "reason": "访客会话未签发"
         }
       ],
       "discoveryStatuses": [
@@ -902,7 +903,7 @@
           "id": "dongchedi-news",
           "sourceId": "dongchedi-news",
           "status": "failed",
-          "collectedAt": "2026-12-30T08:02:42.498Z",
+          "collectedAt": "2026-12-30T09:28:49.931Z",
           "entryUrl": "https://www.dongchedi.com/",
           "candidateCount": 0,
           "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -932,7 +933,7 @@
       "name": "懂车帝资讯",
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2026-12-30T08:02:42.498Z",
+      "collectedAt": "2026-12-30T09:28:49.931Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
@@ -983,9 +984,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 12,
+      "candidateCount": 15,
       "status": "ok",
-      "publicLabel": "列表已读 12 条待核验线索"
+      "publicLabel": "列表已读 15 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
@@ -1053,9 +1054,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 6,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 6 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "id": "netease-auto",
@@ -1063,20 +1064,19 @@
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 18,
+      "candidateCount": 17,
       "status": "ok",
-      "publicLabel": "列表已读 18 条待核验线索"
+      "publicLabel": "列表已读 17 条待核验线索"
     },
     {
       "id": "news18a-auto",
       "name": "网通社",
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "policy": [
@@ -1085,10 +1085,10 @@
       "name": "工业和信息化部",
       "url": "https://www.miit.gov.cn/zwgk/",
       "sourceId": "miit",
-      "status": "error",
-      "count": 0,
-      "latestPublishedAt": null,
-      "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      "status": "ok",
+      "count": 2,
+      "latestPublishedAt": "2026-12-15",
+      "reason": null
     }
   ],
   "webSearch": {
