@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-30T00:07:14.604Z",
+  "collectedAt": "2026-12-30T01:06:34.451Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -11983,7 +11983,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2026-12-30T00:07:02.974Z",
+      "collectedAt": "2026-12-30T01:06:22.408Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
