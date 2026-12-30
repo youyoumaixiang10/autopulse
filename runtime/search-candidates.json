@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-29T09:44:23.085Z",
+  "collectedAt": "2026-12-30T00:07:21.173Z",
   "targetDates": [
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "candidates": [
     {
@@ -89790,7 +89790,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6把万元芯片全系标配，智己LS9 2.0的账是怎么算平的112.48w",
+      "title": "9把万元芯片全系标配，智己LS9 2.0的账是怎么算平的109.99w",
       "url": "https://auto.news18a.com/news/storys_325258.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -91510,7 +91510,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "25米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰130.72w",
+      "title": "25米2只是入场券：华境S五座版上市，重新定义20万级大五座旗舰138.02w",
       "url": "https://auto.news18a.com/news/storys_325444.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -96699,7 +96699,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "【2026地平线技术生态大会】台积电罗镇球：先进工艺助力AI时代智能汽车新征程",
+      "title": "先进工艺助力AI时代智能汽车新征程",
       "url": "https://auto.gasgoo.com/news/202612/23I70482015C103.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-23",
@@ -98171,7 +98171,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1外资努力“留下来”，自主努力“走出去”，谁对谁错？136.41w",
+      "title": "1外资努力“留下来”，自主努力“走出去”，谁对谁错？140.42w",
       "url": "https://auto.news18a.com/news/storys_326834.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -99243,7 +99243,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "埃安AION N60新增510 Pro车型上市 限时焕新价9.98万元",
+      "title": "埃安 AION N60 新增 510 Pro 上市",
       "url": "https://auto.news18a.com/news/storys_327115.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -100718,7 +100718,7 @@
       "sourceId": "netease-auto",
       "sourceName": "网易汽车",
       "sourceType": "vertical-media",
-      "title": "从城市到山海之间 神行者8与华为如何重新定义智能出行",
+      "title": "从城市到山海之间 神行者8与华为如何重新定义智能出行？",
       "url": "https://www.163.com/auto/article/LF3J07Q40008856S.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -104112,7 +104112,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元 搭载1.5T发动机",
+      "title": "奇瑞全新艾瑞泽 7 上市 6.99 万起",
       "url": "https://auto.news18a.com/news/storys_327838.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -104466,6 +104466,736 @@
       "publishedAt": null,
       "verificationStatus": "media-discovery",
       "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "欧洲工厂撑不住了，供应商押注中国车企",
+      "url": "https://auto.gasgoo.com/news/202612/30I70482315C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "玻璃大王，盯上了下一块屏幕",
+      "url": "https://auto.gasgoo.com/news/202612/30I70482406C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "二手车交易，这么多“坑”？",
+      "url": "https://auto.gasgoo.com/news/202612/30I70482388C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【国际快讯】美国将长鑫存储从五角大楼黑名单中删除；日韩三大车企今年美国销量有望首超底特律三巨头",
+      "url": "https://auto.gasgoo.com/news/202612/30I70482405C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "本田奥德赛即将在日本停止新车销售",
+      "url": "https://auto.gasgoo.com/news/202612/30I70482411C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "大众汽车复活“Up”名称用于全新纯电动城市汽车“ID. Up”",
+      "url": "https://auto.gasgoo.com/news/202612/30I70482419C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "2027年“两新”政策：汽车以旧换新收窄至新能源，新增新能源首购补贴",
+      "url": "https://auto.gasgoo.com/news/202612/29I70482404C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小米智造拟出资3亿元入股中车电驱",
+      "url": "https://auto.gasgoo.com/news/202612/29I70482403C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "日本车企在华投资首次出现大幅净流出",
+      "url": "https://auto.gasgoo.com/news/202612/29I70482378C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "售价53.99-100.99万元 腾势Z上市 纯电超跑+标配三电机四驱系统",
+      "url": "https://www.pcauto.com.cn/nation/5199/51991954.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "阿维塔T09开启盲订 大型六座SUV 插混/纯电动力 2027年一季度上市",
+      "url": "https://www.pcauto.com.cn/nation/5199/51991951.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "零跑/岚图/阿维塔2027年新车规划 零跑DX/阿维塔T09领衔",
+      "url": "https://www.pcauto.com.cn/nation/5199/51991931.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "长安启源A06推送OTA升级 新增城区领航辅助+弹射起步 售11.99万起",
+      "url": "https://www.pcauto.com.cn/nation/5199/51991929.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "理想i6第24万辆正式下线 限时23.98万元起",
+      "url": "https://www.pcauto.com.cn/nation/5199/51991914.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "2027款福特F-150猛禽将于1月8日上市 搭载3.5T V6发动机",
+      "url": "https://www.pcauto.com.cn/nation/5199/51991895.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "2027汽车国补新政来了！",
+      "url": "https://www.sohu.com/a/1121532882_161795",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "理想汽车拟调整股权激励计划",
+      "url": "https://www.sohu.com/a/1121488663_99917178",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "比亚迪高管预警在售L3架构车型",
+      "url": "https://www.sohu.com/a/1121500331_120440806",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "今年最大幻觉 销量回到12年前",
+      "url": "https://www.sohu.com/a/1121350488_122189",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "零跑加入宁德时代换电体系 这事能信几分？",
+      "url": "https://www.sohu.com/a/1121553617_180553",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "销量不达预期 风神、奕派营销团队整合传出",
+      "url": "https://www.sohu.com/a/1121495771_120440806",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "售价53.99万元起 腾势Z车型正式上市发布",
+      "url": "https://www.sohu.com/a/1121567935_430526",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "1.96秒破百/纽北最快量产电车 腾势Z上市53.99万元起",
+      "url": "https://www.163.com/auto/article/LFBS3KJU0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "全系标配华为ADS 5+ 阿维塔T09正式开启盲订",
+      "url": "https://www.163.com/auto/article/LFBKEKIQ0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "2035年迪拜将部署1万台无人车，年订单达8400万！萝卜快跑领跑当地运营",
+      "url": "https://auto.ifeng.com/c/8zG1AYQRz6J",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "换电普及会影响新能源车定价体系吗？",
+      "url": "https://auto.ifeng.com/c/8zFrLCqdmrk",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "中国汽车出口突破千万辆，海外买车和国内有什么不同？",
+      "url": "https://auto.ifeng.com/c/8zFscMQwmaA",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "购车时配置越来越多，哪些功能真正值得花钱？",
+      "url": "https://auto.ifeng.com/c/8zFs7EDCJQ1",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "新能源渗透率持续提升：价格放低，配置拉高低，燃油车还值得买吗？",
+      "url": "https://auto.ifeng.com/c/8zFsHVjhG4N",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "2027年“反内卷”共识下，车企价格战真的会结束吗？",
+      "url": "https://auto.ifeng.com/c/8zFsBxqNYjh",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "新能源车碰撞安全标准升级，消费者应该看什么？",
+      "url": "https://auto.ifeng.com/c/8zFs7EDCJUU",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "城市智能辅助驾驶系统功能越来越普及，能代替司机吗？",
+      "url": "https://auto.ifeng.com/c/8zFsBxqNYlV",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "年底车企冲刺销量kpi：释放的优惠，真的比平时便宜吗？",
+      "url": "https://auto.ifeng.com/c/8zFs7EDCJWU",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "没有家充桩，买纯电车是不是一定不方便？",
+      "url": "https://auto.ifeng.com/c/8zFscMQwmi3",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "冬天新能源汽车续航打折，到底是电池问题还是正常现象？",
+      "url": "https://auto.ifeng.com/c/8zFsC4uMdZq",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "车企的智能辅助驾驶功能订阅收费，分为哪几种形式？",
+      "url": "https://auto.ifeng.com/c/8zFsBxqNYoq",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "当方向盘和车轮之间不再依靠传统机械连接，开车的乐趣还在吗？",
+      "url": "https://auto.ifeng.com/c/8zFrZd9aehl",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "感受美式从容 近距离体验新一代林肯航海家",
+      "url": "https://auto.ifeng.com/c/8zFrF0IziVr",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "腾势 Z 上市 53.99 万起",
+      "url": "https://auto.ifeng.com/c/8zGJYM7UZU0",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "100.99万元！比亚迪又一款百万级新车来了",
+      "url": "https://auto.ifeng.com/c/8zGDv8WxFGj",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】比亚迪宣布2027年2月底前为34款车型开启“天神之眼C”免费智驾OTA",
+      "url": "https://auto.ifeng.com/c/8zGBaT91FeG",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "不讲价格讲协同：阿维塔T09技术发布会，把三方能力装进一台大车",
+      "url": "https://auto.ifeng.com/c/8zGDv8WxF7o",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】腾势Z首席赛车手娄焯一以6:59.415创量产电车纽北圈速最快中国人纪录",
+      "url": "https://auto.ifeng.com/c/8zG7gaTTHmX",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来为Banyan榕3.5.0及以上部分车型开启4.0.0版本分批次推送",
+      "url": "https://auto.news18a.com/news/storys_328048.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪宣布2027年2月底前为34款车型开启“天神之眼C”免费智驾OTA",
+      "url": "https://www.news18a.com/news/storys_327916.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "腾势Z首席赛车手娄焯一以6:59.415创量产电车纽北圈速最快中国人纪录",
+      "url": "https://www.news18a.com/news/storys_327912.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪腾势Z正式上市，售价53.99万元起",
+      "url": "https://www.news18a.com/news/storys_327907.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "阿维塔T09开启盲订，计划2027年第一季度上市",
+      "url": "https://www.news18a.com/news/storys_327904.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "大众汽车将ID. EVERY1概念车量产版正式命名为ID. Up",
+      "url": "https://auto.news18a.com/news/storys_327901.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏GX完成零补能千公里冰雪拉力挑战 最终续航1010.7km",
+      "url": "https://www.news18a.com/news/storys_327898.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "国家发展改革委、财政部发布关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
+      "url": "https://www.news18a.com/news/storys_327896.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "美国将特斯拉电子门把手调查范围扩大至约370万辆",
+      "url": "https://www.news18a.com/news/storys_327894.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "理想i6第24万辆正式下线",
+      "url": "https://www.news18a.com/news/storys_327892.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "工信部装备工业发展中心发布通知：多项汽车及摩托车国家标准自2027年1月1日起分批执行",
+      "url": "https://auto.news18a.com/news/storys_327889.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "欧盟规定2027年1月1日起跨欧洲交通运输网络沿线50kW以上老旧公共充电桩须支持银行卡支付",
+      "url": "https://www.news18a.com/news/storys_327885.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北汽新能源增资扩股挂牌期满未征集到意向投资人",
+      "url": "https://www.news18a.com/news/storys_327887.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "越南知识产权局专利数据库出现法拉利概念超跑外观设计图",
+      "url": "https://www.news18a.com/news/storys_327877.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克称特斯拉Cybercab将加装上下车扶手等多项改进",
+      "url": "https://www.news18a.com/news/storys_327876.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "拒绝召回刹车踏板，我们或许该感谢这些尊界车主",
+      "url": "https://auto.news18a.com/news/storys_327650.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "53.99万元起，腾势Z上市并启动交付",
+      "url": "https://auto.news18a.com/news/storys_328074.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局",
+      "url": "https://www.ithome.com/1/049/454.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+      "url": "https://www.ithome.com/1/049/448.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+      "url": "https://www.ithome.com/1/049/446.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-30",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”",
+      "url": "https://www.ithome.com/1/049/434.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
+      "url": "https://www.ithome.com/1/049/428.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "2027 年手机国补虽停但地方继续：深圳明年 1 月 1 日起 6000 元以上电子产品购新定额补贴 500 元",
+      "url": "https://www.ithome.com/1/049/426.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里",
+      "url": "https://www.ithome.com/1/049/423.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪腾势 Z 首席赛车手娄焯一征战“绿色地狱”，创“量产电车纽北圈速最快中国人”纪录",
+      "url": "https://www.ithome.com/1/049/412.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "量产电车纽北圈速第一：53.99 万元起比亚迪腾势 Z 正式上市",
+      "url": "https://www.ithome.com/1/049/404.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "阿维塔 T09 大型六座旗舰 SUV 开启盲订：纯电 / 插混双动力，搭载华为乾崑 ADS 5+",
+      "url": "https://www.ithome.com/1/049/397.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "宁德时代：宁家服务累计完成 180 城直营站签约，计划 2028 年覆盖全国 337 城",
+      "url": "https://www.ithome.com/1/049/395.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-29",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -104473,9 +105203,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 6,
+      "candidateCount": 5,
       "status": "ok",
-      "publicLabel": "列表已读 6 条待核验线索"
+      "publicLabel": "列表已读 5 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -104505,17 +105235,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 11,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 11 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 30,
+      "candidateCount": 21,
       "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "publicLabel": "列表已读 21 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -104561,26 +105291,25 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 16,
+      "candidateCount": 12,
       "status": "ok",
-      "publicLabel": "列表已读 16 条待核验线索"
+      "publicLabel": "列表已读 12 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 21,
+      "candidateCount": 20,
       "status": "ok",
-      "publicLabel": "列表已读 21 条待核验线索"
+      "publicLabel": "列表已读 20 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
