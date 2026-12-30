@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-30T06:44:10.832Z",
+  "completedAt": "2026-12-30T08:06:22.993Z",
   "label": "持续更新中，部分来源尚未完整读取",
   "sources": [
     {
@@ -117,8 +117,8 @@
       "brands": [
         "深蓝"
       ],
-      "status": "failed",
-      "label": "读取异常"
+      "status": "no-recent-updates",
+      "label": "列表可读 · 最近发布 2026-06-15"
     },
     {
       "id": "changan-qiyuan",
@@ -162,8 +162,8 @@
       "id": "miit",
       "name": "工业和信息化部",
       "brands": [],
-      "status": "ok",
-      "label": "已读 2 条"
+      "status": "error",
+      "label": "读取异常"
     },
     {
       "id": "byd-weibo",
@@ -363,14 +363,14 @@
       "name": "IT之家",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 6 条待核验线索"
+      "label": "列表已读 12 条待核验线索"
     },
     {
       "id": "gasgoo-auto",
       "name": "盖世汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 28 条待核验线索"
+      "label": "列表已读 29 条待核验线索"
     },
     {
       "id": "chezhitong-auto",
@@ -412,7 +412,7 @@
       "name": "搜狐汽车",
       "brands": [],
       "status": "ok",
-      "label": "列表已读 11 条待核验线索"
+      "label": "列表已读 6 条待核验线索"
     },
     {
       "id": "netease-auto",
@@ -425,8 +425,8 @@
       "id": "news18a-auto",
       "name": "网通社",
       "brands": [],
-      "status": "ok",
-      "label": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "label": "直连列表暂不可读，将回退公开检索"
     }
   ]
 }
