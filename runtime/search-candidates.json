@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-31T06:29:04.836Z",
+  "collectedAt": "2026-12-31T08:03:13.667Z",
   "targetDates": [
     "2026-12-30",
     "2026-12-31"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-26 2026-12-27",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-26 2026-12-27",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-26 2026-12-27",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2638,7 +2638,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/?lang=zh",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-22 2026-12-23",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
       "verificationStatus": "media-discovery"
     },
     {
@@ -98171,7 +98171,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "7外资努力“留下来”，自主努力“走出去”，谁对谁错？114.02w",
+      "title": "4外资努力“留下来”，自主努力“走出去”，谁对谁错？123.79w",
       "url": "https://auto.news18a.com/news/storys_326834.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -107192,7 +107192,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "【国际快讯】日系车企2026年印度销量或首超在华销量；特斯拉年销量有望迎三年来首增；曝Stellantis将向三星SDI出售美国电池合资公司49%股权",
+      "title": "【国际】特斯拉年销量有望迎三年来首增",
       "url": "https://auto.gasgoo.com/news/202612/31I70482547C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -107664,6 +107664,467 @@
       "publishedAt": null,
       "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
       "verificationStatus": "media-discovery"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "日产（中国）最新人事任命：王丹出任副总经理",
+      "url": "https://auto.sina.com.cn/news/hy/2026-12-31/detail-inkfzizk0910597.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "临界点第2万台OmniHand灵巧手下线",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482586C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "禾赛科技第500万台激光雷达量产下线",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482584C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "坦克300全球累计销量突破60万台",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482582C110.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "AIST发现：控制氧化是可靠生产高性能热电材料的关键之一",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482580C409.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "湖北启动2027年汽车以旧换新，购新能源乘用车最高补贴2万元",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482579C501.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "奇瑞2027年新年献词定调：具身智能升格为与汽车并重主业",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482575C109.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "特朗普签署《联网汽车安全法》，中国车在美再被禁15年",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482573C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "原力灵机与临界点达成战略合作",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482574C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "小米发布新一代机器人基座模型Xiaomi-Robotics-2",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482572C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "现代拟向波士顿动力增资约1万亿韩元，为Atlas 2028年量产筹集资金",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482571C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "家用充电桩到底怎么装？卡在物业这一步的人为什么最多？",
+      "url": "https://auto.ifeng.com/c/8zIz7oG4FSz",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "快充到底伤不伤电池？2.27 万台车的数据给出了什么答案？",
+      "url": "https://auto.ifeng.com/c/8zIyn4ilL6s",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "众泰汽车股价首次跌破1元，退市风险与复产努力能赛跑吗？",
+      "url": "https://auto.ifeng.com/c/8zIyXKjsZYB",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "组合驾驶辅助强制国标明起实施，智能驾驶的“安全底线”真要被重新划线？",
+      "url": "https://auto.ifeng.com/c/8zIyCJxruWg",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "新能源车保费为什么比油车贵？多花的钱到底买到了什么？",
+      "url": "https://auto.ifeng.com/c/8zIxQfYY9ET",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "冬天电车续航打七折，到底是电池不行还是用法不对？",
+      "url": "https://auto.ifeng.com/c/8zIwo8rmbOU",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "15-20万预算买新能源家用SUV，插混、增程、纯电各有哪些优先项？",
+      "url": "https://auto.ifeng.com/c/8zIvvzmlDjV",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "预算50万+，高端新能源SUV和性能车分别适合哪些人？",
+      "url": "https://auto.ifeng.com/c/8zIukoNealz",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "福特中国，换了一种身份｜汽势封面",
+      "url": "https://auto.ifeng.com/c/8zJ1MW2ZI0u",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】马斯克称特斯拉将调整服务条款允许乘客携带宠物乘坐Cybercab",
+      "url": "https://auto.ifeng.com/c/8zIwo8rmbNS",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "2027年汽车补贴落地，燃油车即将迎来清仓价？",
+      "url": "https://auto.ifeng.com/c/8zIzJWi7hoK",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "不到7万就能买自动挡SUV？全新瑞虎 7性价比拉满了",
+      "url": "https://auto.ifeng.com/c/8zIxCthRIRt",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】零跑第二品牌独立渠道计划2027年年中至下半年招商 首款车定位“新物种”",
+      "url": "https://auto.ifeng.com/c/8zIwo8rmbNU",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "宁德时代展示电池包热电等效平台，可模拟零下50℃及10级大风环境",
+      "url": "https://auto.news18a.com/news/storys_328439.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "阿维塔公布T09车型座舱配置，主驾将搭载第二代4D机械按摩系统",
+      "url": "https://www.news18a.com/news/storys_328435.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特朗普签署《联网汽车安全法案》，中国外交部作出回应",
+      "url": "https://www.news18a.com/news/storys_328437.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "东风进出口公司与中葡经贸中心签署战略合作协议",
+      "url": "https://www.news18a.com/news/storys_328433.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "LG电子宣布将在CES 2027推出AI原生出行解决方案品牌“LG Onspire”",
+      "url": "https://www.news18a.com/news/storys_328431.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "众泰汽车12月30日股票收盘价首次低于1元，发布可能被终止上市风险提示",
+      "url": "https://auto.news18a.com/news/storys_328428.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马斯克称特斯拉将调整服务条款允许乘客携带宠物乘坐Cybercab",
+      "url": "https://www.news18a.com/news/storys_328423.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中国一汽与首钢联合攻关项目获冶金科学技术奖二等奖",
+      "url": "https://www.news18a.com/news/storys_328426.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "零跑第二品牌独立渠道计划2027年年中至下半年招商 首款车定位“新物种”",
+      "url": "https://www.news18a.com/news/storys_328421.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奇瑞集团披露2026年全年销量突破300万辆 出口量突破200万辆",
+      "url": "https://www.news18a.com/news/storys_328415.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转",
+      "url": "https://www.ithome.com/1/050/384.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "宁德时代展示业内首个电池包热电等效平台：可模拟零下 50℃、10 级大风环境",
+      "url": "https://www.ithome.com/1/050/383.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "阿维塔T09将搭载4D机械按摩座椅，按摩力度约为普通气袋按摩的5倍",
+      "url": "https://www.ithome.com/1/050/379.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案",
+      "url": "https://www.ithome.com/1/050/367.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "众泰汽车股票收盘价首次低于 1 元：受短期市场情绪影响，整车复产按计划推进",
+      "url": "https://www.ithome.com/1/050/335.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克称特斯拉 Cybercab 将允许携带宠物，乘客须负责保持车内清洁",
+      "url": "https://www.ithome.com/1/050/298.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "消息称零跑第二品牌独立渠道明年招商，首款车定位为“新物种”",
+      "url": "https://www.ithome.com/1/050/290.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "明日起，京广高铁、京广铁路新增火车票预约购票服务",
+      "url": "https://www.ithome.com/1/050/289.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "虚假汽车召回短信暗藏陷阱：多地车主接连中招，有骗子利用苹果 iMessage 精准实施诈骗",
+      "url": "https://www.ithome.com/1/050/284.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
+      "url": "https://www.ithome.com/1/050/243.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -107671,9 +108132,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -107687,9 +108148,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 2,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 2 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -107703,9 +108164,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 10,
+      "candidateCount": 15,
       "status": "ok",
-      "publicLabel": "列表已读 10 条待核验线索"
+      "publicLabel": "列表已读 15 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
