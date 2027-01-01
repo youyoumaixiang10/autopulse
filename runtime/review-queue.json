@@ -4969,6 +4969,7 @@
     "url": "https://www.pcauto.com.cn/nation/5186/51865550.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -11189,6 +11190,7 @@
     "url": "https://www.pcauto.com.cn/nation/5190/51909143.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -12805,6 +12807,7 @@
     "url": "https://www.pcauto.com.cn/nation/5195/51951579.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13033,6 +13036,7 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51960901.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13167,6 +13171,7 @@
     "url": "https://www.pcauto.com.cn/nation/5196/51961054.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -13691,7 +13696,6 @@
     "url": "https://www.pcauto.com.cn/nation/5197/51970893.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14807,6 +14811,58 @@
     "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/050/073.htm",
+    "reasons": [
+      "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "方程豹FORMULA X量产版谍照曝光 低趴双门姿态2027年发布",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994458.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "阿维塔T09开启盲订 配备4D机械按摩座椅 首搭宁德第三代麒麟电池",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994377.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "疑似宝马纯电M3提前曝光：四电机800匹+，27年CES首发",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994158.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "新增烟岚黛车色 2027款第五代瑞虎8上市 限时先享9.29万起",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994117.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/050/679.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
+    ]
+  },
+  {
+    "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/050/667.htm",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
     ]

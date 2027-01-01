@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-31T09:33:38.283Z",
+  "collectedAt": "2027-01-01T00:15:06.175Z",
   "targetDates": [
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "candidates": [
     {
@@ -104112,7 +104112,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "奇瑞全新艾瑞泽 7 上市 6.99 万起",
+      "title": "3奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元 搭载1.5T发动机",
       "url": "https://auto.news18a.com/news/storys_327838.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -105070,7 +105070,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "腾势 Z 上市 53.99 万起",
+      "title": "453.99万元起，腾势Z上市并启动交付",
       "url": "https://auto.news18a.com/news/storys_328074.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -106918,7 +106918,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "热点时评聚焦热议话题，提供深度评论，解析行业现象从人事调整看福特中国 一次打法的系统性换挡2026-12-30",
+      "title": "5从人事调整看福特中国 一次打法的系统性换挡",
       "url": "https://auto.news18a.com/news/storys_328193.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -107539,7 +107539,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "腾势Z刷新纽北纪录，赛道版如何实现1.96秒破百？",
+      "title": "腾势 Z 赛道版选装后 1.96 秒破百",
       "url": "https://auto.news18a.com/news/storys_328399.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -108445,6 +108445,642 @@
       "discoveryPublishedAt": "2026-12-31",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "特斯拉推进柏林工厂扩建，拟投资30亿欧元生产Cybercab",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482626C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "【全球汽车新技术观察】 11月下期〡奥迪申请翻转式实体按键专利；香港科技大学研制高分辨率仿生眼；日产以菠萝叶纤维打造汽车外覆盖件，强度优于亚麻基材料",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482623C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "国内增长放缓，出口接棒下一场",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482612C110.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "日本车企开始“反向进口”，海外造车卖回日本",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482570C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "迎战兆瓦级算力时代，罗姆解析AI服务器下一代电源战略与技术路线",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482607C103.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "座椅，旗舰SUV的新战场？",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482604C107.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "12月库存预警指数回落至55.3%：消费税后移添变数",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482598C108.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "gasgoo-auto",
+      "sourceName": "盖世汽车",
+      "sourceType": "vertical-media",
+      "title": "加特兰荣获“2026年上海市制造业单项冠军企业”认定",
+      "url": "https://auto.gasgoo.com/news/202612/31I70482600C601.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "方程豹FORMULA X量产版谍照曝光 低趴双门姿态2027年发布",
+      "url": "https://www.pcauto.com.cn/nation/5199/51994458.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "阿维塔T09开启盲订 配备4D机械按摩座椅 首搭宁德第三代麒麟电池",
+      "url": "https://www.pcauto.com.cn/nation/5199/51994377.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "疑似宝马纯电M3提前曝光：四电机800匹+，27年CES首发",
+      "url": "https://www.pcauto.com.cn/nation/5199/51994158.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "pcauto-news",
+      "sourceName": "太平洋汽车",
+      "sourceType": "vertical-media",
+      "title": "新增烟岚黛车色 2027款第五代瑞虎8上市 限时先享9.29万起",
+      "url": "https://www.pcauto.com.cn/nation/5199/51994117.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "小米SU7年度限定色\"薰衣草紫\"0点开售",
+      "url": "https://www.sohu.com/a/1122530826_114760",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "3款上市+1款首发 2027年1月4款新车来袭",
+      "url": "https://www.sohu.com/a/1122538563_151980",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "华为/小米和蔚小理们 2026智驾升级了什么?",
+      "url": "https://www.sohu.com/a/1122545562_115706",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "2026汽车行业十大关键词:风雨是真的 脚步没有乱",
+      "url": "https://www.sohu.com/a/1122479640_380195",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "全新艾瑞泽7：认真生活的人，值得一台认真的车",
+      "url": "https://auto.ifeng.com/c/8zJCyv3vFzi",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "李书福：中国汽车工业从“贸易出口时代”全面迈向“全球生态融合时代”",
+      "url": "https://auto.ifeng.com/c/8zJ7vCeg4CH",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】加拿大总理回应美国将加拿大产汽车及零部件附加关税提高至35%",
+      "url": "https://auto.ifeng.com/c/8zK8NOTWZ9c",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】上海市交通委等部门约谈10家重点网约车和聚合平台",
+      "url": "https://auto.ifeng.com/c/8zJVJGOPTMg",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "腾势Z，改变全球赛道格局？",
+      "url": "https://auto.ifeng.com/c/8zJTQpc72QA",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】小米汽车宣布SU7年度限定色“薰衣草紫”将于2027年1月1日开售",
+      "url": "https://auto.ifeng.com/c/8zJUikWtC5y",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】雷军在黑河参加小米汽车冬测并燃放烟花，小米澎程N70Max完成593.2公里极寒续航测试",
+      "url": "https://auto.ifeng.com/c/8zJQ1M3EG0O",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上海市交通委等部门约谈10家重点网约车和聚合平台",
+      "url": "https://auto.news18a.com/news/storys_328502.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米汽车宣布SU7年度限定色“薰衣草紫”将于2027年1月1日开售",
+      "url": "https://www.news18a.com/news/storys_328491.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "雷军在黑河参加小米汽车冬测并燃放烟花，小米澎程N70Max完成593.2公里极寒续航测试",
+      "url": "https://www.news18a.com/news/storys_328489.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽MG品牌2026年全球累计销量突破111万台，2027年起面向中国大陆市场停产燃油车",
+      "url": "https://www.news18a.com/news/storys_328486.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米澎程公布2027年1-2月下定限时权益",
+      "url": "https://www.news18a.com/news/storys_328485.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北汽制造被曝正进行人员及组织架构调整",
+      "url": "https://auto.news18a.com/news/storys_328484.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪腾势Z于12月29日上市，总经理李慧称其研发难度堪比C919",
+      "url": "https://www.news18a.com/news/storys_328480.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奥地利交通部门表示特斯拉辅助驾驶系统即使获得欧盟认证目前仍不得在公共道路使用",
+      "url": "https://www.news18a.com/news/storys_328478.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "特斯拉向德国勃兰登堡州环境局提交柏林超级工厂扩建第二份分项许可申请",
+      "url": "https://www.news18a.com/news/storys_328475.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小鹏汇天计划2027年6月前分三批裁员约60%",
+      "url": "https://www.news18a.com/news/storys_328474.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "华晨宝马及宝马（中国）备案召回计划 涉及687952辆汽车",
+      "url": "https://auto.news18a.com/news/storys_328466.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "福特汽车（中国）及长安福特备案召回计划 涉及逾1.9万辆汽车",
+      "url": "https://www.news18a.com/news/storys_328464.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "梅赛德斯-奔驰（中国）备案召回84331辆进口S级汽车",
+      "url": "https://www.news18a.com/news/storys_328463.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "一汽丰田备案召回计划 涉及88896辆及57959辆bZ3纯电动汽车",
+      "url": "https://www.news18a.com/news/storys_328461.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "浙江豪情汽车制造有限公司召回3235辆国产沃尔沃EX30和EX30CC纯电动汽车",
+      "url": "https://www.news18a.com/news/storys_328460.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "斯巴鲁汽车（中国）有限公司备案召回计划 涉及632辆进口森林人及XV混合动力汽车",
+      "url": "https://auto.news18a.com/news/storys_328459.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "4名中国香港游客在日本新潟县遭遇车祸致3死1重伤",
+      "url": "https://www.news18a.com/news/storys_328457.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "仰望U9XMINI漂移车于12月31日发布",
+      "url": "https://www.news18a.com/news/storys_328455.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "智己LS8在泰国国际汽车博览会完成海外首秀",
+      "url": "https://www.news18a.com/news/storys_328451.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "20宝马纯电M3量产版官图曝光 四电机850马力2027年1月6日首发",
+      "url": "https://auto.news18a.com/news/storys_328396.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+      "url": "https://www.ithome.com/1/050/679.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+      "url": "https://www.ithome.com/1/050/667.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏汇天：网传“大规模裁员”说法不属实",
+      "url": "https://www.ithome.com/1/050/666.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
+      "url": "https://www.ithome.com/1/050/660.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
+      "url": "https://www.ithome.com/1/050/658.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
+      "url": "https://www.ithome.com/1/050/655.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
+      "url": "https://www.ithome.com/1/050/653.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
+      "url": "https://www.ithome.com/1/050/636.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "北汽制造被曝正进行人员及组织架构调整，知情人士称 212 品牌或是未来发展重点",
+      "url": "https://www.ithome.com/1/050/633.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战",
+      "url": "https://www.ithome.com/1/050/619.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+      "url": "https://www.ithome.com/1/050/600.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪李慧称腾势 Z 研发难度堪比 C919 大飞机：没有多年造车积累根本不敢想",
+      "url": "https://www.ithome.com/1/050/599.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏汇天被曝人员大调整：计划明年 6 月前分三批裁员约 60%、涉及研发岗",
+      "url": "https://www.ithome.com/1/050/596.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+      "url": "https://www.ithome.com/1/050/595.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "工信部：2026 年前 11 个月我国规上电子信息制造业利润同比增长 1.03 倍，营收达 18.8 万亿元",
+      "url": "https://www.ithome.com/1/050/592.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪仰望 U9X MINI 漂移车发布：1:2 复刻超跑造型，配同款大尾翼",
+      "url": "https://www.ithome.com/1/050/586.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "发动机皮带张紧器强度不足或导致熄火，斯巴鲁中国召回数百辆进口森林人、XV 混合动力汽车",
+      "url": "https://www.ithome.com/1/050/550.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "3235 辆国产沃尔沃 EX30 和 EX30CC 电动汽车被召回：发生事故时头枕垫可能脱落，存在安全隐患",
+      "url": "https://www.ithome.com/1/050/552.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2026-12-31",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -108452,9 +109088,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -108484,17 +109120,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 15,
+      "candidateCount": 18,
       "status": "ok",
-      "publicLabel": "列表已读 15 条待核验线索"
+      "publicLabel": "列表已读 18 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 30,
+      "candidateCount": 22,
       "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "publicLabel": "列表已读 22 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -108540,9 +109176,9 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 7,
+      "candidateCount": 9,
       "status": "ok",
-      "publicLabel": "列表已读 7 条待核验线索"
+      "publicLabel": "列表已读 9 条待核验线索"
     },
     {
       "sourceId": "netease-auto",

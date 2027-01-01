@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-31T09:33:30.168Z",
+  "collectedAt": "2027-01-01T00:15:00.568Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -12129,6 +12129,40 @@
         "小米"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "现款售21.99万起/最高续航为902km 小米SU7推全新薰衣草紫配色",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319304.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "已开启盲订 提供第二代4D机械按摩 阿维塔T09座椅配置公布",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319308.html",
+      "candidateBrands": [
+        "阿维塔"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "免费额度只发个人 上海新一轮新能源汽车专用牌照政策落地",
+      "sourceMonth": "2026-12",
+      "url": "https://www.autohome.com.cn/news/202612/1319307.html",
+      "candidateBrands": [],
+      "industry": true
     }
   ],
   "sourceResults": [
@@ -12136,7 +12170,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 25
+      "count": 27
     },
     {
       "sourceId": "autohome-industry",
@@ -12147,7 +12181,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2026-12-31T09:33:18.420Z",
+      "collectedAt": "2027-01-01T00:14:48.494Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"

@@ -1,23 +1,7 @@
 {
-  "collectedAt": "2026-12-31T09:33:18.362Z",
-  "cutoffDate": "2026-11-16",
+  "collectedAt": "2027-01-01T00:14:48.421Z",
+  "cutoffDate": "2026-11-17",
   "candidates": [
-    {
-      "sourceId": "nio-official",
-      "sourceName": "蔚来新闻中心",
-      "sourceType": "official",
-      "title": "NIO and UNDP Renew Partnership to Advance the Clean Parks Initiative",
-      "publishedAt": "2026-11-16",
-      "url": "https://www.nio.com/news/20261116001"
-    },
-    {
-      "sourceId": "miit",
-      "sourceName": "工业和信息化部",
-      "sourceType": "government",
-      "title": "《道路机动车辆生产企业及产品》（第412批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十一批）、《减免车辆购置税的新能源汽车车型目录》（第三十六批）",
-      "publishedAt": "2026-11-16",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_c2dea0586e2746bb852f3e3bdcfd658b.html"
-    },
     {
       "sourceId": "byd-news",
       "sourceName": "比亚迪新闻中心",
@@ -264,7 +248,7 @@
     {
       "sourceId": "byd-news",
       "url": "https://prod.byd.com/cn/news",
-      "checkedAt": "2026-12-31T09:32:32.621Z",
+      "checkedAt": "2027-01-01T00:14:35.535Z",
       "status": "failed",
       "listRead": false,
       "candidateCount": 0,
@@ -273,19 +257,19 @@
     {
       "sourceId": "deepal-news",
       "url": "https://deepal.com.cn/news",
-      "checkedAt": "2026-12-31T09:32:32.621Z",
+      "checkedAt": "2027-01-01T00:14:35.535Z",
       "status": "no-recent-updates",
       "listRead": true,
       "itemCount": 46,
       "recentCount": 0,
       "latestPublishedAt": "2026-06-15",
-      "since": "2026-12-24",
+      "since": "2026-12-25",
       "pageCount": 1
     },
     {
       "sourceId": "zeekr-info",
       "url": "https://www.zeekrlife.com/information",
-      "checkedAt": "2026-12-31T09:32:32.621Z",
+      "checkedAt": "2027-01-01T00:14:35.535Z",
       "status": "failed",
       "listRead": false,
       "candidateCount": 0,
@@ -294,17 +278,17 @@
     {
       "sourceId": "leapmotor-news",
       "url": "https://leapmotor.cn/news/news.html",
-      "checkedAt": "2026-12-31T09:32:32.621Z",
+      "checkedAt": "2027-01-01T00:14:35.535Z",
       "status": "partial",
       "listRead": false,
       "candidateCount": 0,
       "publicLabel": "官网新闻列表暂不可读 · 官方微博仍持续采集",
-      "error": "官网页面加载超时"
+      "error": "page.evaluate: TypeError: Failed to fetch\n    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:5:28)\n    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:19:3)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:21)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
     },
     {
       "sourceId": "tesla-home",
       "url": "https://www.tesla.cn/blog",
-      "checkedAt": "2026-12-31T09:33:07.022Z",
+      "checkedAt": "2027-01-01T00:14:42.898Z",
       "listRead": false,
       "status": "partial",
       "candidateCount": 0,
@@ -314,156 +298,155 @@
     {
       "sourceId": "galaxy-official",
       "url": "https://galaxy.geely.com/news",
-      "checkedAt": "2026-12-31T09:33:07.027Z",
-      "listRead": false,
+      "checkedAt": "2027-01-01T00:14:42.903Z",
+      "listRead": true,
       "status": "partial",
       "candidateCount": 0,
-      "publicLabel": "官网新闻接口暂不可读",
-      "error": "fetch failed"
+      "publicLabel": "新闻接口可读，但返回条目没有可公开访问的详情链接"
     },
     {
       "sourceId": "li-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.484Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/lixiangzhizao",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "denza-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.482Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/2664689831",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "byd-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.677Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/bydauto",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "leapmotor-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.670Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/u/5872290888",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "nio-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.733Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/nextevofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "onvo-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.739Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7892483716",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "xiaomi-auto-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.910Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7871239944",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "xpeng-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.923Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/5710264970",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "voyah-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.971Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7351024207",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "avatr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:47.989Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/avatr",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "deepal-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:48.142Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/7751244203",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "tesla-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:48.173Z",
       "candidateCount": 0,
       "entryUrl": "https://www.weibo.com/teslaofficial",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "zeekr-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:48.231Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7576049404",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "galaxy-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:48.235Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/7794864065",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "changan-qiyuan-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:48.375Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3194397971",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     },
     {
       "sourceId": "hima-weibo",
       "status": "degraded",
-      "collectedAt": "2026-12-31T09:33:18.360Z",
+      "collectedAt": "2027-01-01T00:14:48.418Z",
       "candidateCount": 0,
       "entryUrl": "https://weibo.com/u/3032210184",
       "publicLabel": "公开时间线暂不可读 · 可选配置 WEIBO_COOKIE，不阻断发布",
-      "reason": "访客会话未签发"
+      "reason": "微博公开时间线未返回帖文"
     }
   ]
 }
