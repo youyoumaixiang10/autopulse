@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T00:15:00.568Z",
+  "collectedAt": "2027-01-01T07:00:19.593Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -12163,6 +12163,150 @@
       "url": "https://www.autohome.com.cn/news/202612/1319307.html",
       "candidateBrands": [],
       "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全年累计交付476762台 鸿蒙智行2026年12月交付38930台",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319325.html",
+      "candidateBrands": [
+        "鸿蒙智行"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "2026年全年交付1003337台 零跑汽车12月交付118848台",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319324.html",
+      "candidateBrands": [
+        "零跑"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "历史累计交付量为1,949,479辆 理想汽车2026年12月交付41,553辆。",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319323.html",
+      "candidateBrands": [
+        "理想"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "同比增长24.1%，创历史新高 蔚来公司1-12月交付新车404,451台",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319322.html",
+      "candidateBrands": [
+        "蔚来"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "2026年累计交付新车454897台 小鹏集团12月交付新车60252台",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319321.html",
+      "candidateBrands": [
+        "小鹏"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "小米SU7限定色限时免费等权益 小米汽车2026年交付量超43万台",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319320.html",
+      "candidateBrands": [
+        "小米"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "左或右前轮制动软管或不满足耐久性要求 奔驰召回部分进口S级汽车",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319318.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "共计146855辆 一汽丰田召回部分bZ3车型",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319317.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "涉及蒙迪欧、林肯飞行家等车型 福特汽车召回多款车型",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319316.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "共632辆/极端情况发动机可能熄火 斯巴鲁部分森林人等车型遭召回",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319315.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "共计3235辆/头枕垫存在脱落风险 沃尔沃官方召回部分EX30等车型",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319314.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "共计687952辆 宝马召回部分国产及进口汽车",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319313.html",
+      "candidateBrands": [],
+      "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "可叠加国家至高20000补贴 乐道汽车推出油转电限时1万购车补贴",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319311.html",
+      "candidateBrands": [
+        "乐道"
+      ],
+      "industry": true
     }
   ],
   "sourceResults": [
@@ -12170,7 +12314,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 27
+      "count": 36
     },
     {
       "sourceId": "autohome-industry",
@@ -12181,7 +12325,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2027-01-01T00:14:48.494Z",
+      "collectedAt": "2027-01-01T07:00:08.054Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"

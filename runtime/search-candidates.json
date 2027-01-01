@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T00:15:06.175Z",
+  "collectedAt": "2027-01-01T07:00:33.024Z",
   "targetDates": [
     "2026-12-31",
     "2027-01-01"
@@ -107137,7 +107137,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "结束连续两年下滑，特斯拉2026年汽车交付量预计重拾增长",
+      "title": "特斯拉2026年汽车交付量预计重拾增长",
       "url": "https://auto.gasgoo.com/news/202612/31I70482551C501.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -107724,7 +107724,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "湖北启动2027年汽车以旧换新，购新能源乘用车最高补贴2万元",
+      "title": "湖北2027年汽车以旧换新补贴来了",
       "url": "https://auto.gasgoo.com/news/202612/31I70482579C501.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -107746,7 +107746,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "特朗普签署《联网汽车安全法》，中国车在美再被禁15年",
+      "title": "特朗普签署对华汽车禁令法案",
       "url": "https://auto.gasgoo.com/news/202612/31I70482573C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -108450,7 +108450,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "特斯拉推进柏林工厂扩建，拟投资30亿欧元生产Cybercab",
+      "title": "特斯拉柏林厂扩建，投30亿欧产Cybercab",
       "url": "https://auto.gasgoo.com/news/202612/31I70482626C601.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -108483,7 +108483,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "日本车企开始“反向进口”，海外造车卖回日本",
+      "title": "日企开始“反向进口”，海外造车卖回日本",
       "url": "https://auto.gasgoo.com/news/202612/31I70482570C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -108516,7 +108516,7 @@
       "sourceId": "gasgoo-auto",
       "sourceName": "盖世汽车",
       "sourceType": "vertical-media",
-      "title": "12月库存预警指数回落至55.3%：消费税后移添变数",
+      "title": "12月库存预警指数回落至55.3%",
       "url": "https://auto.gasgoo.com/news/202612/31I70482598C108.shtml",
       "publishedAt": null,
       "discoveryPublishedAt": "2026-12-31",
@@ -109081,6 +109081,386 @@
       "discoveryPublishedAt": "2026-12-31",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行全系12月交付38930台 2026全年累计交付47.6万台",
+      "url": "https://auto.sina.com.cn/news/2027-01-01/detail-inkhcnyk0401811.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "极氪2026年全年交付新车超38万台",
+      "url": "https://auto.sina.com.cn/news/2027-01-01/detail-inkhcnyf9813595.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "大众安徽2026年12月全球交付7002台",
+      "url": "https://auto.sina.com.cn/news/2027-01-01/detail-inkhcnyk0390281.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "小鹏集团12月交付新车60252台 全年交付量创历史新高",
+      "url": "https://auto.sina.com.cn/news/2027-01-01/detail-inkhcakm9990417.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "理想汽车12月交付新车41553辆 历史累计交付超194万",
+      "url": "https://auto.sina.com.cn/news/2027-01-01/detail-inkhcakm9989190.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】iCAR国内市场累计销量突破20万辆 V家族推出限时红包价",
+      "url": "https://auto.ifeng.com/c/8zKYsxWKpgX",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】中国汽车工业协会及商务部反对美国〈2026年网联汽车安全法案〉签署成法",
+      "url": "https://auto.ifeng.com/c/8zKXbYZhcam",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】2027年汽车国补新政1月1日实施 小米YU7GT起售价上调至40.99万元",
+      "url": "https://auto.ifeng.com/c/8zKXO99kp0O",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】极狐汽车2026年全年交付230,232辆 同比增长60.26%",
+      "url": "https://auto.ifeng.com/c/8zKXGY2jgHD",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "商务部：将适时公布反制措施",
+      "url": "https://auto.ifeng.com/c/8zKXbYZhcOt",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道、1609 公里任你飙，马斯克直呼“要成爆款”",
+      "url": "https://www.ithome.com/1/050/764.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "中汽协会：坚决反对美 2026 年网联汽车安全法案成法",
+      "url": "https://www.ithome.com/1/050/759.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：蔚来超 40 万辆创历史新高（实时更新）",
+      "url": "https://www.ithome.com/1/050/695.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽通用五菱 2026 年全球销量超 157 万台，海外年销大涨 56%",
+      "url": "https://www.ithome.com/1/050/747.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "商务部：坚决反对美 2026 年网联汽车安全法案，将适时公布反制措施",
+      "url": "https://www.ithome.com/1/050/744.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+      "url": "https://www.ithome.com/1/050/740.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+      "url": "https://www.ithome.com/1/050/738.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+      "url": "https://www.ithome.com/1/050/737.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+      "url": "https://www.ithome.com/1/050/736.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+      "url": "https://www.ithome.com/1/050/731.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
+      "url": "https://www.ithome.com/1/050/730.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
+      "url": "https://www.ithome.com/1/050/729.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
+      "url": "https://www.ithome.com/1/050/726.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
+      "url": "https://www.ithome.com/1/050/725.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪电子执行董事江向荣被刑事拘留",
+      "url": "https://www.ithome.com/1/050/724.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
+      "url": "https://www.ithome.com/1/050/720.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
+      "url": "https://www.ithome.com/1/050/718.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽乘用车 2026 年销量超 123.9 万辆同比增长近 40%，MG 中国大陆市场正式停产燃油车",
+      "url": "https://www.ithome.com/1/050/714.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
+      "url": "https://www.ithome.com/1/050/713.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "理想汽车 2026 年 12 月交付 41,553 辆、全年 409,264 辆，L6 获 2026 年度增程车型销冠",
+      "url": "https://www.ithome.com/1/050/708.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "广汽丰田 2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆",
+      "url": "https://www.ithome.com/1/050/707.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小鹏集团 2026 年 12 月交付新车 60,252 台、全年超 45.4 万台，月、季、年均创新高",
+      "url": "https://www.ithome.com/1/050/705.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "零跑汽车 2026 年全球交付 1,003,337 台超额达成年度百万目标，同比大增 68.2%",
+      "url": "https://www.ithome.com/1/050/692.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去 2.52 万亿美元近半个自己",
+      "url": "https://www.ithome.com/1/050/686.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "雷军率先“交卷”：2026 年，小米汽车全年交付超 43 万台",
+      "url": "https://www.ithome.com/1/050/683.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -109088,9 +109468,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 8,
+      "candidateCount": 13,
       "status": "ok",
-      "publicLabel": "列表已读 8 条待核验线索"
+      "publicLabel": "列表已读 13 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -109120,17 +109500,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 18,
+      "candidateCount": 25,
       "status": "ok",
-      "publicLabel": "列表已读 18 条待核验线索"
+      "publicLabel": "列表已读 25 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 22,
+      "candidateCount": 9,
       "status": "ok",
-      "publicLabel": "列表已读 22 条待核验线索"
+      "publicLabel": "列表已读 9 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -109191,10 +109571,11 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
