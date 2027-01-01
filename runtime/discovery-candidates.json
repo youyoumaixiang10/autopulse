@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T08:34:03.532Z",
+  "collectedAt": "2027-01-01T09:54:19.047Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -12319,6 +12319,42 @@
         "极氪"
       ],
       "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "AQ系列同比增长141% 长安启源2026年全年全球销量为509829辆",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319331.html",
+      "candidateBrands": [
+        "启源"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "海外销售1852552辆 比亚迪2026年乘用车销售4531885辆",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319330.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "全年累计销量为347583辆 深蓝汽车2026年12月份全球销量为32680辆",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319329.html",
+      "candidateBrands": [
+        "深蓝"
+      ],
+      "industry": true
     }
   ],
   "sourceResults": [
@@ -12326,7 +12362,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 36
+      "count": 38
     },
     {
       "sourceId": "autohome-industry",
@@ -12337,7 +12373,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2027-01-01T08:33:51.468Z",
+      "collectedAt": "2027-01-01T09:54:07.462Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"

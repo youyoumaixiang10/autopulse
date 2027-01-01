@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T08:34:17.519Z",
+  "collectedAt": "2027-01-01T09:54:24.470Z",
   "targetDates": [
     "2026-12-31",
     "2027-01-01"
@@ -104112,7 +104112,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "3奇瑞全新艾瑞泽7正式上市 诚意惊喜价6.99-8.59万元 搭载1.5T发动机",
+      "title": "奇瑞全新艾瑞泽 7 上市 6.99 万起",
       "url": "https://auto.news18a.com/news/storys_327838.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -105070,7 +105070,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "453.99万元起，腾势Z上市并启动交付",
+      "title": "353.99万元起，腾势Z上市并启动交付",
       "url": "https://auto.news18a.com/news/storys_328074.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -106300,7 +106300,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "热点时评聚焦热议话题，提供深度评论，解析行业现象不讲参数的艾瑞泽7发布会 奇瑞把镜头对准了普通人2026-12-30",
+      "title": "2不讲参数的艾瑞泽7发布会 奇瑞把镜头对准了普通人",
       "url": "https://auto.news18a.com/news/storys_328148.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -106918,7 +106918,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "5从人事调整看福特中国 一次打法的系统性换挡",
+      "title": "4从人事调整看福特中国 一次打法的系统性换挡",
       "url": "https://auto.news18a.com/news/storys_328193.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -108878,7 +108878,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "20宝马纯电M3量产版官图曝光 四电机850马力2027年1月6日首发",
+      "title": "19宝马纯电M3量产版官图曝光 四电机850马力2027年1月6日首发",
       "url": "https://auto.news18a.com/news/storys_328396.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -109548,7 +109548,7 @@
       "sourceId": "ithome-auto",
       "sourceName": "IT之家",
       "sourceType": "vertical-media",
-      "title": "回归 2007 年原点：丰田 GR 高性能品牌在华更名为 GAZOO Racing",
+      "title": "去除“TOYOTA”：丰田 GR 高性能品牌在华更名为 GAZOO Racing，回归 2007 年原点",
       "url": "https://www.ithome.com/1/050/769.htm",
       "publishedAt": null,
       "discoveryPublishedAt": "2027-01-01",
@@ -109572,6 +109572,333 @@
       "sourceType": "vertical-media",
       "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
       "url": "https://www.ithome.com/1/050/712.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】法国汽车工业协会公布2026年法国乘用车新车注册量数据",
+      "url": "https://auto.ifeng.com/c/8zKkpFHJuzQ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】乐道L60全系标配85kWh电池，CLTC续航740km",
+      "url": "https://auto.ifeng.com/c/8zKkh55zQlC",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】昊铂埃安BU宣布2026年全年终端销量410407辆",
+      "url": "https://auto.ifeng.com/c/8zKkPPv01pg",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】岚图汽车2026年全年累计交付145377辆",
+      "url": "https://auto.ifeng.com/c/8zKkh55zQlB",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】蔚来乐道推出油转电补贴政策 公布12月及全年交付数据",
+      "url": "https://auto.ifeng.com/c/8zKjPQdwp29",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中国机电产品进出口商会及商务部就美国签署《2026年网联汽车安全法案》发布回应",
+      "url": "https://auto.news18a.com/news/storys_328751.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪2026年全年销售4605774辆，海外销量1852552辆",
+      "url": "https://www.news18a.com/news/storys_328749.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "法国汽车工业协会公布2026年法国乘用车新车注册量数据",
+      "url": "https://www.news18a.com/news/storys_328747.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "乐道L60全系标配85kWh电池，CLTC续航740km",
+      "url": "https://www.news18a.com/news/storys_328744.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "昊铂埃安BU宣布2026年全年终端销量410407辆",
+      "url": "https://www.news18a.com/news/storys_328743.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车2026年全年累计交付145377辆",
+      "url": "https://auto.news18a.com/news/storys_328741.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来乐道推出油转电补贴政策 公布12月及全年交付数据",
+      "url": "https://www.news18a.com/news/storys_328739.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "东风奕派公布2026年交付数据：累计交付整车206,568辆",
+      "url": "https://www.news18a.com/news/storys_328737.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽通用五菱公布2026年全年销量数据",
+      "url": "https://www.news18a.com/news/storys_328733.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来公布2027年换电站建设计划，神州北极换电路线年内贯通",
+      "url": "https://www.news18a.com/news/storys_328730.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行宣布2026年问界M9累计交付超80000台",
+      "url": "https://auto.news18a.com/news/storys_328727.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "丰田中国宣布2027年起GR在华业务更名为GAZOO Racing",
+      "url": "https://www.news18a.com/news/storys_328726.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米汽车公布小米YU7新年限时购车权益",
+      "url": "https://www.news18a.com/news/storys_328724.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "iCAR国内市场累计销量突破20万辆 V家族推出限时红包价",
+      "url": "https://www.news18a.com/news/storys_328722.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "中国汽车工业协会及商务部反对美国〈2026年网联汽车安全法案〉签署成法",
+      "url": "https://www.news18a.com/news/storys_328720.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "2027年汽车国补新政1月1日实施 小米YU7GT起售价上调至40.99万元",
+      "url": "https://auto.news18a.com/news/storys_328718.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "极狐汽车2026年全年交付230,232辆 同比增长60.26%",
+      "url": "https://www.news18a.com/news/storys_328715.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "极氪2026年全球交付381927辆 同比增长70.4%",
+      "url": "https://www.news18a.com/news/storys_328713.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来公司2026年12月交付新车35581台",
+      "url": "https://www.news18a.com/news/storys_328708.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行12月交付38930台，成交均价接近42万元",
+      "url": "https://www.news18a.com/news/storys_328705.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "吉利汽车集团 2026 年销量 312 万辆创历史新高，海外出口暴涨 157%",
+      "url": "https://www.ithome.com/1/050/795.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪方程豹首款跑车 Formula X 量产版谍照曝光，今年上市",
+      "url": "https://www.ithome.com/1/050/793.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "禁止中国相关机动车进入美国市场，中国机电商会坚决反对美《2026 年网联汽车安全法案》签署成法",
+      "url": "https://www.ithome.com/1/050/792.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "全球冠军：比亚迪汽车 2026 年销售超 460 万辆，海外年销量首次突破 180 万辆同比增长 76.5%",
+      "url": "https://www.ithome.com/1/050/791.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "乐道 L60 全系改配 85kWh 大电池：CLTC 续航 740km 租电 13.58 万元起，2027 年将推全新战略车型",
+      "url": "https://www.ithome.com/1/050/786.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "岚图汽车 2026 年累计交付 14.5 万辆，30 万以上车型占比 64%",
+      "url": "https://www.ithome.com/1/050/782.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "直达“中国北极”漠河：李斌宣布蔚来 2027 年要新建 1000 座换电站，东北一年新建站超过去八年一半",
+      "url": "https://www.ithome.com/1/050/781.htm",
       "publishedAt": null,
       "discoveryPublishedAt": "2027-01-01",
       "verificationStatus": "media-discovery",
@@ -109615,9 +109942,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 27,
+      "candidateCount": 28,
       "status": "ok",
-      "publicLabel": "列表已读 27 条待核验线索"
+      "publicLabel": "列表已读 28 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
@@ -109686,11 +110013,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
