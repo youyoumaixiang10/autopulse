@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T07:00:33.024Z",
+  "collectedAt": "2027-01-01T08:34:17.519Z",
   "targetDates": [
     "2026-12-31",
     "2027-01-01"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2638,7 +2638,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/?lang=zh",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-30 2026-12-31",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
       "verificationStatus": "media-discovery"
     },
     {
@@ -109191,7 +109191,7 @@
       "sourceId": "ithome-auto",
       "sourceName": "IT之家",
       "sourceType": "vertical-media",
-      "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道、1609 公里任你飙，马斯克直呼“要成爆款”",
+      "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
       "url": "https://www.ithome.com/1/050/764.htm",
       "publishedAt": null,
       "discoveryPublishedAt": "2027-01-01",
@@ -109461,6 +109461,121 @@
       "discoveryPublishedAt": "2027-01-01",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "2027款第五代瑞虎8上市，限时先享价9.29万元起",
+      "url": "https://auto.ifeng.com/c/8zKec7NQEsW",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】东风奕派公布2026年交付数据：累计交付整车206,568辆",
+      "url": "https://auto.ifeng.com/c/8zKgXCNnqq6",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】上汽通用五菱公布2026年全年销量数据",
+      "url": "https://auto.ifeng.com/c/8zKgGDiNxYJ",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】蔚来公布2027年换电站建设计划，神州北极换电路线年内贯通",
+      "url": "https://auto.ifeng.com/c/8zKgVNxVwmK",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】丰田中国宣布2027年起GR在华业务更名为GAZOO Racing",
+      "url": "https://auto.ifeng.com/c/8zKgXCNnqq7",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】鸿蒙智行宣布2026年问界M9累计交付超80000台",
+      "url": "https://auto.ifeng.com/c/8zKgXCNnqq5",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元",
+      "url": "https://www.ithome.com/1/050/779.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
+      "url": "https://www.ithome.com/1/050/775.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "回归 2007 年原点：丰田 GR 高性能品牌在华更名为 GAZOO Racing",
+      "url": "https://www.ithome.com/1/050/769.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "鸿蒙智行：2026 年问界 M9 累计交付超 80000 台",
+      "url": "https://www.ithome.com/1/050/768.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
+      "url": "https://www.ithome.com/1/050/712.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-01",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -109484,9 +109599,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 2,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 2 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -109500,17 +109615,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 25,
+      "candidateCount": 27,
       "status": "ok",
-      "publicLabel": "列表已读 25 条待核验线索"
+      "publicLabel": "列表已读 27 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 8,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 8 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",

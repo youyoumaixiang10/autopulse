@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T07:00:19.593Z",
+  "collectedAt": "2027-01-01T08:34:03.532Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -12307,6 +12307,18 @@
         "乐道"
       ],
       "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "2027款极氪001将于1月8日上市 极氪品牌2026年全年交付381927辆",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319326.html",
+      "candidateBrands": [
+        "极氪"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -12325,7 +12337,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2027-01-01T07:00:08.054Z",
+      "collectedAt": "2027-01-01T08:33:51.468Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
