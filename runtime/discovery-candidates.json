@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T09:54:19.047Z",
+  "collectedAt": "2027-01-02T00:17:48.429Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -12355,6 +12355,31 @@
         "深蓝"
       ],
       "industry": true
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "比亚迪等头部领跑/多家品牌创新高 中国品牌2026年全年销量汇总",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319338.html",
+      "candidateBrands": [
+        "比亚迪"
+      ],
+      "industry": false
+    },
+    {
+      "sourceId": "autohome-news",
+      "sourceName": "汽车之家资讯",
+      "sourceType": "vertical-media",
+      "title": "李斌：第三代蔚来ES6年内上市，二季度推出乐道全新中大型SUV",
+      "sourceMonth": "2027-01",
+      "url": "https://www.autohome.com.cn/news/202701/1319335.html",
+      "candidateBrands": [
+        "蔚来",
+        "乐道"
+      ],
+      "industry": false
     }
   ],
   "sourceResults": [
@@ -12362,7 +12387,7 @@
       "sourceId": "autohome-news",
       "url": "https://www.autohome.com.cn/news//",
       "status": "ok",
-      "count": 38
+      "count": 37
     },
     {
       "sourceId": "autohome-industry",
@@ -12373,7 +12398,7 @@
     {
       "sourceId": "dongchedi-news",
       "status": "failed",
-      "collectedAt": "2027-01-01T09:54:07.462Z",
+      "collectedAt": "2027-01-02T00:17:36.711Z",
       "entryUrl": "https://www.dongchedi.com/",
       "candidateCount": 0,
       "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"

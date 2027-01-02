@@ -11835,6 +11835,7 @@
     "url": "https://www.pcauto.com.cn/nation/5192/51923719.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14190,6 +14191,7 @@
     "url": "https://www.pcauto.com.cn/nation/5198/51980231.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14549,6 +14551,7 @@
     "url": "https://www.pcauto.com.cn/nation/5198/51987901.html",
     "reasons": [
       "缺少原文发布日期",
+      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -14868,6 +14871,86 @@
     "url": "https://www.nio.com/news/20270101001",
     "reasons": [
       "无法生成符合编辑规范的标题：缺少标题"
+    ]
+  },
+  {
+    "title": "奇瑞集团2026年销量超300万辆 年出口超210万辆",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994976.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "比亚迪2026年销售4605774辆 海外年销量突破180万辆",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994973.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "蔚来李斌：乐道全新中大型SUV将二季度发布 全新设计+内饰座舱",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994964.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "五菱星光M预计1月中旬开启预售 轴距3米／搭1.5T插混",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994899.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "售价180万元 仰望U9亮相第40届广州萤火虫漫展 搭载易四方技术",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994963.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "小米澎程推新年购车权益 至高2.8万元配置限时免费",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994895.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "乐道全系推1万元油转电补贴 L60升级标配85kWh电池",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/nation/5199/51994893.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "小鹏集团2026年交付454897台 单月季度全年均创新高",
+    "sourceName": "太平洋汽车",
+    "url": "https://www.pcauto.com.cn/news/5199/51994891.html",
+    "reasons": [
+      "缺少原文发布日期",
+      "尚未具备完整的日期与原文"
+    ]
+  },
+  {
+    "title": "IT早报 0102：首个非华为官方应用微信鸿蒙版安装量破亿；车企全年销量比亚迪吉利奇瑞前三；曝鸿蒙智行尚界主导权归上汽；微信公众号上线语音评论功能...",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/050/851.htm",
+    "reasons": [
+      "频道问候或无具体车型事件的周期汇总"
     ]
   },
   {
@@ -15682,6 +15765,14 @@
     "title": "东安动力 R05DE、R05TE 转子发动机点火成功，分别适配新能源车、航空领域",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/049/098.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/050/843.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
