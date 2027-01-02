@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-02T07:53:10.348Z",
+  "collectedAt": "2027-01-02T09:17:07.676Z",
   "candidates": [
     {
       "sourceId": "autohome-news",
@@ -12431,11 +12431,11 @@
     },
     {
       "sourceId": "dongchedi-news",
-      "status": "partial",
-      "collectedAt": "2027-01-02T07:52:58.696Z",
+      "status": "failed",
+      "collectedAt": "2027-01-02T09:16:55.735Z",
       "entryUrl": "https://www.dongchedi.com/",
-      "candidateCount": 39,
-      "reason": "已读取公开首页推荐标题和原链接；资讯列表及正文当前要求登录，发布时间未核验，不代表完整日流。"
+      "candidateCount": 0,
+      "reason": "懂车帝首页缺少公开列表数据；直接请求也失败：懂车帝首页列表结构已变化"
     }
   ],
   "publicationRule": "原文、发布日期与作者校验后，可标注为媒体报道；缺少正文、日期或出处的线索留在待核实队列。"

@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-02T07:53:18.125Z",
+  "collectedAt": "2027-01-02T09:17:15.338Z",
   "targetDates": [
     "2027-01-01",
     "2027-01-02"
@@ -108878,7 +108878,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "宝马纯电 M3 官图曝光",
+      "title": "19宝马纯电M3量产版官图曝光 四电机850马力2027年1月6日首发",
       "url": "https://auto.news18a.com/news/storys_328396.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -110812,6 +110812,170 @@
       "discoveryPublishedAt": "2027-01-02",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "暖意启新岁同心赴新程 王传福向经销商发10亿开年红包",
+      "url": "https://auto.sina.com.cn/news/2027-01-02/detail-inkhfwfi4772083.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】通用汽车公布方向盘可更换控制模块专利",
+      "url": "https://auto.ifeng.com/c/8zMPMMsyIBt",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "李斌：2027 年为蔚来三大关键之年",
+      "url": "https://auto.ifeng.com/c/8zMPMMsyIBu",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "吉利i-HEV先拿六成份额，第二仗在2027出海",
+      "url": "https://auto.ifeng.com/c/8zMM61UST7J",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】奕境汽车回应办公地将迁至成都：仍为东风集团旗下品牌，与华为乾崑合作不变",
+      "url": "https://auto.ifeng.com/c/8zMKVlnt9qB",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奇瑞QQ3新增420km智享版到店，指导价89900元",
+      "url": "https://auto.news18a.com/news/storys_328988.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "通用汽车公布方向盘可更换控制模块专利",
+      "url": "https://www.news18a.com/news/storys_328984.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奕境汽车回应办公地将迁至成都：仍为东风集团旗下品牌，与华为乾崑合作不变",
+      "url": "https://www.news18a.com/news/storys_328981.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北汽集团宣布2026年自主品牌销量超117万辆",
+      "url": "https://auto.news18a.com/news/storys_328965.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "领克2026年累计销量达256540台",
+      "url": "https://www.news18a.com/news/storys_328962.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
+      "url": "https://auto.news18a.com/news/storys_328954.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来李斌1月1日发布全员内部信",
+      "url": "https://www.news18a.com/news/storys_328975.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利汽车集团公布2026年销量及2027年销量目标",
+      "url": "https://auto.news18a.com/news/storys_328971.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "8.99 万元：奇瑞 QQ3 新增 420km 智享版，搭载猎鹰 500 智驾",
+      "url": "https://www.ithome.com/1/050/970.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "url": "https://www.ithome.com/1/050/968.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制",
+      "url": "https://www.ithome.com/1/050/964.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -110819,9 +110983,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 13,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 13 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -110835,9 +110999,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 1,
+      "candidateCount": 0,
       "listRead": false,
-      "publicLabel": "公开检索发现 1 条待核验线索"
+      "publicLabel": "直连列表与公开检索均未匹配"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -110851,9 +111015,9 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 16,
+      "candidateCount": 15,
       "status": "ok",
-      "publicLabel": "列表已读 16 条待核验线索"
+      "publicLabel": "列表已读 15 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",

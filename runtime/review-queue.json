@@ -14550,7 +14550,6 @@
     "url": "https://www.pcauto.com.cn/nation/5198/51987901.html",
     "reasons": [
       "缺少原文发布日期",
-      "正文尚未读取成功",
       "尚未具备完整的日期与原文"
     ]
   },
@@ -15781,6 +15780,22 @@
     "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
     "sourceName": "IT之家",
     "url": "https://www.ithome.com/1/050/843.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/050/968.htm",
+    "reasons": [
+      "标题与正文不是同一事件"
+    ]
+  },
+  {
+    "title": "8.99 万元：奇瑞 QQ3 新增 420km 智享版，搭载猎鹰 500 智驾",
+    "sourceName": "IT之家",
+    "url": "https://www.ithome.com/1/050/970.htm",
     "reasons": [
       "标题与正文不是同一事件"
     ]
