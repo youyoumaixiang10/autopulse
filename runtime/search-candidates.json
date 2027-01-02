@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-02T06:27:34.723Z",
+  "collectedAt": "2027-01-02T07:53:18.125Z",
   "targetDates": [
     "2027-01-01",
     "2027-01-02"
@@ -2608,7 +2608,7 @@
       "title": "易车-价格全知道，买车不吃亏，国内领先的汽车网",
       "url": "https://www.yiche.com/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2027-01-01 2027-01-02",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2618,7 +2618,7 @@
       "title": "太平洋汽车_精准报价_专业评测_以车会友,汽车世界由此精彩",
       "url": "https://www.pcauto.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2027-01-01 2027-01-02",
       "verificationStatus": "media-discovery"
     },
     {
@@ -2628,7 +2628,7 @@
       "title": "新浪汽车 - 汽车生活源动力！",
       "url": "https://auto.sina.com.cn/",
       "publishedAt": null,
-      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2026-12-31 2027-01-01",
+      "discoveryQuery": "汽车行业 政策 OR 车展 OR 工信部 2027-01-01 2027-01-02",
       "verificationStatus": "media-discovery"
     },
     {
@@ -106300,7 +106300,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "1不讲参数的艾瑞泽7发布会 奇瑞把镜头对准了普通人",
+      "title": "奇瑞把镜头对准了普通人",
       "url": "https://auto.news18a.com/news/storys_328148.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -106918,7 +106918,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "6从人事调整看福特中国 一次打法的系统性换挡",
+      "title": "5从人事调整看福特中国 一次打法的系统性换挡",
       "url": "https://auto.news18a.com/news/storys_328193.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -108878,7 +108878,7 @@
       "sourceId": "news18a-auto",
       "sourceName": "网通社",
       "sourceType": "vertical-media",
-      "title": "19宝马纯电M3量产版官图曝光 四电机850马力2027年1月6日首发",
+      "title": "宝马纯电 M3 官图曝光",
       "url": "https://auto.news18a.com/news/storys_328396.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -110610,6 +110610,208 @@
       "discoveryPublishedAt": "2027-01-02",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "41万辆里八成来自个人用户，昊铂埃安换增长底座",
+      "url": "https://auto.ifeng.com/c/8zMKCTBr8qo",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奕境汽车回应办公地将迁至成都：仍为东风集团旗下品牌，与华为乾崑合作不变",
+      "url": "https://auto.news18a.com/news/storys_328981.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频",
+      "url": "https://www.news18a.com/news/storys_328970.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪2026年全年销售4605774辆汽车，王传福向经销商发放近10亿元红包",
+      "url": "https://www.news18a.com/news/storys_328968.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "北汽集团宣布2026年自主品牌销量超117万辆",
+      "url": "https://www.news18a.com/news/storys_328965.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "领克2026年海外销量增长率超100%，全球化布局加速进阶",
+      "url": "https://www.news18a.com/news/storys_328963.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "领克2026年累计销量达256540台",
+      "url": "https://auto.news18a.com/news/storys_328962.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "比亚迪2026年12月乘用车销量477,129辆，全年累计销售4,531,885辆",
+      "url": "https://www.news18a.com/news/storys_328958.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "上汽MG宣布2027年2月1日起全系车型取消无门槛置换补贴政策",
+      "url": "https://www.news18a.com/news/storys_328956.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
+      "url": "https://www.news18a.com/news/storys_328954.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "长安汽车宣布2026年全年交付255.39万辆",
+      "url": "https://www.news18a.com/news/storys_328952.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "蔚来李斌1月1日发布全员内部信",
+      "url": "https://auto.news18a.com/news/storys_328975.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "原理想汽车整车电动产品负责人唐华寅已离职",
+      "url": "https://www.news18a.com/news/storys_328974.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "奇瑞集团公布2026年度销量3,023,728辆",
+      "url": "https://www.news18a.com/news/storys_328972.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "吉利汽车集团公布2026年销量及2027年销量目标",
+      "url": "https://www.news18a.com/news/storys_328971.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "马自达汽车通报内部服务器两度遭黑客入侵，10831条账户记录外泄",
+      "url": "https://www.news18a.com/news/storys_328948.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "斯巴鲁宣布翼豹将于2027年夏季前后在日本停产",
+      "url": "https://auto.news18a.com/news/storys_328947.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "news18a-auto",
+      "sourceName": "网通社",
+      "sourceType": "vertical-media",
+      "title": "小米SU7推出薰衣草紫车漆及20英寸经典白轮毂",
+      "url": "https://www.news18a.com/news/storys_328774.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "奕境汽车回应办公地将迁至成都：并非脱离东风独立，与华为乾崑合作不变",
+      "url": "https://www.ithome.com/1/050/957.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
+      "url": "https://www.ithome.com/1/050/955.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -110633,9 +110835,9 @@
       "sourceId": "yiche-news",
       "url": "https://news.yiche.com/",
       "status": "partial",
-      "candidateCount": 0,
+      "candidateCount": 1,
       "listRead": false,
-      "publicLabel": "直连列表与公开检索均未匹配"
+      "publicLabel": "公开检索发现 1 条待核验线索"
     },
     {
       "sourceId": "cailianpress-auto",
@@ -110720,11 +110922,10 @@
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "status": "partial",
-      "candidateCount": 0,
-      "listRead": false,
-      "publicLabel": "直连列表暂不可读，将回退公开检索",
-      "error": "fetch failed"
+      "listRead": true,
+      "candidateCount": 30,
+      "status": "ok",
+      "publicLabel": "列表已读 30 条待核验线索"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
