@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-02T00:17:54.969Z",
+  "collectedAt": "2027-01-02T06:27:34.723Z",
   "targetDates": [
     "2027-01-01",
     "2027-01-02"
@@ -103325,7 +103325,7 @@
       "sourceId": "netease-auto",
       "sourceName": "网易汽车",
       "sourceType": "vertical-media",
-      "title": "比亚迪天神之眼C升级城市领航（视觉版） 海洋网多款车",
+      "title": "比亚迪天神之眼C升级城市领航（视觉版） 海洋网多款车型OTA",
       "url": "https://www.163.com/auto/article/LF8V5PUM0008856S.html",
       "publishedAt": null,
       "verificationStatus": "media-discovery",
@@ -109213,7 +109213,7 @@
       "sourceId": "ithome-auto",
       "sourceName": "IT之家",
       "sourceType": "vertical-media",
-      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、吉利 312 万辆、奇瑞 302 万辆（实时更新）",
+      "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、上汽 451 万辆、吉利 312 万辆（实时更新）",
       "url": "https://www.ithome.com/1/050/695.htm",
       "publishedAt": null,
       "discoveryPublishedAt": "2027-01-01",
@@ -110336,6 +110336,280 @@
       "discoveryPublishedAt": "2027-01-01",
       "verificationStatus": "media-discovery",
       "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sina-auto",
+      "sourceName": "新浪汽车",
+      "sourceType": "vertical-media",
+      "title": "领克2026年累计销量256540台 高端新能源成为品牌主场",
+      "url": "https://auto.sina.com.cn/news/hy/2027-01-02/detail-inkhfmrr0753852.shtml",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "比亚迪方程豹首款跑车Formula X量产版谍照曝光",
+      "url": "https://www.sohu.com/a/1122807599_114760",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "17.49万起!2027款日产锋坦Pro上市",
+      "url": "https://www.sohu.com/a/1122844561_119627",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "全年车企销量:目标普遍失约 零跑成唯一达标",
+      "url": "https://www.sohu.com/a/1123001860_430289",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "华为上汽合作调整 鸿蒙智行旗下尚界主导权归上汽",
+      "url": "https://www.sohu.com/a/1122843576_114760",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "sohu-auto",
+      "sourceName": "搜狐汽车",
+      "sourceType": "vertical-media",
+      "title": "2026年新能源汽车质量故障投诉TOP10",
+      "url": "https://www.sohu.com/a/1121949592_140060",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "七座布局/双侧电滑门 五菱星光M将于1月中旬预售",
+      "url": "https://www.163.com/auto/article/LFL40HGE0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "netease-auto",
+      "sourceName": "网易汽车",
+      "sourceType": "vertical-media",
+      "title": "方程豹12月销量再破5万 累计销量突破72万！",
+      "url": "https://www.163.com/auto/article/LFKRQ9TG0008856R.html",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】比亚迪2026年全年销售4605774辆汽车，王传福向经销商发放近10亿元红包",
+      "url": "https://auto.ifeng.com/c/8zMC5r3z7Q7",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】北汽集团宣布2026年自主品牌销量超117万辆",
+      "url": "https://auto.ifeng.com/c/8zM8LGEItKv",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】领克2026年海外销量增长率超100%，全球化布局加速进阶",
+      "url": "https://auto.ifeng.com/c/8zM8XuSa60f",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】领克2026年累计销量达256540台",
+      "url": "https://auto.ifeng.com/c/8zM3B4zSqea",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ifeng-auto",
+      "sourceName": "凤凰网汽车",
+      "sourceType": "vertical-media",
+      "title": "【网通社快报】比亚迪2026年12月乘用车销量477,129辆，全年累计销售4,531,885辆",
+      "url": "https://auto.ifeng.com/c/8zLymzHUJvV",
+      "publishedAt": null,
+      "verificationStatus": "media-discovery",
+      "dateStatus": "unconfirmed"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+      "url": "https://www.ithome.com/1/050/945.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
+      "url": "https://www.ithome.com/1/050/944.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才",
+      "url": "https://www.ithome.com/1/050/939.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪 2026 年销量破 460 万夺冠，王传福新年向经销商发近 10 亿元红包",
+      "url": "https://www.ithome.com/1/050/937.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "北汽集团 2026 年自主品牌销量超 117 万辆，乘用车超 47 万辆同比增长 16.4%",
+      "url": "https://www.ithome.com/1/050/932.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、海外销量均创历史纪录",
+      "url": "https://www.ithome.com/1/050/883.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆",
+      "url": "https://www.ithome.com/1/050/879.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+      "url": "https://www.ithome.com/1/050/871.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
+      "url": "https://www.ithome.com/1/050/870.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "长安汽车 2026 年交付 255.39 万辆，新能源、海外全年销量同比双增长、均突破 100 万",
+      "url": "https://www.ithome.com/1/050/861.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "马自达汽车通报内部服务器两度遭黑客入侵，10831 条账户记录外泄",
+      "url": "https://www.ithome.com/1/050/856.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
+    },
+    {
+      "sourceId": "ithome-auto",
+      "sourceName": "IT之家",
+      "sourceType": "vertical-media",
+      "title": "一代拉力神车落幕！斯巴鲁翼豹将在日本停产停售，35 年历史画上句号",
+      "url": "https://www.ithome.com/1/050/854.htm",
+      "publishedAt": null,
+      "discoveryPublishedAt": "2027-01-02",
+      "verificationStatus": "media-discovery",
+      "dateStatus": "list-date"
     }
   ],
   "sourceResults": [
@@ -110343,9 +110617,9 @@
       "sourceId": "sina-auto",
       "url": "https://auto.sina.com.cn/",
       "listRead": true,
-      "candidateCount": 12,
+      "candidateCount": 13,
       "status": "ok",
-      "publicLabel": "列表已读 12 条待核验线索"
+      "publicLabel": "列表已读 13 条待核验线索"
     },
     {
       "sourceId": "ifeng-auto",
@@ -110375,17 +110649,17 @@
       "sourceId": "ithome-auto",
       "url": "https://www.ithome.com/",
       "listRead": true,
-      "candidateCount": 21,
+      "candidateCount": 16,
       "status": "ok",
-      "publicLabel": "列表已读 21 条待核验线索"
+      "publicLabel": "列表已读 16 条待核验线索"
     },
     {
       "sourceId": "gasgoo-auto",
       "url": "https://auto.gasgoo.com/",
       "listRead": true,
-      "candidateCount": 1,
+      "candidateCount": 3,
       "status": "ok",
-      "publicLabel": "列表已读 1 条待核验线索"
+      "publicLabel": "列表已读 3 条待核验线索"
     },
     {
       "sourceId": "chezhitong-auto",
@@ -110431,25 +110705,26 @@
       "sourceId": "sohu-auto",
       "url": "https://auto.sohu.com/",
       "listRead": true,
-      "candidateCount": 9,
+      "candidateCount": 10,
       "status": "ok",
-      "publicLabel": "列表已读 9 条待核验线索"
+      "publicLabel": "列表已读 10 条待核验线索"
     },
     {
       "sourceId": "netease-auto",
       "url": "https://auto.163.com/",
       "listRead": true,
-      "candidateCount": 17,
+      "candidateCount": 14,
       "status": "ok",
-      "publicLabel": "列表已读 17 条待核验线索"
+      "publicLabel": "列表已读 14 条待核验线索"
     },
     {
       "sourceId": "news18a-auto",
       "url": "https://auto.news18a.com/",
-      "listRead": true,
-      "candidateCount": 30,
-      "status": "ok",
-      "publicLabel": "列表已读 30 条待核验线索"
+      "status": "partial",
+      "candidateCount": 0,
+      "listRead": false,
+      "publicLabel": "直连列表暂不可读，将回退公开检索",
+      "error": "fetch failed"
     }
   ],
   "publicationRule": "列表和检索只用于发现线索；仅在原文页面核验发布日期与正文后，才会作为媒体报道进入日报。"
